@@ -52,7 +52,16 @@ async function llmsIndex(out, manifest, site) {
     } catch (error) { if (error.code !== 'ENOENT') throw error; }
     return relative.split('/').pop().replaceAll('-', ' ');
   };
-  const lines = ['# Siebly SDK documentation', '', '> Guides and API reference for Siebly\'s open source JavaScript and TypeScript SDKs for crypto exchange REST APIs and WebSockets.', '', '## SDKs', ''];
+  const lines = [
+    '# Siebly SDK documentation',
+    '',
+    "> Guides and API reference for Siebly's open source JavaScript and TypeScript SDKs for crypto exchange REST APIs and WebSockets.",
+    '',
+    'Search the docs with the [Siebly MCP server](https://search.siebly.io/mcp). See the [Siebly exchange API skill](https://siebly.io/.well-known/agent-skills/siebly-crypto-exchange-api/SKILL.md) for lookup instructions and the HTTP fallback.',
+    '',
+    '## SDKs',
+    '',
+  ];
   const sections = [];
   for (const id of ids.filter((id) => manifest.sdks[id])) {
     const sdk = manifest.sdks[id];
