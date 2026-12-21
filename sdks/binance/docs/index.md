@@ -1,5 +1,5 @@
 ---
-title: "Binance API SDK documentation"
+title: "Binance API SDK for Node.js, JavaScript and TypeScript"
 description: "The leading community maintained open-source JavaScript and TypeScript SDK for the Binance API. Documentation for REST and WebSocket, including API keys, market data and streams."
 ---
 

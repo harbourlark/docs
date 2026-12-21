@@ -1,5 +1,5 @@
 ---
-title: "Hyperliquid API SDK quickstart in JavaScript"
+title: "Hyperliquid API SDK quickstart in JavaScript and TypeScript"
 description: "Call the Hyperliquid API from the JavaScript SDK in Node.js with one REST request. Read the BTC mid price in plain JavaScript, with no wallet, private key or TypeScript compiler."
 ---
 
