@@ -1,5 +1,5 @@
 ---
-title: "Hyperliquid API SDK documentation"
+title: "Hyperliquid API SDK for Node.js, JavaScript and TypeScript"
 description: "The leading community maintained open-source JavaScript and TypeScript SDK for the Hyperliquid API. Documentation for REST and WebSocket, including Testnet, API wallets and streams."
 ---
 

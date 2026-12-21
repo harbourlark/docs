@@ -1,9 +1,9 @@
 ---
-title: @@SDK@@ Node.js TypeScript API quickstart
-description: Use the @@SDK@@ API with TypeScript in Node.js. Type-check a direct REST request and optionally add a WebSocket subscription.
+title: "@@SDK@@ TypeScript SDK quickstart in Node.js"
+description: "Use the @@SDK@@ TypeScript SDK in Node.js. Type-check a direct REST request and optionally add a WebSocket subscription."
 ---
 
-# Node.js / TypeScript quickstart
+# @@SDK@@ TypeScript SDK quickstart in Node.js
 
 Write a TypeScript script that reads a public @@SYMBOL@@ price with `@@PACKAGE@@`, then compile and run it in Node.js. No API key is needed. @@PRICE_KIND@@
 
