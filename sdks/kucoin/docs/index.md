@@ -1,6 +1,6 @@
 ---
 title: "KuCoin API SDK for Node.js, JavaScript and TypeScript"
-description: "Use kucoin-api for KuCoin REST requests, market streams, account updates and WebSocket trading APIs."
+description: "Open-source KuCoin API SDK for Node.js, JavaScript and TypeScript. Use kucoin-api for Spot, futures and Unified Trading Account REST and WebSocket APIs."
 ---
 
 <script setup>

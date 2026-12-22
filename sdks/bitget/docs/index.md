@@ -1,6 +1,6 @@
 ---
 title: "Bitget API SDK for Node.js, JavaScript and TypeScript"
-description: "Use bitget-api for Unified Trading Account V3 REST, streams and WebSocket trading, with Classic V2 alternatives."
+description: "Open-source Bitget API SDK for Node.js, JavaScript and TypeScript. Use bitget-api for Unified Trading Account V3 REST, streams and WebSocket trading, with Classic V2 support."
 ---
 
 <script setup>

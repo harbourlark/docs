@@ -1,6 +1,6 @@
 ---
 title: "HTX API SDK for Node.js, JavaScript and TypeScript"
-description: "Use @siebly/htx-api for HTX Spot and futures REST APIs, market streams, private updates and WebSocket trading."
+description: "Open-source HTX API SDK for Node.js, JavaScript and TypeScript. Use @siebly/htx-api for HTX Spot and futures REST, market streams and WebSocket trading APIs."
 ---
 
 <script setup>
