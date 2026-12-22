@@ -1,6 +1,6 @@
 ---
 title: "OKX API SDK for Node.js, JavaScript and TypeScript"
-description: "Use okx-api for OKX REST, market streams, private account updates and WebSocket trading requests."
+description: "Open-source OKX API SDK for Node.js, JavaScript and TypeScript. Use okx-api for Spot, margin and derivatives REST, market streams and WebSocket trading APIs."
 ---
 
 <script setup>

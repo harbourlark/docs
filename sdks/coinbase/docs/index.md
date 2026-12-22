@@ -1,6 +1,6 @@
 ---
 title: "Coinbase API SDK for Node.js, JavaScript and TypeScript"
-description: "Use coinbase-api for Advanced Trade, Global derivatives and other Coinbase REST and WebSocket APIs."
+description: "Open-source Coinbase API SDK for Node.js, JavaScript and TypeScript. Use coinbase-api for Advanced Trade, Global derivatives and Coinbase REST and WebSocket APIs."
 ---
 
 <script setup>

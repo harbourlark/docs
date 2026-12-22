@@ -1,6 +1,6 @@
 ---
 title: "Gate.io API SDK for Node.js, JavaScript and TypeScript"
-description: "Use gateio-api for Gate.io REST requests, public market streams, private account updates and WebSocket trading APIs."
+description: "Open-source Gate.io API SDK for Node.js, JavaScript and TypeScript. Use gateio-api for Spot, margin and derivatives REST, market streams and WebSocket trading APIs."
 ---
 
 <script setup>
