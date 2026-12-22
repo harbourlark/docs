@@ -25,7 +25,7 @@ Short answers for developers using [`okx-api`](https://www.npmjs.com/package/okx
 
 Yes. The `okx-api` package on npm ships full TypeScript definitions, is MIT licensed, and covers Spot, margin and derivatives over REST, WebSocket streams and the WebSocket trading API.
 
-## [Does `okx-api` support OKX WebSockets and the WebSocket API?](/guides/websockets)
+## [Does `okx-api` support OKX WebSockets and the WebSocket API?](/faq/does-okx-have-a-websocket-api)
 
 Yes. `WebsocketClient` handles public market data and private account streams with automatic reconnects, and `WebsocketAPIClient` provides promise-based order placement and cancellation over WebSockets. See the [WebSocket API guide](/guides/websocket-api).
 

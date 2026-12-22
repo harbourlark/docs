@@ -29,7 +29,7 @@ Yes. `bybit-api` on npm ships full TypeScript definitions, is MIT licensed, and 
 
 `RestClientV5` covers V5 market data, account queries and trading over HTTP. For streaming data use `WebsocketClient`, and for promise-based WebSocket API calls use `WebsocketAPIClient`.
 
-## [Does `bybit-api` support Bybit WebSockets?](/guides/websockets)
+## [Does `bybit-api` support Bybit WebSockets and the WebSocket API?](/faq/does-bybit-have-a-websocket-api)
 
 Yes. `WebsocketClient` subscribes to public and private topics with `subscribeV5()` and emits `update` events. See [private account updates](/guides/private-streams) for order and balance streams.
 

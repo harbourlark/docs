@@ -33,7 +33,7 @@ Use `CBAdvancedTradeClient` for Advanced Trade spot and US futures (CFM), and `C
 
 Create a Coinbase Developer Platform (CDP) ECDSA API key, keep the PEM private key server-side, apply strict IP whitelists where supported, and grant only the minimum permissions needed.
 
-## [Does `coinbase-api` support WebSocket streams?](/guides/websockets)
+## [Does `coinbase-api` support WebSocket streams?](/faq/does-coinbase-have-a-websocket-api)
 
 Yes. `WebsocketClient` handles public market streams and authenticated private updates with reconnect handling. See [Private streams](/guides/private-streams).
 

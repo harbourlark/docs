@@ -39,12 +39,16 @@ Hyperliquid uses an approved API wallet (agent wallet) instead of an API key and
 
 Hyperliquid publishes its protocol reference at [hyperliquid.gitbook.io](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api). These docs show how to call those endpoints from JavaScript and TypeScript with `@siebly/hyperliquid-api`, and the API reference is generated from the SDK types.
 
-## [Can I test the Hyperliquid API without real funds?](/guides/testing-environments)
+## [Can I test the Hyperliquid API without real funds?](/faq/how-do-i-use-the-hyperliquid-testnet-api-in-nodejs)
 
 Yes. Set `testnet: true` on `RestClient`, `WebsocketClient` or `WebsocketAPIClient`, and approve a separate Testnet API wallet for signed requests.
 
 ## [How do I stay within Hyperliquid API rate limits?](/guides/rate-limits)
 
 Stream market and account updates over `WebsocketClient` instead of polling REST, group order actions where possible, and back off cleanly on HTTP 429 responses.
+
+## [How do I get Hyperliquid funding rates in Node.js?](/faq/how-do-i-get-hyperliquid-funding-rates-in-nodejs)
+
+Use `RestClient` with `getPerpAssetContexts()`, `getFundingHistory()` and `getPredictedFundingRates()` to fetch live hourly, settled historical and cross-venue predicted funding rates without a wallet.
 
 [Hyperliquid API SDK documentation](/) · [Quickstart](/getting-started) · [Troubleshooting](/guides/troubleshooting)
