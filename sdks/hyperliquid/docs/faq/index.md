@@ -1,6 +1,6 @@
 ---
 title: "Hyperliquid API SDK frequently asked questions"
-description: "Short answers to common Hyperliquid API questions for JavaScript and TypeScript developers: TypeScript SDK, API wallets, WebSocket API, Testnet, docs and rate limits."
+description: "Short answers to common Hyperliquid API questions for JavaScript and TypeScript developers: TypeScript SDK, API wallets, WebSocket API, orders, order book, candles, positions, Testnet and rate limits."
 sidebar: false
 prev: false
 next: false
@@ -11,6 +11,12 @@ faq:
     a: "Yes. Hyperliquid provides WebSocket subscriptions for live market and account streams, plus a WebSocket POST protocol for request and response calls. @siebly/hyperliquid-api covers both with WebsocketClient and WebsocketAPIClient."
   - q: "How do I set up a Hyperliquid API wallet in Node.js?"
     a: "Hyperliquid uses an API wallet (agent wallet) instead of an API key and secret pair. Approve a dedicated API wallet at app.hyperliquid.xyz/API, store its private key in an environment variable with minimum permissions and an expiry, and pass privateKey and accountAddress to RestClient."
+  - q: "How do I place and cancel Hyperliquid orders in Node.js?"
+    a: "Create a RestClient in @siebly/hyperliquid-api with your approved API wallet privateKey and master accountAddress, then call submitLimitOrder() to place orders and cancelOrders() to cancel resting orders by exchange order ID."
+  - q: "How do I get Hyperliquid L2 orderbook and candles in Node.js?"
+    a: "Instantiate RestClient from @siebly/hyperliquid-api with no credentials and call getOrderBook({ coin: 'BTC' }) for an L2 snapshot or getCandles({ coin: 'BTC', interval: '1h', startTime }) for OHLCV bars."
+  - q: "How do I get Hyperliquid positions and account balances in Node.js?"
+    a: "Pass your public master accountAddress to RestClient in @siebly/hyperliquid-api and call getPerpAccountSummary(). Read-only account queries require no private key."
   - q: "Where are the Hyperliquid API docs?"
     a: "Hyperliquid publishes its protocol reference at hyperliquid.gitbook.io. These docs show how to call those endpoints from JavaScript and TypeScript with @siebly/hyperliquid-api, and the API reference is generated directly from the SDK types."
   - q: "Can I test the Hyperliquid API without real funds?"
@@ -34,6 +40,18 @@ Yes. Hyperliquid offers WebSocket subscriptions for live streams and a WebSocket
 ## [How do I set up a Hyperliquid API wallet in Node.js?](/faq/how-do-i-set-up-a-hyperliquid-api-wallet-in-nodejs)
 
 Hyperliquid uses an approved API wallet (agent wallet) instead of an API key and secret pair. Pass the API wallet `privateKey` and your main `accountAddress` to `RestClient` via environment variables.
+
+## [How do I place and cancel Hyperliquid orders in Node.js?](/faq/how-do-i-place-and-cancel-hyperliquid-orders-in-nodejs)
+
+Call `submitLimitOrder()` and `cancelOrders()` on an authenticated `RestClient`. The SDK formats prices and sizes as canonical decimal strings and signs EIP-712 payloads locally.
+
+## [How do I get Hyperliquid L2 orderbook and candles in Node.js?](/faq/how-do-i-get-hyperliquid-orderbook-and-candles-in-nodejs)
+
+Call `getOrderBook()` and `getCandles()` on `RestClient` with no wallet required, or subscribe over `WebsocketClient` for continuous L2 order book updates.
+
+## [How do I get Hyperliquid positions and account balances in Node.js?](/faq/how-do-i-get-hyperliquid-positions-and-balances-in-nodejs)
+
+Pass your public master `accountAddress` to `RestClient` and call `getPerpAccountSummary()` to read perpetual positions and margin balances without a signing key.
 
 ## [Where are the Hyperliquid API docs?](/reference)
 
