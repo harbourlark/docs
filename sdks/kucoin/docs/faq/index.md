@@ -29,7 +29,7 @@ Yes. `kucoin-api` on npm ships full TypeScript definitions, is MIT licensed, and
 
 `SpotClient` serves Classic Spot and margin. `FuturesClient` handles Classic futures, and `UnifiedAPIClient` handles Unified Trading Account data and trading. UTA parameters differ from Classic ones, so check the method's request type.
 
-## [Does `kucoin-api` support KuCoin WebSocket streams and the WebSocket API?](/guides/websockets)
+## [Does KuCoin have a WebSocket API?](/faq/does-kucoin-have-a-websocket-api)
 
 Yes. `WebsocketClient` takes a connection key such as `spotPublicV1`, `spotPrivateV1` or `futuresPublicV1` when you subscribe. For promise-based order commands, see [WebSocket API requests](/guides/websocket-api).
 

@@ -41,4 +41,8 @@ Supply credentials for the product you trade and let the SDK sign requests. Stor
 
 Yes. Use `validate: true` on a Spot order request to validate it against production without sending it to the market. See [testing without orders](/guides/testing-environments).
 
+## [Does Kraken have a WebSocket API?](/faq/does-kraken-have-a-websocket-api)
+
+Yes. `WebsocketClient` handles Kraken Spot and Futures WebSocket v2 streams, and `WebsocketAPIClient` provides awaitable Spot WebSocket API requests.
+
 [Kraken API SDK documentation](/) · [Quickstart](/getting-started) · [Troubleshooting](/guides/troubleshooting)

@@ -29,7 +29,7 @@ Yes. `gateio-api` on npm ships full TypeScript definitions, is MIT licensed, and
 
 Yes. `RestClient` covers several products, with method names such as `getSpotTicker()` and `getFuturesTickers()` identifying the API family. Remember that Spot amounts and futures contract sizes use different units.
 
-## [How does `gateio-api` subscribe to Gate.io WebSocket channels?](/guides/websockets)
+## [Does Gate.io have a WebSocket API?](/faq/does-gateio-have-a-websocket-api)
 
 Pass a connection key such as `spotV4` or `perpFuturesUSDTV4` as the second argument to `subscribe()`. See [private account updates](/guides/private-streams) for authenticated channels.
 

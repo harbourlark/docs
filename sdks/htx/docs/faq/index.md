@@ -29,7 +29,7 @@ Yes. `@siebly/htx-api` on npm ships full TypeScript definitions, is MIT licensed
 
 `FuturesClient` handles futures, including linear swaps, coin-margined swaps, delivery contracts and V5 endpoints. `SpotClient` handles Spot, and derivatives use their own contract identifiers and quantity units.
 
-## [How does `@siebly/htx-api` choose an HTX WebSocket connection?](/guides/websockets)
+## [Does HTX have a WebSocket API?](/faq/does-htx-have-a-websocket-api)
 
 Select a connection key such as `spotPublic`, `spotPrivateV2` or `linearSwapPublic` when calling `subscribe()`. See [WebSocket trading requests](/guides/websocket-api) for trading commands.
 

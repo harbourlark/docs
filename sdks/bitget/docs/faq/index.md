@@ -29,7 +29,7 @@ Yes. `bitget-api` on npm ships full TypeScript definitions, is MIT licensed, and
 
 Start new integrations with `RestClientV3` and `WebsocketClientV3` for UTA. Keep `RestClientV2` and `WebsocketClientV2` for existing Classic accounts, since a V3 client does not convert the account.
 
-## [Does `bitget-api` support the Bitget WebSocket API?](/guides/websocket-api)
+## [Does Bitget have a WebSocket API?](/faq/does-bitget-have-a-websocket-api)
 
 Yes. `WebsocketAPIClient` wraps V3 order commands such as `submitNewOrder()`, `updateOrder()` and `cancelOrder()` as promises. `WebsocketClientV3` covers subscriptions and low-level requests.
 
