@@ -13,6 +13,8 @@ faq:
     a: "WebsocketClient.subscribe() takes a connection key as its second argument, such as spotPublic for public Spot data, spotPrivateV2 for private Spot updates or linearSwapPublic for linear swaps. WebsocketAPIClient provides promise-based Spot and derivatives trading commands over WebSockets."
   - q: "How do I authenticate HTX API requests in Node.js?"
     a: "Private HTX methods need an API key and secret with the relevant permissions. Start with read-only access, keep withdrawal permission disabled unless needed, store keys server-side, apply strict IP whitelists, and grant only the minimum permissions your application requires."
+  - q: "How do I place and cancel HTX orders in Node.js?"
+    a: "Create a SpotClient from @siebly/htx-api with your API key and secret, call submitOrder() with account-id, symbol, type, price, amount, source and client-order-id, and cancel with cancelOrderById()."
   - q: "Does @siebly/htx-api offer a testnet or demo mode?"
     a: "No. The released clients use production services and do not expose a testnet or demoTrading switch. Test with public tickers, instrument metadata and subscriptions, which need no credentials, before enabling trading."
 ---
@@ -36,6 +38,10 @@ Select a connection key such as `spotPublic`, `spotPrivateV2` or `linearSwapPubl
 ## [How do I authenticate HTX API requests in Node.js?](/guides/authentication)
 
 Provide an HTX API key and secret. Keep them server-side, apply strict IP whitelists, start with read-only access, and grant only the minimum permissions required.
+
+## [How do I place and cancel HTX orders in Node.js?](/faq/how-do-i-place-and-cancel-htx-orders-in-nodejs)
+
+Use `SpotClient` with `submitOrder()`, `getOrder()` and `cancelOrderById()`, passing your Spot `account-id`, lowercase symbol and `client-order-id`.
 
 ## [Does `@siebly/htx-api` offer a testnet or demo mode?](/guides/testing-environments)
 

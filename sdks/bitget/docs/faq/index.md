@@ -13,6 +13,8 @@ faq:
     a: "Yes. WebsocketClientV3 handles UTA V3 subscriptions and low-level WebSocket API requests, and WebsocketAPIClient provides promise-based UTA V3 order commands such as submitNewOrder, updateOrder and cancelOrder."
   - q: "What credentials does the Bitget API need?"
     a: "Bitget private requests need an API key, API secret and API passphrase, where the passphrase belongs to the key. Keep all three server-side, apply strict IP whitelists, and grant only the minimum permissions needed, such as read access for balance queries."
+  - q: "How do I place and cancel Bitget orders in Node.js?"
+    a: "Create a RestClientV3 from bitget-api with your API key, secret and passphrase, call submitNewOrder() with category, symbol, clientOid, side, orderType, price and qty, and amend or cancel with modifyOrder() and cancelOrder()."
   - q: "How do I test bitget-api with simulated funds?"
     a: "Create a demo API key in Bitget Demo mode and set demoTrading: true on every REST and WebSocket client. bitget-api uses demoTrading rather than a testnet flag."
 ---
@@ -37,7 +39,11 @@ Yes. `WebsocketAPIClient` wraps V3 order commands such as `submitNewOrder()`, `u
 
 Bitget uses an API key, API secret and the passphrase created with that key. Keep them server-side, apply strict IP whitelists, and grant only the minimum permissions required, leaving withdrawal permission disabled unless it is genuinely needed.
 
-## [How do I test `bitget-api` with simulated funds?](/guides/testing-environments)
+## [How do I place and cancel Bitget orders in Node.js?](/faq/how-do-i-place-and-cancel-bitget-orders-in-nodejs)
+
+Use `RestClientV3` with `submitNewOrder()`, `getOrderInfo()`, `modifyOrder()` and `cancelOrder()`, saving `clientOid` before submitting.
+
+## [How do I test `bitget-api` with simulated funds?](/faq/how-do-i-use-the-bitget-demo-trading-api-in-nodejs)
 
 Switch to Bitget Demo mode, create demo credentials, and set `demoTrading: true` on each client. Demo works for both UTA and Classic clients.
 

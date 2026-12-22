@@ -13,6 +13,8 @@ faq:
     a: "Create a Coinbase Developer Platform (CDP) ECDSA API key, keep the private key PEM strictly server-side, apply strict IP whitelists where available, and grant only the minimum permissions needed for your application."
   - q: "Does coinbase-api support WebSocket streams?"
     a: "Yes. WebsocketClient provides typed public market data and authenticated private account subscriptions across supported Coinbase APIs with automatic reconnect handling."
+  - q: "How do I place and cancel Coinbase orders in Node.js?"
+    a: "Create a CBAdvancedTradeClient from coinbase-api with your CDP ECDSA API key and private key PEM, call submitOrder() with a SubmitAdvTradeOrderRequest, and cancel with cancelOrders()."
   - q: "Can I test Coinbase integrations before placing live orders?"
     a: "Yes. Use order preview endpoints and sandbox environments where the Coinbase product supports them. See the testing environments guide for product-specific sandbox options."
 ---
@@ -37,7 +39,11 @@ Create a Coinbase Developer Platform (CDP) ECDSA API key, keep the PEM private k
 
 Yes. `WebsocketClient` handles public market streams and authenticated private updates with reconnect handling. See [Private streams](/guides/private-streams).
 
-## [Can I test Coinbase integrations before placing live orders?](/guides/testing-environments)
+## [How do I place and cancel Coinbase orders in Node.js?](/faq/how-do-i-place-and-cancel-coinbase-orders-in-nodejs)
+
+Use `CBAdvancedTradeClient` with `submitOrder()`, `getOrder()` and `cancelOrders()`, persisting `client_order_id` before sending.
+
+## [Can I test Coinbase integrations before placing live orders?](/faq/how-do-i-preview-orders-and-use-coinbase-sandbox-in-nodejs)
 
 Yes. Use order preview methods and product-specific sandbox environments where Coinbase provides them.
 

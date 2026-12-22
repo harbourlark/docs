@@ -13,6 +13,8 @@ faq:
     a: "WebsocketClient.subscribe() takes a connection key as its second argument, such as spotV4 for Spot and margin or perpFuturesUSDTV4 for USDT-settled perpetual futures. WebsocketAPIClient provides promise-based Spot and perpetual-futures order requests over WebSockets."
   - q: "How do I authenticate Gate.io API requests in Node.js?"
     a: "Gate.io private requests use an API key and secret, and the SDK signs REST requests and WebSocket subscriptions automatically. Keep credentials server-side, apply strict IP whitelists, and grant only the minimum permissions needed, enabling trading only when your application places orders."
+  - q: "How do I place and cancel Gate.io orders in Node.js?"
+    a: "Create a RestClient from gateio-api with your API key and secret, call submitSpotOrder() with a t- prefixed text client order ID, and amend or cancel with updateSpotOrder() and cancelSpotOrder()."
   - q: "Does gateio-api support Gate.io TestNet?"
     a: "Yes. Set useTestnet: true on every REST, subscription and WebSocket API client, and use API credentials created in Gate's TestNet environment. The SDK defaults to production and has no separate demoTrading option."
 ---
@@ -37,7 +39,11 @@ Pass a connection key such as `spotV4` or `perpFuturesUSDTV4` as the second argu
 
 Configure your API key and secret, and the SDK signs private calls. Keep both server-side, apply strict IP whitelists, and grant only the minimum permissions required.
 
-## [Does `gateio-api` support Gate.io TestNet?](/guides/testing-environments)
+## [How do I place and cancel Gate.io orders in Node.js?](/faq/how-do-i-place-and-cancel-gateio-orders-in-nodejs)
+
+Use `RestClient` with `submitSpotOrder()`, `getSpotOrder()`, `updateSpotOrder()` and `cancelSpotOrder()`, using a `t-` prefixed `text` client order ID.
+
+## [Does `gateio-api` support Gate.io TestNet?](/faq/how-do-i-use-the-gateio-testnet-api-in-nodejs)
 
 Yes. Set `useTestnet: true` on every client and use separate TestNet credentials.
 

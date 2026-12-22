@@ -13,6 +13,8 @@ faq:
     a: "Yes. WebsocketClient handles public and private subscriptions, where the second argument selects the connection such as spotPublicV1 or futuresPrivateV1. WebsocketAPIClient provides promise-based Spot, margin, futures and supported UTA order commands."
   - q: "How do I authenticate KuCoin API requests in Node.js?"
     a: "KuCoin private requests need an API key, secret and API passphrase, where the passphrase is the value chosen when the key was created. Keep them server-side, apply strict IP whitelists, and grant only the minimum permissions needed."
+  - q: "How do I place and cancel KuCoin orders in Node.js?"
+    a: "Create a SpotClient from kucoin-api with your API key, secret and passphrase, call submitHFOrder() to place high-frequency Spot orders, and amend or cancel with updateHFOrder() and cancelHFOrder()."
   - q: "Can I test KuCoin orders without sending them to the market?"
     a: "Yes. SpotClient.submitHFOrderTest() calls the Spot test-order endpoint with live credentials without submitting the order to the matching engine. kucoin-api uses live services and has no testnet or demoTrading constructor flag."
 ---
@@ -37,7 +39,11 @@ Yes. `WebsocketClient` takes a connection key such as `spotPublicV1`, `spotPriva
 
 Provide your API key, secret and API passphrase. Store them server-side, apply strict IP whitelists, and grant only the minimum permissions your integration needs, with withdrawal permission left off.
 
-## [Can I test KuCoin orders without sending them to the market?](/guides/testing-environments)
+## [How do I place and cancel KuCoin orders in Node.js?](/faq/how-do-i-place-and-cancel-kucoin-orders-in-nodejs)
+
+Use `SpotClient` with `submitHFOrder()`, `updateHFOrder()` and `cancelHFOrder()` (or `cancelHFOrderByClientOId()`), saving `clientOid` before submitting.
+
+## [Can I test KuCoin orders without sending them to the market?](/faq/how-do-i-test-kucoin-orders-in-nodejs)
 
 Yes. `SpotClient.submitHFOrderTest()` validates a Spot order against the test-order endpoint without reaching the matching engine.
 

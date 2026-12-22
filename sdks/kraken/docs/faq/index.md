@@ -37,7 +37,7 @@ Install the scoped `@siebly/kraken-api`. The unscoped `kraken-api` package is a 
 
 Supply credentials for the product you trade and let the SDK sign requests. Store keys server-side, apply strict IP whitelists, and grant only the minimum permissions required. See [private account updates](/guides/private-streams) for authenticated streams.
 
-## [Can I check a Kraken Spot order without placing it?](/guides/orders)
+## [Can I check a Kraken Spot order without placing it?](/faq/how-do-i-validate-and-place-kraken-orders-in-nodejs)
 
 Yes. Use `validate: true` on a Spot order request to validate it against production without sending it to the market. See [testing without orders](/guides/testing-environments).
 
