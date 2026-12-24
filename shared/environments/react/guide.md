@@ -1,9 +1,9 @@
 ---
 title: @@SDK@@ React API quickstart
-description: Use the @@SDK@@ API in a React component. Display BTC REST and WebSocket prices, with effect cleanup, using a complete Vite project.
+description: Use the @@SDK@@ TypeScript and JavaScript SDK in a React component to display live BTC REST and WebSocket prices with effect cleanup.
 ---
 
-# React quickstart
+# @@SDK@@ React API quickstart
 
 Display public BTC REST and WebSocket prices from `@@PACKAGE@@` in a React component. No API key is needed. @@PRICE_KIND@@ This is a React browser app built with Vite; the [plain JavaScript Vite guide](/environments/vite) uses DOM elements directly.
 
