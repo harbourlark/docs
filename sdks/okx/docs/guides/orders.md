@@ -1,6 +1,6 @@
 ---
-title: "OKX order management"
-description: "Place, observe, amend and cancel a Spot order using REST and private account events."
+title: "OKX API orders in TypeScript & JavaScript"
+description: "Place, observe, amend and cancel Spot orders on the OKX API in TypeScript and JavaScript with okx-api using REST and private WebSocket account events."
 ---
 
 # Order management

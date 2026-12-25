@@ -1,6 +1,6 @@
 ---
-title: "Bybit WebSocket subscriptions"
-description: "Subscribe to Bybit ticker updates, handle connection events and close the client."
+title: "Bybit WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to Bybit V5 WebSocket API ticker and market streams in TypeScript and JavaScript with bybit-api, with automatic reconnects and connection lifecycle handling."
 ---
 
 # Public streams (WebSocket) {#websocket-subscriptions}

@@ -1,6 +1,6 @@
 ---
-title: "Hyperliquid API orders with the SDK"
-description: "Place and cancel a post-only BTC perpetual order through the Hyperliquid API with the SDK, on Testnet by default, and follow order updates and fills over WebSocket."
+title: "Hyperliquid API orders in TypeScript & JavaScript"
+description: "Place and cancel BTC perpetual orders on the Hyperliquid API in TypeScript and JavaScript with @siebly/hyperliquid-api, on Testnet by default, with live WebSocket fills."
 ---
 
 # Hyperliquid API orders with the SDK {#place-and-cancel-a-testnet-order}

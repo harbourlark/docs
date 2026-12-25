@@ -1,6 +1,6 @@
 ---
-title: "Binance WebSocket streams in the SDK"
-description: "Subscribe to Binance WebSocket streams in the SDK for live Spot and USD-M futures tickers, klines, depth and trades. Reconnects and futures stream routes are handled by the SDK. JavaScript examples."
+title: "Binance WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to Binance WebSocket API streams in TypeScript and JavaScript with the binance npm SDK for live Spot and USD-M futures tickers, klines, depth and trades."
 ---
 
 # Binance WebSocket streams in the SDK {#websocket-subscriptions}

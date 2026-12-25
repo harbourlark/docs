@@ -1,6 +1,6 @@
 ---
-title: "OKX WebSocket subscriptions"
-description: "Subscribe to public market updates and handle connection recovery."
+title: "OKX WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to OKX WebSocket API public market streams in TypeScript and JavaScript with okx-api, with automatic heartbeats and resubscription after reconnects."
 ---
 
 # WebSocket subscriptions

@@ -1,6 +1,6 @@
 ---
-title: "KuCoin WebSocket subscriptions"
-description: "Subscribe to Classic Spot ticker updates and handle KuCoin connection recovery."
+title: "KuCoin WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to KuCoin WebSocket API Classic Spot ticker updates in TypeScript and JavaScript with kucoin-api, including heartbeats and automatic connection recovery."
 ---
 
 # WebSocket subscriptions

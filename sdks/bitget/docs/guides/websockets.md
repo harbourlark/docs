@@ -1,6 +1,6 @@
 ---
-title: "Bitget public WebSocket subscriptions"
-description: "Stream UTA V3 tickers and understand subscription acknowledgements, recovery and Classic V2 alternatives."
+title: "Bitget WebSocket API streams in TypeScript & JavaScript"
+description: "Stream Bitget UTA V3 WebSocket API tickers in TypeScript and JavaScript with bitget-api, covering subscription acknowledgements, reconnect recovery and Classic V2."
 ---
 
 # Public WebSocket subscriptions

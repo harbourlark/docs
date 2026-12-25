@@ -1,6 +1,6 @@
 ---
-title: "KuCoin Spot order management"
-description: "Place, observe, amend and cancel a Classic Spot limit order with kucoin-api."
+title: "KuCoin Spot API orders in TypeScript & JavaScript"
+description: "Place, observe, amend and cancel Classic Spot limit orders on the KuCoin API in TypeScript and JavaScript with kucoin-api over REST and private streams."
 ---
 
 # Spot order management

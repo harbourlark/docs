@@ -1,6 +1,6 @@
 ---
-title: "Coinbase order management"
-description: "Preview Advanced Trade orders and understand submission, status and cancellation."
+title: "Coinbase Advanced Trade API orders in TypeScript & JavaScript"
+description: "Preview, submit, track and cancel Advanced Trade orders on the Coinbase API in TypeScript and JavaScript with coinbase-api over REST and private WebSocket streams."
 ---
 
 # Order management

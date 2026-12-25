@@ -1,6 +1,6 @@
 ---
-title: "Gate.io Spot order management"
-description: "Place, observe, amend and cancel a Spot limit order with gateio-api."
+title: "Gate.io Spot API orders in TypeScript & JavaScript"
+description: "Place, observe, amend and cancel Spot limit orders on the Gate.io API in TypeScript and JavaScript with gateio-api, including TestNet configuration."
 ---
 
 # Spot order management

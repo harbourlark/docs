@@ -1,6 +1,6 @@
 ---
-title: "Coinbase WebSocket subscriptions"
-description: "Subscribe to Advanced Trade ticker and heartbeat updates with automatic reconnect."
+title: "Coinbase WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to Coinbase Advanced Trade WebSocket API ticker and heartbeat streams in TypeScript and JavaScript with coinbase-api and automatic reconnects."
 ---
 
 # WebSocket subscriptions

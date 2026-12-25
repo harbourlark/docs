@@ -1,6 +1,6 @@
 ---
-title: "Hyperliquid WebSocket streams in the SDK"
-description: "Subscribe to Hyperliquid WebSocket streams in the SDK for live mid prices and l2Book order books. Reconnects and resubscribes are handled by the SDK. JavaScript examples."
+title: "Hyperliquid WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to Hyperliquid WebSocket API streams in TypeScript and JavaScript with @siebly/hyperliquid-api for live mid prices and L2 order books with automatic reconnects."
 ---
 
 # Hyperliquid WebSocket streams in the SDK {#websocket-subscriptions}
