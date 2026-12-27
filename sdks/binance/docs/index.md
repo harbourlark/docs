@@ -62,6 +62,7 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 - [Stay within rate limits](/guides/rate-limits).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
 - [Browse the complete API reference](/reference).
+- [Use crypto exchange APIs in TypeScript across 10 exchanges](/guides/crypto-exchange-api-typescript).
 
 For a longer walkthrough, see the [Binance JavaScript tutorial on Siebly.io](https://siebly.io/sdk/binance/javascript/tutorial).
 
@@ -69,7 +70,7 @@ Looking for a quick answer? Read the [frequently asked questions](/faq/).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 
-Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchange APIs. Each SDK has its own documentation on [docs.siebly.com](https://docs.siebly.com/), with a quickstart, guides and an API reference. See the [Siebly SDK overview on Siebly.io](https://siebly.io/) and [Siebly.com](https://siebly.com/).
+Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchange APIs. Each SDK has its own documentation on [docs.siebly.com](https://docs.siebly.com/), with a quickstart, guides and an API reference. To use several exchanges from one TypeScript program, see [crypto exchange APIs in TypeScript](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html). See the [Siebly SDK overview on Siebly.io](https://siebly.io/) and [Siebly.com](https://siebly.com/).
 
 | Exchange | Documentation | npm package | GitHub |
 | --- | --- | --- | --- |

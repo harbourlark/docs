@@ -338,6 +338,10 @@ export default {
     {
       "text": "Rate limits",
       "link": "/guides/rate-limits"
+    },
+    {
+      "text": "Crypto exchange APIs in TypeScript",
+      "link": "/guides/crypto-exchange-api-typescript"
     }
   ]
 };

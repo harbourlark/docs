@@ -1,0 +1,246 @@
+---
+title: "Crypto exchange API in TypeScript: REST and WebSocket SDKs for 10 exchanges"
+titleTemplate: ":title | Siebly Docs"
+description: "Use a crypto exchange API in TypeScript or JavaScript with the open-source Siebly SDKs for Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. Read BTC prices from all 10 exchanges in one Node.js program."
+faq:
+  - q: "What is a crypto exchange API?"
+    a: "A crypto exchange API is the interface an exchange offers to programs. REST endpoints return market data, balances and order results on request, and WebSocket streams push live prices, order books and account updates. Most exchanges offer public market data without credentials and require signed requests for account and trading calls."
+  - q: "How do I use a crypto exchange API in TypeScript?"
+    a: "Install the Siebly SDK for the exchange, create its REST client, and call a typed method such as a ticker request. The SDK sends the HTTP request, signs private calls with your API key, and returns typed responses. The same packages also provide WebSocket clients for live streams."
+  - q: "Is there a TypeScript SDK for crypto exchange APIs?"
+    a: "Yes. Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchange APIs: @siebly/hyperliquid-api, binance, bybit-api, okx-api, bitget-api, kucoin-api, gateio-api, coinbase-api, @siebly/kraken-api and @siebly/htx-api. Each package ships its own type definitions and runs in Node.js."
+  - q: "Can one TypeScript program call several crypto exchange APIs?"
+    a: "Yes. Install the SDK for each exchange and call each client separately. Each SDK keeps the exchange's own market names and response shapes, so map the fields you need, such as the last price, into your own type. Promise.allSettled lets the program continue when one exchange request fails."
+  - q: "Do I need an API key to read crypto exchange prices?"
+    a: "No. Public tickers, order books and candles need no credentials on these exchanges. Account data and orders need an API key, or an approved API wallet on Hyperliquid. Use a dedicated key, restrict it with a strict IP whitelist, grant only the minimum required permissions, and keep withdrawals disabled."
+---
+
+# Crypto exchange API in TypeScript: REST and WebSocket SDKs for 10 exchanges
+
+A crypto exchange API lets a program read market data, check balances and place orders. Exchanges expose it as REST endpoints for requests and WebSocket connections for live updates. To use a crypto exchange API in TypeScript, install the Siebly SDK for that exchange and call its typed client methods. Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchange APIs, and each SDK handles request signing, WebSocket reconnects and response types for its exchange.
+
+This page shows which SDK covers each exchange, how to read public prices from all 10 in one Node.js program, and where to go for WebSocket streams, authentication and orders.
+
+## Siebly SDKs for crypto exchange APIs
+
+| Exchange | npm package | REST client | WebSocket client | BTC market name | Documentation |
+| --- | --- | --- | --- | --- | --- |
+| Hyperliquid | [`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) | `RestClient` | `WebsocketClient` | `BTC` | [Hyperliquid docs](https://docs.siebly.com/hyperliquid/) |
+| Binance | [`binance`](https://www.npmjs.com/package/binance) | `MainClient` | `WebsocketClient` | `BTCUSDT` | [Binance docs](https://docs.siebly.com/binance/) |
+| Bybit | [`bybit-api`](https://www.npmjs.com/package/bybit-api) | `RestClientV5` | `WebsocketClient` | `BTCUSDT` | [Bybit docs](https://docs.siebly.com/bybit/) |
+| OKX | [`okx-api`](https://www.npmjs.com/package/okx-api) | `RestClient` | `WebsocketClient` | `BTC-USDT` | [OKX docs](https://docs.siebly.com/okx/) |
+| Bitget | [`bitget-api`](https://www.npmjs.com/package/bitget-api) | `RestClientV3` | `WebsocketClientV3` | `BTCUSDT` | [Bitget docs](https://docs.siebly.com/bitget/) |
+| KuCoin | [`kucoin-api`](https://www.npmjs.com/package/kucoin-api) | `SpotClient` | `WebsocketClient` | `BTC-USDT` | [KuCoin docs](https://docs.siebly.com/kucoin/) |
+| Gate.io | [`gateio-api`](https://www.npmjs.com/package/gateio-api) | `RestClient` | `WebsocketClient` | `BTC_USDT` | [Gate.io docs](https://docs.siebly.com/gateio/) |
+| Coinbase | [`coinbase-api`](https://www.npmjs.com/package/coinbase-api) | `CBAdvancedTradeClient` | `WebsocketClient` | `BTC-USD` | [Coinbase docs](https://docs.siebly.com/coinbase/) |
+| Kraken | [`@siebly/kraken-api`](https://www.npmjs.com/package/@siebly/kraken-api) | `SpotClient` | `WebsocketClient` | `XBTUSD` | [Kraken docs](https://docs.siebly.com/kraken/) |
+| HTX | [`@siebly/htx-api`](https://www.npmjs.com/package/@siebly/htx-api) | `SpotClient` | `WebsocketClient` | `btcusdt` | [HTX docs](https://docs.siebly.com/htx/) |
+
+Each SDK follows its exchange's API, so method names map to the exchange's own endpoints and the official exchange API documentation still applies. The SDKs add TypeScript types, signing, retries for connections and consistent error handling on top.
+
+## Read BTC prices from 10 crypto exchange APIs
+
+Public market data needs no API key. The example below requests the current BTC price from each exchange at the same time and prints one row per exchange.
+
+Use Node.js 24, which runs TypeScript files directly.
+
+```sh
+npm install @siebly/hyperliquid-api binance bybit-api okx-api bitget-api kucoin-api gateio-api coinbase-api @siebly/kraken-api @siebly/htx-api
+```
+
+Save the example as `crypto-exchange-prices.mts` and run it:
+
+```sh
+node crypto-exchange-prices.mts
+```
+
+```typescript
+import { RestClient as HyperliquidClient } from '@siebly/hyperliquid-api';
+import { MainClient as BinanceClient } from 'binance';
+import { RestClientV5 as BybitClient } from 'bybit-api';
+import { RestClient as OkxClient } from 'okx-api';
+import { RestClientV3 as BitgetClient } from 'bitget-api';
+import { SpotClient as KucoinSpotClient } from 'kucoin-api';
+import { RestClient as GateClient } from 'gateio-api';
+import { CBAdvancedTradeClient } from 'coinbase-api';
+import { SpotClient as KrakenSpotClient } from '@siebly/kraken-api';
+import { SpotClient as HtxSpotClient } from '@siebly/htx-api';
+
+interface Quote {
+  exchange: string;
+  market: string;
+  price: number;
+}
+
+async function hyperliquid(): Promise<Quote> {
+  const mids = await new HyperliquidClient().getAllMids();
+  const mid = mids.BTC;
+  if (mid === undefined) throw new Error('BTC mid price missing');
+  return { exchange: 'Hyperliquid', market: 'BTC', price: Number(mid) };
+}
+
+async function binance(): Promise<Quote> {
+  const ticker = await new BinanceClient().getSymbolPriceTicker({ symbol: 'BTCUSDT' });
+  if (Array.isArray(ticker)) throw new Error('Expected a single-symbol ticker');
+  return { exchange: 'Binance', market: 'BTCUSDT', price: Number(ticker.price) };
+}
+
+async function bybit(): Promise<Quote> {
+  const response = await new BybitClient({ throwExceptions: true }).getTickers({
+    category: 'spot',
+    symbol: 'BTCUSDT',
+  });
+  const ticker = response.result.list[0];
+  if (!ticker) throw new Error('BTCUSDT ticker missing');
+  return { exchange: 'Bybit', market: 'BTCUSDT', price: Number(ticker.lastPrice) };
+}
+
+async function okx(): Promise<Quote> {
+  const tickers = await new OkxClient().getTicker({ instId: 'BTC-USDT' });
+  const ticker = tickers[0];
+  if (!ticker) throw new Error('BTC-USDT ticker missing');
+  return { exchange: 'OKX', market: 'BTC-USDT', price: Number(ticker.last) };
+}
+
+async function bitget(): Promise<Quote> {
+  const response = await new BitgetClient().getTickers({ category: 'SPOT', symbol: 'BTCUSDT' });
+  const ticker = response.data[0];
+  if (!ticker) throw new Error('BTCUSDT ticker missing');
+  return { exchange: 'Bitget', market: 'BTCUSDT', price: Number(ticker.lastPrice) };
+}
+
+async function kucoin(): Promise<Quote> {
+  const response = await new KucoinSpotClient().getTicker({ symbol: 'BTC-USDT' });
+  return { exchange: 'KuCoin', market: 'BTC-USDT', price: Number(response.data.price) };
+}
+
+async function gateio(): Promise<Quote> {
+  const tickers = await new GateClient().getSpotTicker({ currency_pair: 'BTC_USDT' });
+  const ticker = tickers[0];
+  if (!ticker?.last) throw new Error('BTC_USDT ticker missing');
+  return { exchange: 'Gate.io', market: 'BTC_USDT', price: Number(ticker.last) };
+}
+
+async function coinbase(): Promise<Quote> {
+  const product = await new CBAdvancedTradeClient().getPublicProduct({ product_id: 'BTC-USD' });
+  return { exchange: 'Coinbase', market: 'BTC-USD', price: Number(product.price) };
+}
+
+async function kraken(): Promise<Quote> {
+  const response = await new KrakenSpotClient().getTicker({ pair: 'XBTUSD' });
+  const ticker = Object.values(response.result)[0];
+  if (!ticker) throw new Error('XBTUSD ticker missing');
+  return { exchange: 'Kraken', market: 'XBTUSD', price: Number(ticker.c[0]) };
+}
+
+async function htx(): Promise<Quote> {
+  const response = await new HtxSpotClient().getTicker({ symbol: 'btcusdt' });
+  return { exchange: 'HTX', market: 'btcusdt', price: Number(response.tick.close) };
+}
+
+const readers = [hyperliquid, binance, bybit, okx, bitget, kucoin, gateio, coinbase, kraken, htx];
+
+async function main() {
+  const results = await Promise.allSettled(readers.map((read) => read()));
+  const quotes: Quote[] = [];
+  for (const result of results) {
+    if (result.status === 'fulfilled') quotes.push(result.value);
+    else console.error('Request failed:', result.reason instanceof Error ? result.reason.message : result.reason);
+  }
+  console.table(quotes);
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
+```
+
+A run on 27 December 2026 printed:
+
+```text
+┌─────────┬───────────────┬────────────┬──────────┐
+│ (index) │ exchange      │ market     │ price    │
+├─────────┼───────────────┼────────────┼──────────┤
+│ 0       │ 'Hyperliquid' │ 'BTC'      │ 49859.5  │
+│ 1       │ 'Binance'     │ 'BTCUSDT'  │ 49868.36 │
+│ 2       │ 'Bybit'       │ 'BTCUSDT'  │ 49868.2  │
+│ 3       │ 'OKX'         │ 'BTC-USDT' │ 49872.5  │
+│ 4       │ 'Bitget'      │ 'BTCUSDT'  │ 49874.93 │
+│ 5       │ 'KuCoin'      │ 'BTC-USDT' │ 49878.4  │
+│ 6       │ 'Gate.io'     │ 'BTC_USDT' │ 49870.4  │
+│ 7       │ 'Coinbase'    │ 'BTC-USD'  │ 49836.41 │
+│ 8       │ 'Kraken'      │ 'XBTUSD'   │ 49834.5  │
+│ 9       │ 'HTX'         │ 'btcusdt'  │ 49835.03 │
+└─────────┴───────────────┴────────────┴──────────┘
+```
+
+Coinbase and Kraken quote BTC in US dollars, while the other markets on this page quote in USDT, so small differences between rows are expected.
+
+### How the example works
+
+- **One function per exchange.** Each function creates the exchange's REST client, calls its ticker or mid price method, checks that a price came back, and returns a `Quote` with the exchange, market name and price as a number.
+- **Typed responses.** Every response type comes from the SDK package, so editor completion shows the fields each exchange returns. No type casts are needed.
+- **Independent failures.** `Promise.allSettled` waits for every request. A failed exchange is logged and the other rows still print.
+- **Exchange differences.** Binance returns an array when no symbol is given, so the example checks for a single ticker. Kraken keys its result by its own pair name, so the example reads the first value. Hyperliquid returns mid prices keyed by coin.
+
+## Market names differ by exchange
+
+The same BTC market has a different name on each exchange, as the table above shows. Keep the exchange's own name in requests, and translate to your own naming only in your application code. Some exchanges also use different names for derivatives. For example, OKX perpetual swaps use names such as `BTC-USDT-SWAP`, and Bybit selects the product with a `category` parameter such as `spot` or `linear`.
+
+## Live data over WebSocket
+
+REST requests suit one-off reads. For continuous prices, order books and trades, open a WebSocket stream with the exchange's WebSocket client. The SDK reconnects and resubscribes when a connection drops. Each exchange documents its streams separately:
+
+- [Hyperliquid WebSocket streams](https://docs.siebly.com/hyperliquid/guides/websockets.html)
+- [Binance WebSocket streams](/guides/websockets)
+- [Bybit WebSocket streams](https://docs.siebly.com/bybit/guides/websockets.html)
+- [OKX WebSocket streams](https://docs.siebly.com/okx/guides/websockets.html)
+- [Bitget WebSocket streams](https://docs.siebly.com/bitget/guides/websockets.html)
+- [KuCoin WebSocket streams](https://docs.siebly.com/kucoin/guides/websockets.html)
+- [Gate.io WebSocket streams](https://docs.siebly.com/gateio/guides/websockets.html)
+- [Coinbase WebSocket streams](https://docs.siebly.com/coinbase/guides/websockets.html)
+- [Kraken WebSocket streams](https://docs.siebly.com/kraken/guides/websockets.html)
+- [HTX WebSocket streams](https://docs.siebly.com/htx/guides/websockets.html)
+
+## Authentication, orders and test environments
+
+Account data and trading calls are signed. Pass your API key and secret to the client, and the SDK signs each private request. On Hyperliquid, orders are signed by an approved API wallet instead of an API key.
+
+- Store keys in environment variables or a secrets manager, never in browser code or a public repository.
+- Use a dedicated key for each application, restrict it with a strict IP whitelist, grant only the minimum required permissions, and keep withdrawals disabled.
+- Test order logic on the exchange's test environment first, such as [Binance Testnet or demo trading](/guides/testing-environments) or [Hyperliquid Testnet](https://docs.siebly.com/hyperliquid/guides/testing-environments.html).
+- Read the order result, not only whether the request succeeded. See [Binance Spot orders](/guides/orders) for an example of placing, checking and cancelling orders.
+
+For AI agents, the [crypto MCP server guide](https://docs.siebly.com/hyperliquid/guides/mcp-server.html) shows how to expose read-only order books from the same 10 SDKs as MCP tools.
+
+## Frequently asked questions
+
+### What is a crypto exchange API?
+
+A crypto exchange API is the interface an exchange offers to programs. REST endpoints return market data, balances and order results on request, and WebSocket streams push live prices, order books and account updates. Most exchanges offer public market data without credentials and require signed requests for account and trading calls.
+
+### How do I use a crypto exchange API in TypeScript?
+
+Install the Siebly SDK for the exchange, create its REST client, and call a typed method such as a ticker request. The SDK sends the HTTP request, signs private calls with your API key, and returns typed responses. The same packages also provide WebSocket clients for live streams.
+
+### Is there a TypeScript SDK for crypto exchange APIs?
+
+Yes. Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchange APIs: `@siebly/hyperliquid-api`, `binance`, `bybit-api`, `okx-api`, `bitget-api`, `kucoin-api`, `gateio-api`, `coinbase-api`, `@siebly/kraken-api` and `@siebly/htx-api`. Each package ships its own type definitions and runs in Node.js.
+
+### Can one TypeScript program call several crypto exchange APIs?
+
+Yes. Install the SDK for each exchange and call each client separately. Each SDK keeps the exchange's own market names and response shapes, so map the fields you need, such as the last price, into your own type. `Promise.allSettled` lets the program continue when one exchange request fails.
+
+### Do I need an API key to read crypto exchange prices?
+
+No. Public tickers, order books and candles need no credentials on these exchanges. Account data and orders need an API key, or an approved API wallet on Hyperliquid. Use a dedicated key, restrict it with a strict IP whitelist, grant only the minimum required permissions, and keep withdrawals disabled.
+
+## Where to go next
+
+- [Binance API SDK quickstart](/getting-started)
+- [Bybit API SDK quickstart](https://docs.siebly.com/bybit/getting-started.html)
+- [OKX API SDK quickstart](https://docs.siebly.com/okx/getting-started.html)
+- [Hyperliquid API SDK quickstart](https://docs.siebly.com/hyperliquid/getting-started.html)
+- [All Siebly SDK documentation](https://docs.siebly.com/)
+- [Siebly SDK overview on Siebly.io](https://siebly.io/) and [Siebly.com](https://siebly.com/)
