@@ -93,4 +93,6 @@ Use `RestClient` with `getPerpAssetContexts()`, `getFundingHistory()` and `getPr
 
 Call `getSpotAssetContexts()` on `RestClient` to list Spot pairs with mid prices. Most Spot pairs use identifiers such as `@107`, so map token indices to readable names such as HYPE/USDC.
 
+[Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot)
+
 [Hyperliquid API SDK documentation](/) · [Quickstart](/getting-started) · [Troubleshooting](/guides/troubleshooting)

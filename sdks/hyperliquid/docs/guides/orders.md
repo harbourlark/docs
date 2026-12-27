@@ -112,3 +112,5 @@ This calls [`getOrderStatus()`](/api/classes/RestClient#getorderstatus) with the
 `unknownOid` means no order was found for that account and ID. Check order and fill history to resolve an uncertain submission. Closing the script or a WebSocket does not cancel an open order.
 
 [Account order updates](/guides/private-streams) · [Order results](/guides/errors#order-results) · [Production usage](/guides/production)
+
+To run these order calls from an automated strategy, see [Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot).
