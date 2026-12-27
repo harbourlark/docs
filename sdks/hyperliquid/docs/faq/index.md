@@ -9,6 +9,8 @@ faq:
     a: "Yes. The @siebly/hyperliquid-api package on npm is an open-source, MIT-licensed Hyperliquid SDK for TypeScript and Node.js. It ships full TypeScript definitions and covers perpetuals, Spot, HIP-3 markets, account queries, signed actions and WebSockets. Install it with npm install @siebly/hyperliquid-api."
   - q: "Does Hyperliquid have a WebSocket API?"
     a: "Yes. Hyperliquid provides WebSocket subscriptions for live market and account streams, plus a WebSocket POST protocol for request and response calls. @siebly/hyperliquid-api covers both with WebsocketClient and WebsocketAPIClient."
+  - q: "Is there a Hyperliquid TypeScript SDK?"
+    a: "Yes. @siebly/hyperliquid-api on npm is an open-source, MIT-licensed Hyperliquid TypeScript SDK for Node.js. It is written in TypeScript and ships its own type definitions for request parameters, REST responses and WebSocket events, with no separate @types package."
   - q: "How do I set up a Hyperliquid API wallet in Node.js?"
     a: "Hyperliquid uses an API wallet (agent wallet) instead of an API key and secret pair. Approve a dedicated API wallet at app.hyperliquid.xyz/API, store its private key in an environment variable with minimum permissions and an expiry, and pass privateKey and accountAddress to RestClient."
   - q: "How do I place and cancel Hyperliquid orders in Node.js?"
@@ -36,6 +38,10 @@ Yes. The `@siebly/hyperliquid-api` package on npm ships full TypeScript definiti
 ## [Does Hyperliquid have a WebSocket API?](/faq/does-hyperliquid-have-a-websocket-api)
 
 Yes. Hyperliquid offers WebSocket subscriptions for live streams and a WebSocket POST protocol for request and response calls. The SDK covers both with `WebsocketClient` and `WebsocketAPIClient`.
+
+## [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
+
+Yes. [`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) is written in TypeScript and includes type definitions for requests, REST responses and WebSocket events. Import the clients and exported types from the same package.
 
 ## [How do I set up a Hyperliquid API wallet in Node.js?](/faq/how-do-i-set-up-a-hyperliquid-api-wallet-in-nodejs)
 
