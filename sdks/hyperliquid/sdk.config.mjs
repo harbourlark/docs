@@ -12,6 +12,7 @@ export default {
     { text: 'Account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
+    { text: 'MCP servers and AI agents', link: '/guides/mcp-server' },
   ],
   website: 'https://siebly.io/sdk/hyperliquid/javascript',
   tutorial: 'https://siebly.io/sdk/hyperliquid/javascript/tutorial',
