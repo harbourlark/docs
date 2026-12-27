@@ -1,9 +1,9 @@
 ---
 title: @@SDK@@ Node.js JavaScript API quickstart
-description: Use the @@SDK@@ JavaScript SDK in Node.js without a build step. Fetch REST market prices and subscribe to WebSocket streams with import or require.
+description: Use the @@SDK@@ API in Node.js with plain JavaScript. Create a REST price script, then optionally subscribe to WebSocket prices with import or require.
 ---
 
-# @@SDK@@ Node.js JavaScript API quickstart
+# Node.js / JavaScript quickstart
 
 Read a public @@SYMBOL@@ price with `@@PACKAGE@@`. No API key or TypeScript compiler is needed. @@PRICE_KIND@@
 

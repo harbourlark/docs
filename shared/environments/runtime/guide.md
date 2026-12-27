@@ -1,9 +1,9 @@
 ---
 title: @@SDK@@ @@TITLE@@ API quickstart
-description: Use the @@SDK@@ TypeScript and JavaScript SDK with @@TITLE@@ to run direct REST price requests and WebSocket subscriptions with cleanup.
+description: Use the @@SDK@@ API with @@TITLE@@. Create a direct REST price script and optionally receive a WebSocket update with cleanup.
 ---
 
-# @@SDK@@ @@TITLE@@ API quickstart
+# @@TITLE@@ quickstart
 
 Read a public @@SYMBOL@@ price with `@@PACKAGE@@`. No API key is needed. @@PRICE_KIND@@
 

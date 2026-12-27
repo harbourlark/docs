@@ -1,9 +1,9 @@
 ---
 title: @@SDK@@ React Native Expo API quickstart
-description: Use the @@SDK@@ TypeScript and JavaScript SDK in a React Native and Expo app to display public BTC REST and WebSocket prices on iOS and Android.
+description: Use the @@SDK@@ API in a React Native and Expo app. Display public BTC REST and WebSocket prices on iOS and Android.
 ---
 
-# @@SDK@@ React Native and Expo API quickstart
+# React Native and Expo quickstart
 
 Build an iOS and Android screen that reads a public @@SYMBOL@@ REST price and subscribes to WebSocket prices with `@@PACKAGE@@`. No API key is needed. @@PRICE_KIND@@
 

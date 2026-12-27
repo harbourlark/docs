@@ -1,9 +1,9 @@
 ---
 title: @@SDK@@ Vite JavaScript API quickstart
-description: Use the @@SDK@@ JavaScript SDK in a browser page built with Vite to display public BTC REST and WebSocket prices.
+description: Use the @@SDK@@ API in a plain JavaScript browser page built with Vite. Display public BTC REST and WebSocket prices.
 ---
 
-# @@SDK@@ Vite JavaScript API quickstart
+# Vite (plain JavaScript) quickstart
 
 Build a page that displays a public @@SYMBOL@@ REST price and live WebSocket updates from `@@PACKAGE@@`. No API key is needed. @@PRICE_KIND@@
 

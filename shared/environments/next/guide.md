@@ -1,9 +1,9 @@
 ---
 title: @@SDK@@ Next.js API quickstart
-description: Use the @@SDK@@ TypeScript and JavaScript SDK in a Next.js Node.js server Route Handler to fetch public BTC market prices.
+description: Use the @@SDK@@ API in a Next.js Node.js server Route Handler to return a public BTC price.
 ---
 
-# @@SDK@@ Next.js API quickstart
+# Next.js server quickstart
 
 Serve a public BTC price from a Next.js App Router Route Handler using `@@PACKAGE@@`. No API key is needed. @@PRICE_KIND@@ This example runs in the **Node.js server runtime**.
 
