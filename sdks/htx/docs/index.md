@@ -1,15 +1,15 @@
 ---
-title: "HTX API SDK for Node.js, JavaScript and TypeScript"
-description: "Open-source HTX API SDK for Node.js, JavaScript and TypeScript. Use @siebly/htx-api for HTX Spot and futures REST, market streams and WebSocket trading APIs."
+title: "HTX TypeScript & JavaScript SDK for Node.js"
+description: "Open-source HTX TypeScript and JavaScript SDK for Node.js (@siebly/htx-api). Typed REST, market streams and WebSocket trading clients for HTX Spot and futures APIs."
 ---
 
 <script setup>
 import sdk from './.vitepress/generated.json';
 </script>
 
-# HTX API SDK
+# HTX TypeScript & JavaScript API SDK
 
-[`@siebly/htx-api`](https://www.npmjs.com/package/@siebly/htx-api) provides JavaScript and TypeScript clients for HTX Spot and futures APIs. Read market data, access account balances, manage orders and subscribe to public and private WebSocket channels.
+[`@siebly/htx-api`](https://www.npmjs.com/package/@siebly/htx-api) provides TypeScript and JavaScript clients for HTX Spot and futures APIs. Read market data, access account balances, manage orders and subscribe to public and private WebSocket channels.
 
 <p class="sdk-release">JavaScript &amp; TypeScript <span>·</span> v{{ sdk.version }} <span>·</span> {{ sdk.license }} license</p>
 
@@ -31,3 +31,4 @@ Start with the [Node.js quickstart](/getting-started) to read a public Bitcoin/U
 - [Read Spot balances](/guides/authentication) and [receive private updates](/guides/private-streams).
 - [Manage Spot orders](/guides/orders) or [send WebSocket trading requests](/guides/websocket-api).
 - Choose a [runtime setup](/compatibility), including [Cloudflare Workers](/environments/cloudflare-workers), or browse the [API reference](/reference).
+- [Read the HTX SDK FAQ](/faq/) or visit the [HTX SDK overview on Siebly.com](https://siebly.com/sdk/htx/).

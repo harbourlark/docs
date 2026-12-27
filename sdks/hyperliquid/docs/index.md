@@ -1,15 +1,15 @@
 ---
-title: "Hyperliquid API SDK for Node.js, JavaScript and TypeScript"
-description: "The leading community maintained open-source JavaScript and TypeScript SDK for the Hyperliquid API. Documentation for REST and WebSocket, including Testnet, API wallets and streams."
+title: "Hyperliquid TypeScript & JavaScript SDK for Node.js"
+description: "Open-source Hyperliquid TypeScript and JavaScript SDK for Node.js (@siebly/hyperliquid-api). Typed REST, WebSocket streams, WebSocket API, perpetuals, Spot, HIP-3, Testnet and API wallet signing."
 ---
 
 <script setup>
 import sdk from './.vitepress/generated.json';
 </script>
 
-# Hyperliquid API SDK for JavaScript and TypeScript
+# Hyperliquid TypeScript & JavaScript API SDK
 
-[`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) is a Hyperliquid JavaScript SDK for Node.js, with TypeScript types included, covering Hyperliquid market data, account queries, signed trading actions and WebSocket subscriptions.
+[`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) is a Hyperliquid TypeScript and JavaScript SDK for Node.js covering perpetuals, Spot, HIP-3, market data, account queries, signed trading actions and WebSocket subscriptions. Use a dedicated API wallet with minimum required permissions when enabling authenticated actions.
 
 Start with a public price request, then add account access, orders or streaming updates as needed.
 
@@ -75,10 +75,11 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 - [Use Testnet](/guides/testing-environments).
 - [Stay within rate limits](/guides/rate-limits).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
+- [Read the Hyperliquid SDK FAQ](/faq/).
 - [Browse the complete API reference](/reference).
 
 ## Using the SDK
 
 [Error handling](/guides/errors) covers failed requests and rejected orders. [Production usage](/guides/production) covers retries, recovery and shutdown. Start with [Troubleshooting](/guides/troubleshooting) for a specific failure.
 
-For an overview of the [Hyperliquid JavaScript SDK](https://siebly.io/sdk/hyperliquid/javascript) and a longer walkthrough, see the [Hyperliquid JavaScript tutorial on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript/tutorial).
+For an overview of the [Hyperliquid JavaScript SDK](https://siebly.io/sdk/hyperliquid/javascript) ([Siebly.com](https://siebly.com/sdk/hyperliquid/)) and a longer walkthrough, see the [Hyperliquid JavaScript tutorial on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript/tutorial).
