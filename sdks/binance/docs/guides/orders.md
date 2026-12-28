@@ -1,6 +1,6 @@
 ---
-title: "Binance API Spot orders with the SDK"
-description: "Place, query and cancel Spot orders on the Binance API with the SDK over REST, and follow fills on the user data stream. JavaScript examples."
+title: "Binance API Spot orders in TypeScript & JavaScript"
+description: "Place, query and cancel Spot orders on the Binance API in TypeScript and JavaScript with the binance npm SDK over REST, and follow fills on the user data stream."
 ---
 
 # Binance API Spot orders with the SDK {#place-your-first-spot-testnet-order}

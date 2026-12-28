@@ -76,6 +76,9 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 - [Stay within rate limits](/guides/rate-limits).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
 - [Read the Hyperliquid SDK FAQ](/faq/).
+- [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
+- [Use the Siebly SDKs from an MCP server or AI agent](/guides/mcp-server).
+- [Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot).
 - [Browse the complete API reference](/reference).
 
 ## Using the SDK
@@ -86,7 +89,7 @@ For an overview of the [Hyperliquid JavaScript SDK](https://siebly.io/sdk/hyperl
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 
-Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchange APIs. Each SDK has its own documentation on [docs.siebly.com](https://docs.siebly.com/), with a quickstart, guides and an API reference. See the [Siebly SDK overview on Siebly.io](https://siebly.io/) and [Siebly.com](https://siebly.com/).
+Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchange APIs. Each SDK has its own documentation on [docs.siebly.com](https://docs.siebly.com/), with a quickstart, guides and an API reference. To use several exchanges from one TypeScript program, see [crypto exchange APIs in TypeScript](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html). See the [Siebly SDK overview on Siebly.io](https://siebly.io/) and [Siebly.com](https://siebly.com/).
 
 | Exchange | Documentation | npm package | GitHub |
 | --- | --- | --- | --- |

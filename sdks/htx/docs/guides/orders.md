@@ -1,6 +1,6 @@
 ---
-title: "HTX Spot order management"
-description: "Validate Spot orders, preserve client identifiers, cancel orders and recover uncertain outcomes."
+title: "HTX Spot API orders in TypeScript & JavaScript"
+description: "Validate, submit, track and cancel Spot orders on the HTX API in TypeScript and JavaScript with @siebly/htx-api while preserving client order identifiers."
 ---
 
 # Spot order management

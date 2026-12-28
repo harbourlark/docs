@@ -1,6 +1,6 @@
 ---
-title: "Gate.io WebSocket subscriptions"
-description: "Subscribe to public ticker updates and handle Gate.io WebSocket connection recovery."
+title: "Gate.io WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to Gate.io WebSocket API public ticker updates in TypeScript and JavaScript with gateio-api, with automatic heartbeats and connection recovery."
 ---
 
 # WebSocket subscriptions

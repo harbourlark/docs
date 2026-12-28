@@ -13,6 +13,8 @@ faq:
     a: "Install @siebly/hyperliquid-api and create a RestClient. Public market data needs no credentials, account queries need the public account address, and signed actions such as orders need an approved API wallet private key plus the account address."
   - q: "Does Hyperliquid have a WebSocket API?"
     a: "Yes. Hyperliquid provides WebSocket subscriptions for live market and account streams, plus a WebSocket POST protocol for request and response calls. @siebly/hyperliquid-api covers both with WebsocketClient and WebsocketAPIClient."
+  - q: "Is there a Hyperliquid TypeScript SDK?"
+    a: "Yes. @siebly/hyperliquid-api on npm is an open-source, MIT-licensed Hyperliquid TypeScript SDK for Node.js. It is written in TypeScript and ships its own type definitions for request parameters, REST responses and WebSocket events, with no separate @types package."
   - q: "How do I set up a Hyperliquid API wallet in Node.js?"
     a: "Hyperliquid uses an API wallet (agent wallet) instead of an API key and secret pair. Approve a dedicated API wallet at app.hyperliquid.xyz/API, store its private key in an environment variable with minimum permissions and an expiry, and pass privateKey and accountAddress to RestClient."
   - q: "How do I place and cancel Hyperliquid orders in Node.js?"
@@ -51,6 +53,10 @@ Install `@siebly/hyperliquid-api` and create a `RestClient`. Public market data 
 
 Yes. Hyperliquid offers WebSocket subscriptions for live streams and a WebSocket POST protocol for request and response calls. The SDK covers both with `WebsocketClient` and `WebsocketAPIClient`.
 
+## [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
+
+Yes. [`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) is written in TypeScript and includes type definitions for requests, REST responses and WebSocket events. Import the clients and exported types from the same package.
+
 ## [How do I set up a Hyperliquid API wallet in Node.js?](/faq/how-do-i-set-up-a-hyperliquid-api-wallet-in-nodejs)
 
 Hyperliquid uses an approved API wallet (agent wallet) instead of an API key and secret pair. Pass the API wallet `privateKey` and your main `accountAddress` to `RestClient` via environment variables.
@@ -86,5 +92,7 @@ Use `RestClient` with `getPerpAssetContexts()`, `getFundingHistory()` and `getPr
 ## [How do I get Hyperliquid Spot prices in Node.js?](/faq/how-do-i-get-hyperliquid-spot-prices-in-nodejs)
 
 Call `getSpotAssetContexts()` on `RestClient` to list Spot pairs with mid prices. Most Spot pairs use identifiers such as `@107`, so map token indices to readable names such as HYPE/USDC.
+
+[Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot)
 
 [Hyperliquid API SDK documentation](/) · [Quickstart](/getting-started) · [Troubleshooting](/guides/troubleshooting)

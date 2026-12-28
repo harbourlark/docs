@@ -1,6 +1,6 @@
 ---
-title: "Kraken WebSocket subscriptions"
-description: "Subscribe to Kraken Spot ticker updates with automatic reconnects and default SDK logging."
+title: "Kraken WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to Kraken Spot v2 and Futures WebSocket API streams in TypeScript and JavaScript with @siebly/kraken-api, with automatic reconnects and resubscriptions."
 ---
 
 # Public streams (WebSocket) {#websocket-subscriptions}

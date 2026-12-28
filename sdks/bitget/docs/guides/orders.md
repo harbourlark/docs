@@ -1,6 +1,6 @@
 ---
-title: "Bitget UTA order management"
-description: "Place, observe, amend, cancel and recover a Unified Trading Account Spot order with V3."
+title: "Bitget UTA API orders in TypeScript & JavaScript"
+description: "Place, observe, amend, cancel and recover Unified Trading Account Spot orders on the Bitget API in TypeScript and JavaScript with bitget-api V3."
 ---
 
 # UTA order management

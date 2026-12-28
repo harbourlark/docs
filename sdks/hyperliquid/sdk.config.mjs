@@ -9,9 +9,11 @@ export default {
   guides: [
     { text: 'API key and API wallet', link: '/guides/api-key' },
     { text: 'Order management', link: '/guides/orders' },
+    { text: 'Trading bot in TypeScript', link: '/guides/trading-bot' },
     { text: 'Account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
+    { text: 'MCP servers and AI agents', link: '/guides/mcp-server' },
   ],
   website: 'https://siebly.io/sdk/hyperliquid/javascript',
   tutorial: 'https://siebly.io/sdk/hyperliquid/javascript/tutorial',

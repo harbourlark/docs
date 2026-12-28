@@ -1,6 +1,6 @@
 ---
-title: "HTX public WebSocket subscriptions"
-description: "Subscribe to public Spot market data, select connection keys and manage WebSocket lifecycle events."
+title: "HTX WebSocket API streams in TypeScript & JavaScript"
+description: "Subscribe to HTX WebSocket API public Spot market streams in TypeScript and JavaScript with @siebly/htx-api, including connection keys and automatic reconnect recovery."
 ---
 
 # Public streams

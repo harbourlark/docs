@@ -1,6 +1,6 @@
 ---
-title: "Hyperliquid API orders with the SDK"
-description: "Place and cancel a post-only BTC perpetual order through the Hyperliquid API with the SDK, on Testnet by default, and follow order updates and fills over WebSocket."
+title: "Hyperliquid API orders in TypeScript & JavaScript"
+description: "Place and cancel BTC perpetual orders on the Hyperliquid API in TypeScript and JavaScript with @siebly/hyperliquid-api, on Testnet by default, with live WebSocket fills."
 ---
 
 # Hyperliquid API orders with the SDK {#place-and-cancel-a-testnet-order}
@@ -112,3 +112,5 @@ This calls [`getOrderStatus()`](/api/classes/RestClient#getorderstatus) with the
 `unknownOid` means no order was found for that account and ID. Check order and fill history to resolve an uncertain submission. Closing the script or a WebSocket does not cancel an open order.
 
 [Account order updates](/guides/private-streams) · [Order results](/guides/errors#order-results) · [Production usage](/guides/production)
+
+To run these order calls from an automated strategy, see [Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot).

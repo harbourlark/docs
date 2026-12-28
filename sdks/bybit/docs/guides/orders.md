@@ -1,6 +1,6 @@
 ---
-title: "Bybit order management"
-description: "Submit and cancel a PostOnly limit order through REST, and follow order changes through a private WebSocket stream."
+title: "Bybit V5 API orders in TypeScript & JavaScript"
+description: "Submit and cancel a PostOnly limit order on the Bybit V5 API in TypeScript and JavaScript with bybit-api over REST, and follow order updates over a private WebSocket stream."
 ---
 
 # Order management {#place-and-cancel-a-testnet-order}

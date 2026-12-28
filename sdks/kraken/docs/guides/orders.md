@@ -1,6 +1,6 @@
 ---
-title: "Kraken order management"
-description: "Read Kraken Spot balances, prepare and submit orders, follow execution updates and cancel orders."
+title: "Kraken API orders in TypeScript & JavaScript"
+description: "Read Kraken Spot balances, validate and submit orders, follow execution updates and cancel orders in TypeScript and JavaScript with @siebly/kraken-api."
 ---
 
 # Order management {#validate-a-spot-order}
