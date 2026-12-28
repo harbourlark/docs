@@ -63,6 +63,7 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
 - [Browse the complete API reference](/reference).
 - [Use crypto exchange APIs in TypeScript across 10 exchanges](/guides/crypto-exchange-api-typescript).
+- [Build a crypto trading bot in TypeScript across 10 exchanges](/guides/crypto-trading-bot-typescript).
 
 For a longer walkthrough, see the [Binance JavaScript tutorial on Siebly.io](https://siebly.io/sdk/binance/javascript/tutorial).
 

@@ -342,6 +342,10 @@ export default {
     {
       "text": "Crypto exchange APIs in TypeScript",
       "link": "/guides/crypto-exchange-api-typescript"
+    },
+    {
+      "text": "Crypto trading bot in TypeScript",
+      "link": "/guides/crypto-trading-bot-typescript"
     }
   ]
 };

@@ -79,6 +79,7 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 - [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
 - [Use the Siebly SDKs from an MCP server or AI agent](/guides/mcp-server).
 - [Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot).
+- [TradingView webhook alerts to crypto exchange orders](/guides/tradingview-webhook).
 - [Browse the complete API reference](/reference).
 
 ## Using the SDK

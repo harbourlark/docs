@@ -110,4 +110,6 @@ Reading candles and streaming updates needs no credentials. Placing or cancellin
 - [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
 - [How do I use the Hyperliquid API in Node.js?](/faq/how-do-i-use-the-hyperliquid-api-in-nodejs)
 - [Use the Siebly SDKs from an MCP server or AI agent](/guides/mcp-server)
+- [TradingView webhook alerts to crypto exchange orders](/guides/tradingview-webhook)
+- [Crypto trading bot in TypeScript across 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
 - [Hyperliquid SDK overview on Siebly.com](https://siebly.com/sdk/hyperliquid/)
