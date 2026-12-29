@@ -37,7 +37,7 @@ The `.mjs` extension selects ES modules. For CommonJS, save a `.cjs` file and re
 
 The other guides show TypeScript examples, but TypeScript is not required to use the SDK. If you choose to run those examples as TypeScript, Node.js 24 can execute their erasable syntax directly without type checking. When copying an example that imports `./authenticated-client.js`, compile both TypeScript files with TypeScript first, or change that local import to `./authenticated-client.ts` for Node.js type stripping.
 
-[Choose a client](/clients) · [Market data](/guides/market-data) · [Troubleshooting](/guides/troubleshooting)
+[Complete Coinbase API guide in Node.js and TypeScript](/guides/coinbase-api-nodejs) · [Choose a client](/clients) · [Market data](/guides/market-data) · [Troubleshooting](/guides/troubleshooting)
 
 ## TypeScript integrations
 

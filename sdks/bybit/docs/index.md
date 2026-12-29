@@ -30,6 +30,7 @@ Follow the [Node.js quickstart](/getting-started) to read a public BTC price. It
 ## Next steps
 
 - [Run your first request](/getting-started).
+- [Follow the complete Bybit API guide in Node.js and TypeScript](/guides/bybit-api-nodejs).
 - [Read an order book](/guides/market-data).
 - [Subscribe to live market updates](/guides/websockets).
 - [Configure authentication](/guides/authentication).
