@@ -85,6 +85,7 @@ export default {
     { client: 'WebsocketAPIClient', method: 'submitNewOrder', guide: '/guides/websocket-api', title: 'WebSocket API requests' },
   ],
   guides: [
+    { text: 'Complete OKX API guide', link: '/guides/okx-api-nodejs' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },

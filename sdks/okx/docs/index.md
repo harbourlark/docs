@@ -27,6 +27,7 @@ Follow the [Node.js quickstart](/getting-started) to read a public Bitcoin price
 
 ## Next steps
 
+- [Follow the complete OKX API guide in Node.js and TypeScript](/guides/okx-api-nodejs).
 - [Read market data](/guides/market-data) or [stream tickers](/guides/websockets).
 - [Read account balances](/guides/authentication) and [subscribe to private account changes](/guides/private-streams).
 - [Place, amend and cancel orders](/guides/orders).
