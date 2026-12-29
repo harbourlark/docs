@@ -99,6 +99,7 @@ export default {
     })),
   ],
   guides: [
+    { text: 'Complete KuCoin API guide', link: '/guides/kucoin-api-nodejs' },
     { text: 'Spot order management', link: '/guides/orders' },
     {
       text: 'Private account updates (WebSocket)',
