@@ -42,3 +42,5 @@ The `.mjs` extension selects ES modules. For CommonJS, save a `.cjs` file and re
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->
 
 See [Demo trading](/guides/testing-environments#demo-trading) for setup, credentials and limitations.
+
+Follow the [complete Bitget API guide in Node.js and TypeScript](/guides/bitget-api-nodejs) for market data, live prices, balances and orders in one walkthrough.

@@ -27,6 +27,7 @@ Start with the [Node.js quickstart](/getting-started), which uses V3 to read a p
 
 ## Next steps
 
+- [Follow the complete Bitget API guide in Node.js and TypeScript](/guides/bitget-api-nodejs).
 - [Read public market data](/guides/market-data) or [subscribe to tickers](/guides/websockets).
 - [Read UTA or Classic account balances](/guides/authentication) and [subscribe to private updates](/guides/private-streams).
 - [Place, amend and cancel a UTA Spot order](/guides/orders).
