@@ -31,6 +31,7 @@ The [Node.js quickstart](/getting-started) reads a public Bitcoin price with pla
 
 ## Next steps
 
+- [Follow the complete Kraken API guide in Node.js and TypeScript](/guides/kraken-api-nodejs).
 - [Read Spot and Futures market data](/guides/market-data).
 - [Subscribe to ticker updates](/guides/websockets).
 - [Configure account access](/guides/authentication).
