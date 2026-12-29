@@ -70,6 +70,7 @@ export default {
     },
   ],
   guides: [
+    { text: 'Complete Gate.io API guide', link: '/guides/gateio-api-nodejs' },
     { text: 'Spot order management', link: '/guides/orders' },
     {
       text: 'Private account updates (WebSocket)',

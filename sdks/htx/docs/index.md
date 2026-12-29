@@ -27,6 +27,7 @@ Start with the [Node.js quickstart](/getting-started) to read a public Bitcoin/U
 
 ## Next steps
 
+- [Follow the complete HTX API guide in Node.js and TypeScript](/guides/htx-api-nodejs).
 - [Read market data](/guides/market-data) or [subscribe to prices](/guides/websockets).
 - [Read Spot balances](/guides/authentication) and [receive private updates](/guides/private-streams).
 - [Manage Spot orders](/guides/orders) or [send WebSocket trading requests](/guides/websocket-api).
