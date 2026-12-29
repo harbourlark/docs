@@ -39,6 +39,8 @@ The `.mjs` extension tells Node.js to use ES modules and `import`. In a CommonJS
 
 ## Next steps
 
+Follow the [complete Binance API guide in Node.js and TypeScript](/guides/binance-api-nodejs) for market data, live prices, balances and Testnet orders in one walkthrough.
+
 Read [Market data](/guides/market-data), select a [client](/clients), or [subscribe to WebSocket updates](/guides/websockets). If the request fails, start with [Troubleshooting](/guides/troubleshooting).
 
 [getSymbolPriceTicker reference](/api/classes/MainClient#getsymbolpriceticker)
