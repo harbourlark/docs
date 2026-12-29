@@ -214,6 +214,8 @@ Account data and trading calls are signed. Pass your API key and secret to the c
 
 For AI agents, the [crypto MCP server guide](https://docs.siebly.com/hyperliquid/guides/mcp-server.html) shows how to expose read-only order books from the same 10 SDKs as MCP tools.
 
+To collect account balances, export them to CSV and read Hyperliquid trade history, see the [crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html).
+
 ## Frequently asked questions
 
 ### What is a crypto exchange API?

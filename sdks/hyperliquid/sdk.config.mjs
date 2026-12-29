@@ -13,6 +13,7 @@ export default {
     { text: 'Trading bot in TypeScript', link: '/guides/trading-bot' },
     { text: 'TradingView webhooks', link: '/guides/tradingview-webhook' },
     { text: 'Account updates (WebSocket)', link: '/guides/private-streams' },
+    { text: 'Crypto portfolio API', link: '/guides/crypto-portfolio-api' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
     { text: 'MCP servers and AI agents', link: '/guides/mcp-server' },

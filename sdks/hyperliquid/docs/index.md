@@ -71,6 +71,7 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 - [Run your first request](/getting-started).
 - [Follow the complete Hyperliquid API guide in Node.js and TypeScript](/guides/hyperliquid-api-nodejs).
 - [Read market data, order books and candles](/guides/market-data).
+- [Read crypto portfolio balances across 10 exchanges](/guides/crypto-portfolio-api).
 - [Subscribe to WebSocket streams](/guides/websockets) or use the [WebSocket API](/guides/websocket-api).
 - [Set up an API wallet, the Hyperliquid API key](/guides/api-key), and [authenticate](/guides/authentication).
 - [Use Testnet](/guides/testing-environments).
