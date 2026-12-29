@@ -54,6 +54,7 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 ## Next steps
 
 - [Run your first request](/getting-started).
+- [Follow the complete Binance API guide in Node.js and TypeScript](/guides/binance-api-nodejs).
 - [Read market data, order books and klines](/guides/market-data).
 - [Subscribe to WebSocket streams](/guides/websockets) or use the [WebSocket API](/guides/websocket-api).
 - [Create an API key](/guides/api-key) and [authenticate](/guides/authentication).

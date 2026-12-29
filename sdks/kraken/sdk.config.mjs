@@ -161,6 +161,10 @@ export default {
   ],
   guides: [
     {
+      text: 'Complete Kraken API guide',
+      link: '/guides/kraken-api-nodejs',
+    },
+    {
       text: 'Order management',
       link: '/guides/orders',
     },

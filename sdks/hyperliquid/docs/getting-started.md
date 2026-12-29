@@ -74,6 +74,7 @@ The `.mjs` extension tells Node.js to use ES modules and `import`. For CommonJS,
 
 ## Next steps
 
+- [Follow the complete Hyperliquid API guide in Node.js and TypeScript](/guides/hyperliquid-api-nodejs).
 - [Read an order book or candle history](/guides/market-data).
 - [Stream prices over WebSocket](/guides/websockets).
 - [Choose a network and configure request timeouts](/guides/configuration).

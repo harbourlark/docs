@@ -29,6 +29,7 @@ Coinbase's API families have different accounts, credentials and protocols. The 
 
 ## Next steps
 
+- [Follow the complete Coinbase API guide in Node.js and TypeScript](/guides/coinbase-api-nodejs).
 - [Read market data](/guides/market-data) or [subscribe to updates](/guides/websockets).
 - [Configure credentials](/guides/authentication) and [manage orders](/guides/orders).
 - [Observe private account updates](/guides/private-streams).

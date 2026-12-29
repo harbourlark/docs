@@ -286,6 +286,10 @@ export default {
   ],
   "guides": [
     {
+      "text": "Complete Bybit API guide",
+      "link": "/guides/bybit-api-nodejs"
+    },
+    {
       "text": "Order management",
       "link": "/guides/orders"
     },

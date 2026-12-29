@@ -259,6 +259,7 @@ export default {
   },
   referenceExcludeProperties: ['affiliate_promotion_fee', 'referrer_id'],
   guides: [
+    { text: 'Complete Coinbase API guide', link: '/guides/coinbase-api-nodejs' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'Private account updates', link: '/guides/private-streams' },
   ],

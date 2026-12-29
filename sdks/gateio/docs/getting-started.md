@@ -42,3 +42,5 @@ The `.mjs` extension selects ES modules. For CommonJS, save a `.cjs` file, repla
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->
 
 See [TestNet](/guides/testing-environments#testnet) for testing credentials, client settings and limitations.
+
+Follow the [complete Gate.io API guide in Node.js and TypeScript](/guides/gateio-api-nodejs) for market data, live prices, balances and orders in one walkthrough.

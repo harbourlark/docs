@@ -44,3 +44,5 @@ The `.mjs` extension selects ES modules. For CommonJS, save a `.cjs` file, repla
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->
 
 See [Demo trading](/guides/testing-environments#demo-trading) for setup, credentials and limitations.
+
+Follow the [complete OKX API guide in Node.js and TypeScript](/guides/okx-api-nodejs) for market data, live prices, balances and demo orders in one walkthrough.

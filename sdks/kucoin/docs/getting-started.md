@@ -42,3 +42,5 @@ The `.mjs` extension selects ES modules. For CommonJS, save a `.cjs` file, repla
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->
 
 See [Test order validation](/guides/testing-environments#test-order) for the validation endpoint, or [Testing without orders](/guides/testing-environments#test-without-placing-orders) for offline recovery tests.
+
+Follow the [complete KuCoin API guide in Node.js and TypeScript](/guides/kucoin-api-nodejs) for market data, live prices, balances and orders in one walkthrough.

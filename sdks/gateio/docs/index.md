@@ -27,6 +27,7 @@ Follow the [Node.js quickstart](/getting-started) to read a public Bitcoin price
 
 ## Next steps
 
+- [Follow the complete Gate.io API guide in Node.js and TypeScript](/guides/gateio-api-nodejs).
 - [Read market data](/guides/market-data) or [stream tickers](/guides/websockets).
 - [Read account balances](/guides/authentication) and [subscribe to private updates](/guides/private-streams).
 - [Place, amend and cancel Spot orders](/guides/orders).

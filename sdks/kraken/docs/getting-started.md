@@ -46,3 +46,5 @@ The `.mjs` extension selects ES modules. In a CommonJS `.cjs` file, use `const {
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->
 
 See [Testing without orders](/guides/testing-environments#test-without-placing-orders) for ways to validate your integration without placing orders.
+
+Follow the [complete Kraken API guide in Node.js and TypeScript](/guides/kraken-api-nodejs) for market data, live prices, balances and orders in one walkthrough.

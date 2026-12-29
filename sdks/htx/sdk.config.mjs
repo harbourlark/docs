@@ -47,6 +47,7 @@ export default {
     { client: 'WebsocketAPIClient', method: 'submitSpotOrder', guide: '/guides/websocket-api', title: 'Submit a Spot WebSocket order' },
   ],
   guides: [
+    { text: 'Complete HTX API guide', link: '/guides/htx-api-nodejs' },
     { text: 'Spot order management', link: '/guides/orders' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },

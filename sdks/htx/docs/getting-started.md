@@ -46,3 +46,5 @@ The `.mjs` extension selects ES modules. In a CommonJS `.cjs` file, use `const {
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->
 
 See [Testing without orders](/guides/testing-environments#test-without-placing-orders) for checks that do not submit trades.
+
+Follow the [complete HTX API guide in Node.js and TypeScript](/guides/htx-api-nodejs) for market data, live prices, balances and orders in one walkthrough.

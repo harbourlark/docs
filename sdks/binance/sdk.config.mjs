@@ -312,6 +312,10 @@ export default {
   ],
   "guides": [
     {
+      "text": "Complete Binance API guide",
+      "link": "/guides/binance-api-nodejs"
+    },
+    {
       "text": "API key setup",
       "link": "/guides/api-key"
     },
