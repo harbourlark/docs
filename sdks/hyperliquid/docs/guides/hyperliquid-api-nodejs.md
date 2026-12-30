@@ -50,6 +50,8 @@ The SDK chooses the exchange hosts from its configuration, so your code does not
 
 ## Read Hyperliquid market data {#market-data}
 
+For every perpetual, HIP-3 and Spot market, with CSV and JSON exports and a local API, see the [Hyperliquid market data explorer](https://docs.siebly.com/hyperliquid/guides/market-data.html#hyperliquid-market-data-api).
+
 Save this program as `hyperliquid-market-data.ts`. It reads the BTC perpetual order book, hourly candles, mark price, funding and open interest, plus the HYPE/USDC Spot price.
 
 <<< @/../examples/hyperliquid-api-nodejs-market-data.ts

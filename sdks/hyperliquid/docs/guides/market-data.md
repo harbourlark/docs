@@ -1,9 +1,23 @@
 ---
-title: "Hyperliquid API market data with the SDK"
-description: "Read Hyperliquid API market data with the SDK over REST: mid prices, L2 order books, recent trades, candles and funding rates. No wallet required. JavaScript examples."
+title: "Hyperliquid API Market Data in TypeScript & JavaScript"
+titleTemplate: ":title | Siebly Docs"
+description: "Get Hyperliquid API market data in Node.js and TypeScript: prices, perpetuals, Spot, HIP-3, order books, open interest, candles and funding, with a downloadable market explorer."
+faq:
+  - q: "How do I get Hyperliquid market data with JavaScript?"
+    a: "Install @siebly/hyperliquid-api and use RestClient to read mid prices, order books, candles, recent trades, open interest and funding. Use WebsocketClient to receive continuous updates."
+  - q: "Does the Hyperliquid API require a wallet or API key for market data?"
+    a: "No. The public market data requests in this guide are read-only and do not need a wallet address, private key or API key."
+  - q: "How do I get data for all Hyperliquid markets, including Spot and HIP-3?"
+    a: "Call getPerpAssetContexts for the main perpetuals, pass each HIP-3 DEX name returned by getPerpDexs to the same method, and call getSpotAssetContexts for Spot markets."
+  - q: "How much historical candle data does the Hyperliquid API return?"
+    a: "Hyperliquid returns only the most recent 5,000 candles for a market and interval. Store candles as they arrive if your application needs a longer history."
+  - q: "How do I download Hyperliquid market data to CSV?"
+    a: "Run the export command in this guide to save market catalogues, candles and funding history as CSV and JSON files, or download CSV files from the local dashboard."
 ---
 
 # Hyperliquid API market data with the SDK {#market-data}
+
+The [Hyperliquid TypeScript SDK](https://www.npmjs.com/package/@siebly/hyperliquid-api) from [Siebly](https://siebly.com) reads public market data across perpetual, HIP-3 and Spot markets. See the [market data explorer](#hyperliquid-market-data-api) for a complete application.
 
 Use `RestClient` for public HTTP requests. These examples do not need account credentials.
 
@@ -62,6 +76,94 @@ Hyperliquid settles perpetual funding every hour, so the `funding` field from `g
 
 [getFundingHistory reference](/api/classes/RestClient#getfundinghistory) · [getPredictedFundingRates reference](/api/classes/RestClient#getpredictedfundingrates) · [Crypto funding rate API for 10 exchanges](/guides/crypto-funding-rate-api)
 
+## Build a Hyperliquid market data API and explorer {#hyperliquid-market-data-api}
+
+The following Node.js program combines Hyperliquid perpetual, HIP-3 and Spot markets into one searchable catalogue. Use it to filter and sort every active market, inspect a single market, download CSV and JSON files, or run a local browser dashboard and JSON API.
+
+### Install and run
+
+Create a project with Node.js 22.18 or later, which can run TypeScript files directly:
+
+```bash
+mkdir hyperliquid-market-data
+cd hyperliquid-market-data
+npm init -y
+npm pkg set type=module
+npm install @siebly/hyperliquid-api
+npm install --save-dev typescript @types/node
+```
+
+Copy the complete program at the end of this section into `hyperliquid-market-data-api.ts`, then run one of these commands:
+
+```bash
+node hyperliquid-market-data-api.ts markets --limit 20
+node hyperliquid-market-data-api.ts markets --type spot --search HYPE
+node hyperliquid-market-data-api.ts markets --type hip3 --dex xyz --sort openInterestValue
+node hyperliquid-market-data-api.ts markets --type perpetual --sort fundingHourly --min-volume 1000000
+node hyperliquid-market-data-api.ts detail --market "HYPE/USDC" --interval 15m --candles 96
+node hyperliquid-market-data-api.ts detail --market perp:BTC --days 30
+node hyperliquid-market-data-api.ts export --market BTC --out ./hyperliquid-data
+node hyperliquid-market-data-api.ts serve --port 8080
+```
+
+### Filter and sort markets
+
+| Option | Meaning |
+| --- | --- |
+| `--type` | `all` (default), `perpetual` for the main perpetual DEX, `hip3` or `spot` |
+| `--dex` | Name of a HIP-3 DEX, such as `xyz` |
+| `--search` | Case-insensitive match against the readable symbol or API coin name |
+| `--min-volume` | Minimum 24-hour trading volume in the market's quote or collateral currency |
+| `--sort` | `volume24h` (default), `change24hPercent`, `openInterestValue`, `fundingHourly`, `price` or `symbol` |
+| `--order` | `asc` or `desc`; symbols default to ascending and other fields to descending |
+| `--limit`, `--offset` | Page of results; the default limit is 50, except for exports, which default to 5,000 |
+| `--format` | `table` (default) or `json` for the `markets` command |
+
+Each market has an unambiguous `id`: `perp:BTC`, `spot:@107` or `hip3:xyz:XYZ100`. The `detail` command accepts this ID, the API coin name or a readable Spot pair. If a name matches more than one market, the program lists the matching IDs.
+
+Perpetual contexts match metadata by array position, which is retained while skipping delisted markets. Spot contexts are matched by coin name because their order can differ from the metadata. The price field uses the mid price and falls back to the mark price. Fields that do not apply to Spot, such as funding and open interest, are `null`. Markets from different HIP-3 DEXs can use different collateral tokens, so check `quote` before comparing their values.
+
+### Inspect order book depth, candles, trades and funding
+
+For one market, the program requests the L2 order book, candles and recent trades together. Perpetual markets also include funding history.
+
+- **Order book:** best bid and ask, spread in price units and basis points, and bid and ask depth across all returned levels and within 0.5% and 1% of the midpoint. Depth covers only the levels returned by the API.
+- **Candles:** OHLCV data and trade counts, with a `closed` flag so you can exclude the unfinished candle. Use `--interval` (default `1h`) and `--candles` (default 48, maximum 1,000). Weekly intervals start on a schedule that may differ from the requested start, so the returned count can vary.
+- **Recent trades:** buy and sell volume and the volume-weighted price of the returned public trades only.
+- **Funding:** paginated hourly settlements for `--days` from 1 to 90 (default 3), with cumulative and average rates. The current funding rate is converted to eight-hour and annualised equivalents. Check `funding.complete` to see whether every requested settlement was retrieved.
+
+### Export data
+
+`export` saves `markets.json` and `markets.csv` using the same filters and sorting as `markets`. Add `--market` to save that market's full details to `market.json`, its candles to `candles.csv` and, for perpetuals, its funding history to `funding.csv`. Running the command again overwrites files with the same names in the selected directory.
+
+### Serve the dashboard and JSON API
+
+Open `http://127.0.0.1:8080` after starting `serve`. The dashboard refreshes every 30 seconds and opens market details when you select a market. The server listens only on `127.0.0.1`.
+
+| Endpoint | Response |
+| --- | --- |
+| `/api/markets?type=spot&limit=20` | Filtered markets, total count and any unavailable DEXs |
+| `/api/markets.csv?type=hip3` | Matching markets as a CSV download |
+| `/api/market?market=perp%3ABTC&interval=1h&days=7` | Details for one market as JSON |
+| `/api/market.csv?market=spot%3A%40107` | Candles for one market as a CSV download |
+| `/health` | Server health |
+
+HTTP filters use `minVolume` instead of the command-line `--min-volume`. A WebSocket stream is a better fit when you need every price change; see the [Hyperliquid WebSocket guide](/guides/websockets).
+
+
+
+### Reuse the market data reader
+
+Another module can import `HyperliquidMarketData`, `filterMarkets` and `createMarketDataServer` from this file. Call `catalogue()` for all markets or `detail()` for a single market. Importing the program does not start the command-line interface.
+
+### Caching and rate limits
+
+The catalogue is cached for 30 seconds and each market detail response for 15 seconds. Concurrent requests for the same data share one pending request. HIP-3 DEXs are read with at most three concurrent requests. If one HIP-3 DEX fails, the catalogue returns the remaining markets and names the failed DEX in `unavailable`. See [rate limits](/guides/rate-limits) and [error handling](/guides/errors).
+
+### Complete Hyperliquid market data program
+
+<<< @/../examples/hyperliquid-market-data-api.ts
+
 ## Asset names
 
 Use `BTC` for a native perpetual, `@107` for a native Spot identifier, or a `dex:COIN` name for a HIP-3 market. `getOrderBook`, `getCandles` and `getFundingHistory` can resolve readable Spot aliases through metadata. Other Info methods and stream subscriptions pass `coin` through unchanged.
@@ -95,3 +197,25 @@ The resolver caches metadata. Call `refreshAssetMetadata` after a new listing or
 - [List crypto trading pairs and map symbols](/guides/crypto-trading-pairs-api)
 - [Get Bitcoin and crypto prices](/guides/crypto-price-api)
 - [Read crypto futures and open interest](/guides/crypto-futures-api)
+
+## Frequently asked questions
+
+### How do I get Hyperliquid market data with JavaScript?
+
+Install @siebly/hyperliquid-api and use RestClient to read mid prices, order books, candles, recent trades, open interest and funding. Use WebsocketClient to receive continuous updates.
+
+### Does the Hyperliquid API require a wallet or API key for market data?
+
+No. The public market data requests in this guide are read-only and do not need a wallet address, private key or API key.
+
+### How do I get data for all Hyperliquid markets, including Spot and HIP-3?
+
+Call getPerpAssetContexts for the main perpetuals, pass each HIP-3 DEX name returned by getPerpDexs to the same method, and call getSpotAssetContexts for Spot markets.
+
+### How much historical candle data does the Hyperliquid API return?
+
+Hyperliquid returns only the most recent 5,000 candles for a market and interval. Store candles as they arrive if your application needs a longer history.
+
+### How do I download Hyperliquid market data to CSV?
+
+Run the export command in this guide to save market catalogues, candles and funding history as CSV and JSON files, or download CSV files from the local dashboard.
