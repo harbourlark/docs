@@ -290,6 +290,10 @@ export default {
       "link": "/guides/bybit-api-nodejs"
     },
     {
+      "text": "Bybit Margin API",
+      "link": "/guides/bybit-margin-api"
+    },
+    {
       "text": "Bybit Earn API",
       "link": "/guides/bybit-earn-api"
     },
