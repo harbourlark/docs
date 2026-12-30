@@ -1,19 +1,51 @@
 import ts from 'typescript';
 import path from 'node:path';
-import { readdirSync } from 'node:fs';
-import { context } from './context.mjs';
+import { accessSync, readdirSync, readFileSync } from 'node:fs';
+import { catalogue, context, root } from './context.mjs';
+import { publishedPackage } from './releases.mjs';
 import { compilerConfig } from './compiler.mjs';
+import { readReleaseVersions } from './release-manifest.mjs';
 
 const { sdk, sdkRoot, content } = await context(process.env.SDK_ID);
 const parsed = compilerConfig(sdkRoot, sdk.tsconfig);
 const examples = readdirSync(path.join(content, 'examples')).filter((file) => file.endsWith('.ts'));
 if (!examples.length) throw new Error('At least one checked example is required.');
-const program = ts.createProgram(examples.map((file) => path.join(content, 'examples', file)), {
+const files = examples.map((file) => path.join(content, 'examples', file));
+const imported = new Set(files.flatMap((file) =>
+  ts.preProcessFile(readFileSync(file, 'utf8'), true, true).importedFiles.map((entry) => entry.fileName)));
+
+// Cross-exchange examples resolve other Siebly SDKs from the same pinned releases.
+const siblingPaths = {};
+const siblings = (await catalogue()).filter((other) =>
+  other.id !== process.env.SDK_ID && imported.has(other.packageName));
+if (siblings.length) {
+  let records = {};
+  try { records = JSON.parse(readFileSync(path.join(root, '.work/releases.json'), 'utf8')); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
+  const versions = await readReleaseVersions();
+  for (const other of siblings) {
+    const record = records[other.id];
+    if (!record) throw new Error(`Prepare ${other.packageName} with npm run build:release before checking cross-exchange examples.`);
+    const pkg = JSON.parse(readFileSync(path.join(record.sourcePath, 'package.json'), 'utf8'));
+    if (pkg.name !== other.packageName || pkg.version !== record.version || pkg.version !== versions[other.packageName]) {
+      throw new Error(`Prepared source does not match the pinned release of ${other.packageName}.`);
+    }
+    const published = await publishedPackage(other.id, record);
+    const publishedPkg = JSON.parse(readFileSync(path.join(published, 'package.json'), 'utf8'));
+    if (publishedPkg.name !== other.packageName || publishedPkg.version !== pkg.version) {
+      throw new Error(`Published package does not match the pinned release of ${other.packageName}.`);
+    }
+    siblingPaths[other.packageName] = [published];
+  }
+}
+
+const program = ts.createProgram(files, {
   ...parsed.options,
   ignoreDeprecations: '6.0',
   rootDir: undefined, outDir: undefined, noEmit: true,
   paths: {
     [sdk.packageName]: [path.join(sdkRoot, sdk.entryPoint)],
+    ...siblingPaths,
     ...Object.fromEntries((sdk.exampleDependencies || []).map((name) =>
       [name, [path.join(sdkRoot, 'node_modules', name)]])),
   },
