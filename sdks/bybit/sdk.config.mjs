@@ -290,6 +290,10 @@ export default {
       "link": "/guides/bybit-api-nodejs"
     },
     {
+      "text": "Bybit Futures API",
+      "link": "/guides/bybit-futures-api"
+    },
+    {
       "text": "Order management",
       "link": "/guides/orders"
     },

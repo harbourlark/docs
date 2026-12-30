@@ -149,3 +149,7 @@ Linear contracts are typically settled in USDT or USDC, while inverse contracts 
 ### Can I get Bybit options data with the same SDK?
 
 Yes. Use category option with getInstrumentsInfo and getTickers. Pass an underlying coin such as BTC or ETH to retrieve its options chain.
+
+## Bybit futures and perpetual contracts
+
+See the [Bybit Futures API guide](/guides/bybit-futures-api) for contract rules, expiry dates, basis, funding and positions.
