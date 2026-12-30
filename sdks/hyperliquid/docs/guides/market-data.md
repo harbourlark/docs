@@ -46,7 +46,7 @@ The example prints the best bid and ask, or `null` for an empty side. A level co
 
 <<< @/../examples/candles.ts
 
-This example requests hourly BTC candles starting 24 hours ago. Times are Unix milliseconds. Only the most recent 5,000 candles are available.
+This example requests hourly BTC candles starting 24 hours ago. Times are Unix milliseconds. Only the most recent 5,000 candles are available. To download a date range from several exchanges and export it to CSV, see the [historical crypto data API guide](/guides/historical-crypto-data-api).
 
 [getCandles reference](/api/classes/RestClient#getcandles) · [Request parameters](/api/interfaces/GetCandlesRequest) · [Candle response](/api/interfaces/Candle)
 
