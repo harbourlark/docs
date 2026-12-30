@@ -316,6 +316,10 @@ export default {
       "link": "/guides/binance-api-nodejs"
     },
     {
+      "text": "Binance Margin API",
+      "link": "/guides/binance-margin-api"
+    },
+    {
       "text": "Binance Convert API",
       "link": "/guides/binance-convert-api"
     },
