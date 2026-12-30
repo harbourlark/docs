@@ -64,7 +64,7 @@ node gateio-market-data.ts
 
 REST methods return the response body directly, as an object or an array. Spot and Futures both name Bitcoin against Tether `BTC_USDT`. Futures methods also take `settle`, which selects the settlement currency. Futures order sizes are numbers of contracts: multiply a contract quantity by the contract's `quanto_multiplier` to convert it to the base currency.
 
-Gate.io returns Spot candles from oldest to newest. Their timestamps are Unix seconds, so multiply by 1,000 before creating a JavaScript `Date`. The last field of each candle indicates whether that interval has closed. See [Public market data](/guides/market-data).
+Gate.io returns Spot candles from oldest to newest. Their timestamps are Unix seconds, so multiply by 1,000 before creating a JavaScript `Date`. The last field of each candle indicates whether that interval has closed. See [Public market data](/guides/market-data). For multiple markets and longer ranges, [download Gate.io historical data](/guides/market-data#gateio-historical-data) as CSV or JSON.
 
 ## Stream live Gate.io prices {#live-prices}
 
