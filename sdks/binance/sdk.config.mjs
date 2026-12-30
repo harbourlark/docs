@@ -316,6 +316,10 @@ export default {
       "link": "/guides/binance-api-nodejs"
     },
     {
+      "text": "Binance SDK migration",
+      "link": "/guides/binance-sdk-migration"
+    },
+    {
       "text": "Binance Earn and Staking API",
       "link": "/guides/binance-earn-api"
     },
