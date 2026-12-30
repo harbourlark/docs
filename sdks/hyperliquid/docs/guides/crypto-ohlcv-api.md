@@ -205,6 +205,7 @@ Use the historical crypto data API guide to download closed candles for a chosen
 
 ## Related crypto chart data guides
 
+- [Read and record crypto trades and tick data](/guides/crypto-trades-api).
 - [Download historical crypto data and export OHLCV candles](/guides/historical-crypto-data-api).
 - [Stream live crypto prices with WebSocket](/guides/crypto-websocket-api).
 - [Read crypto prices from 10 exchanges](/guides/crypto-price-api).

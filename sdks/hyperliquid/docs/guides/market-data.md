@@ -40,6 +40,8 @@ The example prints the best bid and ask, or `null` for an empty side. A level co
 
 `getRecentTrades()` returns the latest public trades for one coin, newest first. In a check on 27 November 2026 it returned the last 10 BTC trades. Each trade has `px` and `sz` as decimal strings, `time` in milliseconds, `side` (`B` for bid, `A` for ask), a trade id `tid`, the transaction `hash` and the two counterparty addresses in `users`. The request has weight 20, plus extra weight per 20 trades returned, so subscribe to `trades` on [WebSocket](/guides/websockets) instead of polling it.
 
+To collect and record trades from Hyperliquid and nine other exchanges, see the [crypto trades API guide](/guides/crypto-trades-api).
+
 [getRecentTrades reference](/api/classes/RestClient#getrecenttrades) · [Response fields](/api/interfaces/Trade)
 
 ## Candle history
