@@ -234,6 +234,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read and monitor Hyperliquid positions, margin and account history](/guides/hyperliquid-positions-api).
 - [Discover, stream and trade Hyperliquid HIP-3 markets](/guides/hyperliquid-hip3-api).
 - [Read Hyperliquid HYPE staking balances, validators and rewards](/guides/hyperliquid-staking-api).
+- [Track and make Hyperliquid deposits, withdrawals and transfers](/guides/hyperliquid-transfers-api).
 - [Subscribe to WebSocket streams](/guides/websockets) or use the [WebSocket API](/guides/websocket-api).
 - [Set up an API wallet, the Hyperliquid API key](/guides/api-key), and [authenticate](/guides/authentication).
 - [Use Testnet](/guides/testing-environments).

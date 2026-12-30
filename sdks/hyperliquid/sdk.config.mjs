@@ -13,6 +13,7 @@ export default {
     { text: 'Hyperliquid positions and account API', link: '/guides/hyperliquid-positions-api' },
     { text: 'Hyperliquid HIP-3 API', link: '/guides/hyperliquid-hip3-api' },
     { text: 'Hyperliquid staking API', link: '/guides/hyperliquid-staking-api' },
+    { text: 'Hyperliquid deposits, withdrawals and transfers API', link: '/guides/hyperliquid-transfers-api' },
     { text: 'API key and API wallet', link: '/guides/api-key' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'Trading bot in TypeScript', link: '/guides/trading-bot' },
