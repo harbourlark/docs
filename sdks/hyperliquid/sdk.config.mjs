@@ -8,6 +8,7 @@ export default {
   exampleDependencies: ['ethers'],
   guides: [
     { text: 'Complete Hyperliquid API guide', link: '/guides/hyperliquid-api-nodejs' },
+    { text: 'Hyperliquid lending API', link: '/guides/hyperliquid-lending-api' },
     { text: 'Hyperliquid JavaScript SDK', link: '/guides/hyperliquid-javascript-sdk' },
     { text: 'Hyperliquid Spot API', link: '/guides/hyperliquid-spot-api' },
     { text: 'Hyperliquid positions and account API', link: '/guides/hyperliquid-positions-api' },
