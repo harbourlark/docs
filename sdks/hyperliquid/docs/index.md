@@ -204,6 +204,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Download historical crypto data](/guides/historical-crypto-data-api) | Candles for a date range, exported to CSV, JSON or SQLite |
 | [Read crypto futures and open interest](/guides/crypto-futures-api) | Perpetual contract specifications, mark prices and index prices |
 | [Compare crypto funding rates](/guides/crypto-funding-rate-api) | Current and historical perpetual funding rates |
+| [Stream Hyperliquid markets and accounts over WebSocket](/guides/websockets#multi-market-service) | Live Hyperliquid prices, order books, trades, candles and account updates |
 | [Stream live crypto prices over WebSocket](/guides/crypto-websocket-api) | Price updates from every exchange in one program |
 
 ### Accounts and trading

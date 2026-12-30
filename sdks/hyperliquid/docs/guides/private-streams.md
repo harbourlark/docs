@@ -48,3 +48,5 @@ The SDK automatically reconnects and restores cached subscriptions. The example 
 After a connection gap, use REST to reconcile order and fill history with streamed updates. `reconnected` reports a restored connection, not a replay of missed events. Closing the stream does not cancel orders.
 
 [WebSocket subscriptions](/guides/websockets) · [Authentication](/guides/authentication) · [Production usage](/guides/production)
+
+For positions across all DEXs, Spot balances, funding and fills in one saved account state, run the [complete account stream](/guides/websockets#complete-account-stream).
