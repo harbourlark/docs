@@ -1,7 +1,7 @@
 ---
-title: "Coinbase market data and historical data API in TypeScript"
+title: "Coinbase market data API in TypeScript: Spot, Futures and historical data"
 titleTemplate: ":title | Siebly Docs"
-description: "Use the Coinbase API with the coinbase-api TypeScript and JavaScript SDK to read products and order books and download historical crypto prices and candlesticks to CSV and JSON."
+description: "Use the Coinbase API with the coinbase-api TypeScript and JavaScript SDK to explore Spot and Futures products, order books and trades, stream live prices and download historical crypto data to CSV and JSON."
 faq:
   - q: "How do I get historical crypto data from the Coinbase API?"
     a: "Call getPublicProductCandles() on CBAdvancedTradeClient from coinbase-api with a product ID, Unix start and end times in seconds, and a granularity. Split long ranges into pages of up to 300 candles."
@@ -11,6 +11,10 @@ faq:
     a: "Yes. The downloader in this guide saves candles for several products to candles.csv and candles.json, and reports missing intervals in summary.json."
   - q: "Why are some Coinbase candles missing?"
     a: "Coinbase can omit an interval when there were no trades for that product. The downloader reports these gaps and does not invent replacement candles."
+  - q: "How do I compare Coinbase Spot and Futures prices?"
+    a: "Use the compare command in the Coinbase market data program. It reads Spot and Futures order books and calculates the difference between Futures and Spot prices for the same quote currency."
+  - q: "Can I save live Coinbase WebSocket data without an API key?"
+    a: "Yes. The stream command reads public ticker, market trade or candle updates for several products and can append them to a JSON Lines file."
 ---
 
 # Market data
@@ -107,6 +111,91 @@ console.log(bitcoin.slice(0, 5));
 
 For ongoing price updates after downloading history, use [Coinbase WebSocket streams](/guides/websockets).
 
+## Explore Coinbase Spot and Futures market data {#coinbase-market-data-api}
+
+Use the [coinbase-api](https://www.npmjs.com/package/coinbase-api) Coinbase TypeScript SDK to discover Spot and Futures products, read trading rules, inspect order books and trades, download candles and save live WebSocket updates. The complete program is a command-line tool, a reusable module and a local dashboard. It uses public Advanced Trade endpoints and needs no API key.
+
+```sh
+npm install coinbase-api
+```
+
+Save the [complete program](#complete-coinbase-market-data-program) as `coinbase-market-data-api.mts` and run it with Node.js 24:
+
+```sh
+node coinbase-market-data-api.mts markets --quote USD --sort turnover --limit 10
+node coinbase-market-data-api.mts markets --quote EUR --search BTC
+node coinbase-market-data-api.mts markets --type futures --search BTC --format csv > coinbase-futures.csv
+node coinbase-market-data-api.mts product --symbol BTC-USD
+```
+
+Set `--type` to `spot` (the default) or `futures`. Write product IDs as `BTC-USD` or `BTC/USD`. Use the Futures market list to find a Futures product ID. Sort products by `turnover`, `change`, `volume`, `funding`, `interest` or `symbol`, and use `--min-turnover`, `--search` and `--quote` to filter them. Set `--quote ALL` to include every quote currency. Compare turnover only within one quote currency. Add `--include-inactive` to include products that are disabled or restricted. Product availability can vary by region and account.
+
+### Read Coinbase order book depth
+
+```sh
+node coinbase-market-data-api.mts book --symbol BTC-USD --limit 10 --amount 0.5
+node coinbase-market-data-api.mts book --symbol ETH-EUR --limit 20 --format csv
+```
+
+The program sorts both sides of the order book and reports cumulative size, the spread in basis points, imbalance across the displayed levels and depth near the mid price. Add `--amount` to estimate the average price against up to the requested number of levels, or 200 levels if that is greater. For Futures, give the amount in contracts; the estimate multiplies by the contract size to calculate the notional value. No order is sent.
+
+### Download and group Coinbase candles
+
+```sh
+node coinbase-market-data-api.mts candles --symbol BTC-USD --interval 1m --limit 600 --closed-only --format csv > coinbase-candles.csv
+node coinbase-market-data-api.mts candles --symbol ETH-USD --interval 15m --start 2026-12-01T00:00:00Z --end 2026-12-02T00:00:00Z --limit 100
+node coinbase-market-data-api.mts candles --symbol SOL-USD --interval 1h --limit 48 --group 3
+```
+
+The program pages through requests of up to 300 candles, retries temporary failures, removes duplicates and returns candles in chronological order. The end time is exclusive. Available intervals are `1m`, `5m`, `15m`, `30m`, `1h`, `2h`, `4h`, `6h` and `1d`. Use `--group` to combine candles into larger UTC-aligned intervals, and `--closed-only` to omit incomplete candles. JSON output includes an OHLCV summary, the standard deviation of returns between consecutive closed candles and a list of missing intervals. Missing candles are not filled in.
+
+### Read Coinbase trades and Futures open interest
+
+```sh
+node coinbase-market-data-api.mts trades --symbol BTC-USD --limit 100 --min-size 0.01
+node coinbase-market-data-api.mts trades --symbol BTC-USD --start 2026-12-29T12:00:00Z --end 2026-12-29T12:05:00Z
+node coinbase-market-data-api.mts funding --type futures --limit 20 --format csv
+```
+
+The trades command returns up to 1,000 public trades and summarises maker and taker sides. Coinbase reports the maker side of each trade, so the program derives the opposite taker side. The funding command lists Futures contracts with their contract sizes, expiry times and any open interest or funding data returned in the public product details. Unavailable values are `null`.
+
+### Compare and record Coinbase prices
+
+```sh
+node coinbase-market-data-api.mts compare --base BTC --format csv
+node coinbase-market-data-api.mts compare --base ETH --quote USD
+node coinbase-market-data-api.mts record --base BTC,ETH,SOL --count 10 --seconds 60 --file data/coinbase.jsonl
+```
+
+By default, `compare` reads Spot products quoted in USD, USDC, EUR and GBP, together with up to three Futures contracts ranked by turnover. It calculates each Futures mid price's difference from Spot only when both use the same quote currency. Prices are not converted between currencies. If one order book is unavailable, the other results are still returned. `record` appends these comparisons to a JSON Lines file until the requested count is reached or you press Ctrl+C.
+
+### Stream live Coinbase prices and trades
+
+```sh
+node coinbase-market-data-api.mts stream --symbol BTC-USD,ETH-USD --channel ticker --seconds 30
+node coinbase-market-data-api.mts stream --symbol BTC-USD --channel market_trades --seconds 60 --file data/coinbase-trades.jsonl
+node coinbase-market-data-api.mts stream --symbol BTC-USD --channel candles --seconds 60
+```
+
+The stream command subscribes to up to 20 products and writes each WebSocket update as JSON Lines. Add `--file` to append the updates to a file. The SDK reconnects the connection automatically. Updates missed during a disconnection are not restored; use the candle and trade commands to recover missing data. See [Coinbase WebSockets](/guides/websockets) for more details.
+
+### Run the local Coinbase dashboard
+
+```sh
+node coinbase-market-data-api.mts serve --port 8787
+curl 'http://127.0.0.1:8787/api/candles?symbol=ETH-USD&limit=5'
+```
+
+Open `http://127.0.0.1:8787` in a browser. The server listens only on the local computer. It provides API endpoints under `/api/` for `markets`, `product`, `book`, `candles`, `trades`, `funding` and `compare`. Add `format=csv` to download CSV. Identical requests share cached results for ten seconds.
+
+Import `CoinbaseMarketData`, `serveCoinbaseMarketData` or `streamCoinbaseMarketData` to reuse this program.
+
+### Complete Coinbase market data program {#complete-coinbase-market-data-program}
+
+<<< @/../examples/coinbase-market-data-api.ts
+
+[Siebly SDKs](https://siebly.io/) · [Siebly documentation and SDKs](https://siebly.com/) · [Coinbase Node.js guide](https://docs.siebly.com/coinbase/guides/coinbase-api-nodejs.html)
+
 ## Frequently asked questions
 
 ### How do I get historical crypto data from the Coinbase API?
@@ -126,6 +215,14 @@ Yes. The downloader in this guide saves candles for several products to candles.
 Coinbase can omit an interval when there were no trades for that product. The downloader reports these gaps and does not invent replacement candles.
 
 [Advanced Trade client reference](/api/classes/CBAdvancedTradeClient) · [Other API families](/products)
+
+### How do I compare Coinbase Spot and Futures prices?
+
+Use the compare command in the Coinbase market data program. It reads Spot and Futures order books and calculates the difference between Futures and Spot prices for the same quote currency.
+
+### Can I save live Coinbase WebSocket data without an API key?
+
+Yes. The stream command reads public ticker, market trade or candle updates for several products and can append them to a JSON Lines file.
 
 ## Coinbase and other exchanges: market data guides
 
