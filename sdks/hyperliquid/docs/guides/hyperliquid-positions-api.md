@@ -61,6 +61,8 @@ HIP-3 DEXs can use different collateral tokens. The program therefore groups lon
 
 The `account` command combines the position snapshot with Spot balances, subaccounts, vault holdings, staking and portfolio performance:
 
+For delegations, rewards and unstaking, see the [Hyperliquid staking API guide](/guides/hyperliquid-staking-api).
+
 ```sh
 node hyperliquid-positions-api.mts account --format json --out account-report
 ```
