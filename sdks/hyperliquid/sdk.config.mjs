@@ -19,6 +19,7 @@ export default {
     { text: 'Crypto order book API', link: '/guides/crypto-order-book-api' },
     { text: 'Crypto price API', link: '/guides/crypto-price-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
+    { text: 'Crypto OHLCV API', link: '/guides/crypto-ohlcv-api' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
     { text: 'AI crypto trading bot', link: '/guides/ai-crypto-trading-bot' },

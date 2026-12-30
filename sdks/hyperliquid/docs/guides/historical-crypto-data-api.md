@@ -163,4 +163,5 @@ An exchange can omit an interval when no trades occurred, or no longer retain da
 - [Hyperliquid API in Node.js and TypeScript](/guides/hyperliquid-api-nodejs)
 - [Crypto exchange API in TypeScript](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html)
 - [Crypto MCP server for AI agents](/guides/mcp-server)
+- [Build live candlestick charts from crypto OHLCV data](/guides/crypto-ohlcv-api)
 - [Hyperliquid SDK on Siebly.com](https://siebly.com/sdk/hyperliquid/)
