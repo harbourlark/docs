@@ -93,7 +93,7 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 - [Subscribe to WebSocket streams](/guides/websockets) or use the [WebSocket API](/guides/websocket-api).
 - [Create an API key](/guides/api-key) and [authenticate](/guides/authentication).
 - [Use Testnet or demo trading](/guides/testing-environments).
-- [Call the Futures API](/guides/futures-api).
+- [Build with the Binance Futures API](/guides/futures-api): USD-M and COIN-M market data, live streams, positions and orders.
 - [Stay within rate limits](/guides/rate-limits).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
 - [Browse the complete API reference](/reference).

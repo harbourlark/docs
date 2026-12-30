@@ -115,3 +115,5 @@ Use this for diagnosis or recovery, not after every order. If no ID is available
 [USD-M reference](/api/classes/USDMClient) · [Error handling](/guides/errors) · [Production usage](/guides/production)
 
 See [the crypto trading API guide](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html) to place and manage orders on Binance and nine other exchanges.
+
+To close a USD-M position with a conditional stop-loss or take-profit order, see [stop-loss and take-profit orders](/guides/futures-api#conditional-orders).
