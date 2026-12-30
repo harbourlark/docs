@@ -265,3 +265,5 @@ Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchan
 When an exchange uses API keys, restrict each key with a strict IP whitelist and grant only the minimum required permissions.
 
 Common questions: [Is there a Hyperliquid JavaScript SDK?](/faq/is-there-a-hyperliquid-javascript-sdk), [How do I use the Hyperliquid API in Node.js?](/faq/how-do-i-use-the-hyperliquid-api-in-nodejs) and [How do I get Hyperliquid Spot prices in Node.js?](/faq/how-do-i-get-hyperliquid-spot-prices-in-nodejs).
+
+To check a Testnet connection, compare networks and run a complete test order, see the [Hyperliquid Testnet API guide](/guides/testing-environments#hyperliquid-testnet-toolkit).

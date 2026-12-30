@@ -53,3 +53,5 @@ Mainnet is the default. For Testnet, approve an API wallet in the Testnet app, s
 | Nonce errors with several processes | Each process uses its own API wallet |
 
 [API wallets and signatures](/guides/authentication#api-keys) · [Testnet](/guides/testing-environments) · [Troubleshooting](/guides/troubleshooting)
+
+Verify a Testnet API wallet approval and run an optional test order with the [Hyperliquid Testnet toolkit](/guides/testing-environments#hyperliquid-testnet-toolkit).
