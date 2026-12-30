@@ -74,6 +74,8 @@ See [Use a proxy](/guides/proxies) for Node.js proxy configuration, and the [Sie
 
 ## More WebSocket examples {#more-examples}
 
+The [Hyperliquid JavaScript SDK guide](/guides/hyperliquid-javascript-sdk#dashboard) serves live prices, order books and trades to a browser from a plain JavaScript Node.js server.
+
 Runnable Node.js examples on Siebly.io:
 
 - [Public streams](https://siebly.io/examples/Hyperliquid/Websocket/ws-public)

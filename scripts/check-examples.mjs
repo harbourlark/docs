@@ -8,7 +8,7 @@ import { readReleaseVersions } from './release-manifest.mjs';
 
 const { sdk, sdkRoot, content } = await context(process.env.SDK_ID);
 const parsed = compilerConfig(sdkRoot, sdk.tsconfig);
-const examples = readdirSync(path.join(content, 'examples')).filter((file) => file.endsWith('.ts'));
+const examples = readdirSync(path.join(content, 'examples')).filter((file) => file.endsWith('.ts') || file.endsWith('.mjs'));
 if (!examples.length) throw new Error('At least one checked example is required.');
 const files = examples.map((file) => path.join(content, 'examples', file));
 const imported = new Set(files.flatMap((file) =>
@@ -42,6 +42,7 @@ if (siblings.length) {
 const program = ts.createProgram(files, {
   ...parsed.options,
   ignoreDeprecations: '6.0',
+  ...(examples.some((file) => file.endsWith('.mjs')) ? { allowJs: true } : {}),
   rootDir: undefined, outDir: undefined, noEmit: true,
   paths: {
     [sdk.packageName]: [path.join(sdkRoot, sdk.entryPoint)],

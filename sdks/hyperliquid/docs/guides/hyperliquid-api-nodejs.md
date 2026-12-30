@@ -166,6 +166,7 @@ Use WebsocketClient. It connects to public and private streams, reconnects after
 
 ## Where to go next
 
+- [Build a live dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)
 - [Hyperliquid API reference](/reference)
 - [Hyperliquid SDK overview on Siebly.com](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid JavaScript tutorial on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript/tutorial)

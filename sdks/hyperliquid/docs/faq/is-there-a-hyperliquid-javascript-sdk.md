@@ -48,6 +48,7 @@ See [WebSocket subscriptions](/guides/websockets) for order books, trades, candl
 
 ## Where to go next
 
+- [Build a live dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)
 - [Hyperliquid API SDK quickstart](/getting-started)
 - [Is there a Hyperliquid SDK for TypeScript and Node.js?](/faq/is-there-a-hyperliquid-sdk-for-typescript-and-nodejs)
 - [How do I use the Hyperliquid API in Node.js?](/faq/how-do-i-use-the-hyperliquid-api-in-nodejs)
