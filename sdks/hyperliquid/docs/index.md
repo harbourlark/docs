@@ -251,6 +251,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Use the Hyperliquid perpetuals API for futures markets, funding and positions](/guides/hyperliquid-perpetuals-api).
 - [Read and record Hyperliquid open interest across perpetual DEXs](/guides/hyperliquid-open-interest-api).
 - [Compare crypto exchange APIs, authentication and live market data across 10 exchanges](/guides/crypto-exchange-api-comparison).
+- [Read current, historical and live Hyperliquid prices](/guides/hyperliquid-price-api).
 - [Read, record and stream Hyperliquid order books for perpetual, Spot and HIP-3 markets](/guides/hyperliquid-order-book-api).
 - [Use the Hyperliquid Spot API for tokens, balances and Spot orders](/guides/hyperliquid-spot-api).
 - [Read and monitor Hyperliquid positions, margin and account history](/guides/hyperliquid-positions-api).
