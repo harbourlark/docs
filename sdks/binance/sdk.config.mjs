@@ -324,6 +324,10 @@ export default {
       "link": "/guides/binance-margin-api"
     },
     {
+      "text": "Binance Spot API",
+      "link": "/guides/binance-spot-api"
+    },
+    {
       "text": "Binance Convert API",
       "link": "/guides/binance-convert-api"
     },

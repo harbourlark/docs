@@ -92,6 +92,7 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 - [Read market data, order books and klines](/guides/market-data).
 - [Read Binance Simple Earn products, positions, rewards and staking holdings](/guides/binance-earn-api).
 - [Read Binance cross and isolated margin accounts, borrow, repay and place margin orders](/guides/binance-margin-api).
+- [Use the Binance Spot API for market data, balances and orders](/guides/binance-spot-api).
 - [Convert assets and export Binance Convert history](/guides/binance-convert-api).
 - [Compare crypto long/short ratios on Binance, Bybit and OKX](/guides/crypto-long-short-ratio-api).
 - [Read and monitor Binance open interest, long/short ratios and liquidations](/guides/binance-open-interest-api).
