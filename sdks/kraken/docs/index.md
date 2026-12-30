@@ -68,6 +68,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Follow the complete Kraken API guide in Node.js and TypeScript](/guides/kraken-api-nodejs).
 - [Read Spot and Futures market data](/guides/market-data).
 - [Read Kraken margin pairs and collateral and manage margin positions](/guides/kraken-margin-api).
+- [Use the Kraken Spot API for market data, balances and orders](/guides/kraken-spot-api).
 - [Explore Kraken Futures contracts, funding and positions](/guides/kraken-futures-api).
 - [Subscribe to ticker updates](/guides/websockets).
 - [Configure account access](/guides/authentication).
