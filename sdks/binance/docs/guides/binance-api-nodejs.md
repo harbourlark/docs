@@ -64,6 +64,8 @@ node binance-market-data.ts
 
 Binance returns klines as arrays. The first six values are the opening time, open, high, low, close and volume. Prices and quantities from most REST endpoints are strings. TypeScript narrows each trading rule by its `filterType`, which lets you read the price tick and quantity step without casting. For more Futures features, see the [Futures API guide](/guides/futures-api).
 
+To download a longer history for several Spot and Futures markets, use the [Binance historical data downloader](https://docs.siebly.com/binance/guides/market-data.html#binance-historical-data).
+
 ## Stream live Binance prices {#stream}
 
 Save this program as `binance-stream.ts`.
