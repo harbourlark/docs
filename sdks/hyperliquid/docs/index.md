@@ -248,6 +248,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Calculate Hyperliquid margin and set cross or isolated leverage](/guides/hyperliquid-margin-api).
 - [Place, cancel and track Hyperliquid TWAP orders](/guides/hyperliquid-twap-api).
 - [Read Hyperliquid lending reserves, interest rates and wallet borrowing data](/guides/hyperliquid-lending-api).
+- [Use the Hyperliquid perpetuals API for futures markets, funding and positions](/guides/hyperliquid-perpetuals-api).
 - [Use the Hyperliquid Spot API for tokens, balances and Spot orders](/guides/hyperliquid-spot-api).
 - [Read and monitor Hyperliquid positions, margin and account history](/guides/hyperliquid-positions-api).
 - [Discover, stream and trade Hyperliquid HIP-3 markets](/guides/hyperliquid-hip3-api).

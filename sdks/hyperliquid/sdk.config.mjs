@@ -27,6 +27,7 @@ export default {
     { text: 'Hyperliquid TWAP API', link: '/guides/hyperliquid-twap-api' },
     { text: 'Hyperliquid lending API', link: '/guides/hyperliquid-lending-api' },
     { text: 'Hyperliquid JavaScript SDK', link: '/guides/hyperliquid-javascript-sdk' },
+    { text: 'Hyperliquid Perpetuals API', link: '/guides/hyperliquid-perpetuals-api' },
     { text: 'Hyperliquid Spot API', link: '/guides/hyperliquid-spot-api' },
     { text: 'Hyperliquid positions and account API', link: '/guides/hyperliquid-positions-api' },
     { text: 'Hyperliquid HIP-3 API', link: '/guides/hyperliquid-hip3-api' },
