@@ -165,6 +165,10 @@ export default {
       link: '/guides/kraken-api-nodejs',
     },
     {
+      text: 'Kraken Futures API',
+      link: '/guides/kraken-futures-api',
+    },
+    {
       text: 'Order management',
       link: '/guides/orders',
     },

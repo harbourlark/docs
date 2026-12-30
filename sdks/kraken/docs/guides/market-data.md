@@ -152,3 +152,7 @@ The Kraken Spot OHLC endpoint returns up to 720 of the most recent candles for t
 Yes. Use SpotClient and DerivativesClient from @siebly/kraken-api. Their responses have different structures, which the complete program converts into consistent fields.
 
 [Siebly SDKs](https://siebly.io/) · [Siebly documentation and SDKs](https://siebly.com/) · [Kraken Node.js guide](https://docs.siebly.com/kraken/guides/kraken-api-nodejs.html)
+
+## Kraken Futures contracts and funding
+
+See the [Kraken Futures API guide](/guides/kraken-futures-api) for perpetual and dated contracts, basis, funding, historical candles and futures positions.
