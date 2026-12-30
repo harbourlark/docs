@@ -16,6 +16,7 @@ export default {
     { text: 'Crypto portfolio API', link: '/guides/crypto-portfolio-api' },
     { text: 'Crypto WebSocket API', link: '/guides/crypto-websocket-api' },
     { text: 'Historical crypto data API', link: '/guides/historical-crypto-data-api' },
+    { text: 'Crypto order book API', link: '/guides/crypto-order-book-api' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
     { text: 'AI crypto trading bot', link: '/guides/ai-crypto-trading-bot' },

@@ -21,7 +21,7 @@ An empty book falls back to the last trade price. Spot mids are included when `d
 
 <<< @/../examples/order-book.ts
 
-The response can be `null`, so check it before reading `levels`. The two arrays contain bids and asks, with up to 20 levels per side. Optional `nSigFigs` and `mantissa` parameters control aggregation.
+The response can be `null`, so check it before reading `levels`. The two arrays contain bids and asks, with up to 20 levels per side. Optional `nSigFigs` and `mantissa` parameters control aggregation. To compare order books across exchanges, see the [crypto order book API guide](/guides/crypto-order-book-api).
 
 The example prints the best bid and ask, or `null` for an empty side. A level contains `px` (price), `sz` (size) and `n` (number of orders). Prices and sizes are decimal strings. Illustrative output:
 

@@ -203,7 +203,7 @@ REST requests suit one-off reads. For continuous prices, order books and trades,
 - [Kraken WebSocket streams](https://docs.siebly.com/kraken/guides/websockets.html)
 - [HTX WebSocket streams](https://docs.siebly.com/htx/guides/websockets.html)
 
-The [crypto WebSocket API guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) streams all 10 exchanges in one program and displays the prices in a browser. The [historical crypto data API guide](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html) downloads OHLCV candles for a date range and exports them to CSV, JSON or SQLite.
+The [crypto WebSocket API guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) streams all 10 exchanges in one program and displays the prices in a browser. The [historical crypto data API guide](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html) downloads OHLCV candles for a date range and exports them to CSV, JSON or SQLite. The [crypto order book API guide](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html) calculates spreads, market depth and estimated order prices across the same 10 exchanges.
 
 ## Authentication, orders and test environments
 
