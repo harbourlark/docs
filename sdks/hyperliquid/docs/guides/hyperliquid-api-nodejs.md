@@ -186,3 +186,5 @@ Use WebsocketClient. It connects to public and private streams, reconnects after
 - [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
 - [Connect TradingView webhooks to crypto exchanges](/guides/tradingview-webhook)
 - [Use crypto exchange data in an MCP server](/guides/mcp-server)
+
+For take profit and stop loss, batch orders, modifications and position closing, see the [Hyperliquid order manager](/guides/orders#hyperliquid-order-manager).
