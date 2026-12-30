@@ -163,3 +163,4 @@ Yes. The same client supports [orders](/guides/orders), [Spot markets](/guides/h
 - [Read Hyperliquid positions and account history](/guides/hyperliquid-positions-api)
 - [Read Hyperliquid Spot markets and balances](/guides/hyperliquid-spot-api)
 - [Compare crypto portfolios across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html)
+- [Read and monitor Hyperliquid vaults](/guides/hyperliquid-vaults-api)
