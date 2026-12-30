@@ -8,6 +8,7 @@ export default {
   exampleDependencies: ['ethers'],
   guides: [
     { text: 'Complete Hyperliquid API guide', link: '/guides/hyperliquid-api-nodejs' },
+    { text: 'TradingView Crypto Datafeed', link: '/guides/tradingview-crypto-datafeed' },
     { text: 'Crypto Volatility API', link: '/guides/crypto-volatility-api' },
     { text: 'Crypto Volume API', link: '/guides/crypto-volume-api' },
     { text: 'Hyperliquid Token API', link: '/guides/hyperliquid-token-api' },
