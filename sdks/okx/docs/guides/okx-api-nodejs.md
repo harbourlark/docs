@@ -66,6 +66,8 @@ OKX identifies markets with an instrument ID, `instId`. Spot pairs join the two 
 
 On success, REST methods return the response's `data` array. OKX represents prices and quantities as decimal strings. Keep them as strings when sending orders. Candle timestamps are in milliseconds, and the last field of each candle indicates whether that candle is complete.
 
+To compare Spot and perpetual swaps across several assets or export all live markets, use the [OKX market data monitor](https://docs.siebly.com/okx/guides/market-data.html#okx-market-data-api).
+
 ## Stream live OKX prices {#live-prices}
 
 For continuously updated prices, subscribe to a WebSocket channel. Save this as `okx-stream.ts` and run `node okx-stream.ts`.
