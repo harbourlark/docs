@@ -63,6 +63,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 
 - [Follow the complete Bitget API guide in Node.js and TypeScript](/guides/bitget-api-nodejs).
 - [Read public market data](/guides/market-data) or [subscribe to tickers](/guides/websockets).
+- [Read and trade Bitget futures, leverage tiers and funding](/guides/bitget-futures-api).
 - [Read UTA or Classic account balances](/guides/authentication) and [subscribe to private updates](/guides/private-streams).
 - [Place, amend and cancel a UTA Spot order](/guides/orders).
 - [Send UTA WebSocket API commands](/guides/websocket-api).

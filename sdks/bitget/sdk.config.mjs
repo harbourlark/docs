@@ -111,6 +111,7 @@ export default {
   ],
   guides: [
     { text: 'Complete Bitget API guide', link: '/guides/bitget-api-nodejs' },
+    { text: 'Bitget Futures API', link: '/guides/bitget-futures-api' },
     { text: 'UTA order management', link: '/guides/orders' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
