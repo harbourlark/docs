@@ -1,6 +1,15 @@
 ---
 title: "HTX TypeScript & JavaScript SDK for Node.js"
 description: "Open-source HTX TypeScript and JavaScript SDK for Node.js (@siebly/htx-api). Typed REST, market streams and WebSocket trading clients for HTX Spot and futures APIs."
+faq:
+  - q: "How do I get started with the HTX API in TypeScript?"
+    a: "Install @siebly/htx-api, which includes TypeScript definitions and works with plain JavaScript. Start with SpotClient for public prices and no credentials. Choose the TypeScript project setup or the JavaScript project setup, then read the HTX API guide."
+  - q: "How do I use an HTX API key with the SDK?"
+    a: "Pass apiKey and apiSecret to SpotClient. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The HTX authentication guide has a complete example."
+  - q: "Can I test the HTX API without trading real funds?"
+    a: "The released HTX SDK connects to production services and has no testnet or demo switch. Begin with public market data, use a read-only key for account access, and test order handling with local fixtures. See HTX testing environments."
+  - q: "How do I use the HTX API together with other crypto exchanges?"
+    a: "Install the SDK for each exchange in the same application. The crypto exchange API guide reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the cross-exchange WebSocket guide."
 ---
 
 <script setup>
@@ -70,6 +79,24 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read HTX futures contracts and manage futures orders and positions](/guides/htx-futures-api).
 - Choose a [runtime setup](/compatibility), including [Cloudflare Workers](/environments/cloudflare-workers), or browse the [API reference](/reference).
 - [Read the HTX SDK FAQ](/faq/) or visit the [HTX SDK overview on Siebly.com](https://siebly.com/sdk/htx/).
+
+## HTX API and SDK questions {#api-faq}
+
+### How do I get started with the HTX API in TypeScript?
+
+Install `@siebly/htx-api`, which includes TypeScript definitions and works with plain JavaScript. Start with `SpotClient` for public prices and no credentials. Choose the [TypeScript project setup](/environments/typescript) or the [JavaScript project setup](/environments/node), then read the [HTX API guide](/guides/htx-api-nodejs).
+
+### How do I use an HTX API key with the SDK?
+
+Pass `apiKey` and `apiSecret` to `SpotClient`. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The [HTX authentication guide](/guides/authentication) has a complete example.
+
+### Can I test the HTX API without trading real funds?
+
+The released HTX SDK connects to production services and has no testnet or demo switch. Begin with public market data, use a read-only key for account access, and test order handling with local fixtures. See [HTX testing environments](/guides/testing-environments).
+
+### How do I use the HTX API together with other crypto exchanges?
+
+Install the SDK for each exchange in the same application. The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the [cross-exchange WebSocket guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

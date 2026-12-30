@@ -1,6 +1,15 @@
 ---
 title: "KuCoin TypeScript & JavaScript SDK for Node.js"
 description: "Open-source KuCoin TypeScript and JavaScript SDK for Node.js (kucoin-api). Typed REST and WebSocket clients for Spot, margin, futures and Unified Trading Account APIs."
+faq:
+  - q: "How do I get started with the KuCoin API in TypeScript?"
+    a: "Install kucoin-api, which includes TypeScript definitions and works with plain JavaScript. Start with SpotClient for public prices and no credentials. Choose the TypeScript project setup or the JavaScript project setup, then read the KuCoin API guide."
+  - q: "How do I use a KuCoin API key with the SDK?"
+    a: "Pass apiKey, apiSecret and apiPassphrase to SpotClient. Use apiRegion to select the routing for your KuCoin account. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The KuCoin authentication guide has a complete example."
+  - q: "Can I test the KuCoin API without trading real funds?"
+    a: "The KuCoin SDK does not provide a testnet or demo mode. SpotClient.submitHFOrderTest() checks a Spot order with live credentials without sending it to the matching engine. See KuCoin testing environments."
+  - q: "How do I use the KuCoin API together with other crypto exchanges?"
+    a: "Install the SDK for each exchange in the same application. The crypto exchange API guide reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the cross-exchange WebSocket guide."
 ---
 
 <script setup>
@@ -71,6 +80,24 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Send WebSocket API requests](/guides/websocket-api).
 - [Configure your clients](/guides/configuration), [prepare for production](/guides/production) or [browse the reference](/reference).
 - [Read the KuCoin SDK FAQ](/faq/) or visit the [KuCoin SDK overview on Siebly.com](https://siebly.com/sdk/kucoin/).
+
+## KuCoin API and SDK questions {#api-faq}
+
+### How do I get started with the KuCoin API in TypeScript?
+
+Install `kucoin-api`, which includes TypeScript definitions and works with plain JavaScript. Start with `SpotClient` for public prices and no credentials. Choose the [TypeScript project setup](/environments/typescript) or the [JavaScript project setup](/environments/node), then read the [KuCoin API guide](/guides/kucoin-api-nodejs).
+
+### How do I use a KuCoin API key with the SDK?
+
+Pass `apiKey`, `apiSecret` and `apiPassphrase` to `SpotClient`. Use `apiRegion` to select the routing for your KuCoin account. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The [KuCoin authentication guide](/guides/authentication) has a complete example.
+
+### Can I test the KuCoin API without trading real funds?
+
+The KuCoin SDK does not provide a testnet or demo mode. `SpotClient.submitHFOrderTest()` checks a Spot order with live credentials without sending it to the matching engine. See [KuCoin testing environments](/guides/testing-environments).
+
+### How do I use the KuCoin API together with other crypto exchanges?
+
+Install the SDK for each exchange in the same application. The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the [cross-exchange WebSocket guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

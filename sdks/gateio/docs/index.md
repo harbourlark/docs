@@ -1,6 +1,15 @@
 ---
 title: "Gate.io TypeScript & JavaScript SDK for Node.js"
 description: "Open-source Gate.io TypeScript and JavaScript SDK for Node.js (gateio-api). Typed V4 REST, market streams and WebSocket trading clients for Spot, margin and derivatives."
+faq:
+  - q: "How do I get started with the Gate.io API in TypeScript?"
+    a: "Install gateio-api, which includes TypeScript definitions and works with plain JavaScript. Start with RestClient for public prices and no credentials. Choose the TypeScript project setup or the JavaScript project setup, then read the Gate.io API guide."
+  - q: "How do I use a Gate.io API key with the SDK?"
+    a: "Pass your Gate.io API key and secret to RestClient, and set useTestnet: true only when those credentials belong to TestNet. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The Gate.io authentication guide has a complete example."
+  - q: "Can I test the Gate.io API without trading real funds?"
+    a: "Yes. Set useTestnet: true on each client and use separate Gate.io TestNet credentials. TestNet covers Spot and USDT perpetual futures; check the guide for supported products. See Gate.io testing environments."
+  - q: "How do I use the Gate.io API together with other crypto exchanges?"
+    a: "Install the SDK for each exchange in the same application. The crypto exchange API guide reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the cross-exchange WebSocket guide."
 ---
 
 <script setup>
@@ -70,6 +79,24 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Send WebSocket API requests](/guides/websocket-api).
 - [Configure your clients](/guides/configuration), [prepare for production](/guides/production) or [browse the reference](/reference).
 - [Read the Gate.io SDK FAQ](/faq/) or visit the [Gate.io SDK overview on Siebly.com](https://siebly.com/sdk/gateio/).
+
+## Gate.io API and SDK questions {#api-faq}
+
+### How do I get started with the Gate.io API in TypeScript?
+
+Install `gateio-api`, which includes TypeScript definitions and works with plain JavaScript. Start with `RestClient` for public prices and no credentials. Choose the [TypeScript project setup](/environments/typescript) or the [JavaScript project setup](/environments/node), then read the [Gate.io API guide](/guides/gateio-api-nodejs).
+
+### How do I use a Gate.io API key with the SDK?
+
+Pass your Gate.io API key and secret to `RestClient`, and set `useTestnet: true` only when those credentials belong to TestNet. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The [Gate.io authentication guide](/guides/authentication) has a complete example.
+
+### Can I test the Gate.io API without trading real funds?
+
+Yes. Set `useTestnet: true` on each client and use separate Gate.io TestNet credentials. TestNet covers Spot and USDT perpetual futures; check the guide for supported products. See [Gate.io testing environments](/guides/testing-environments).
+
+### How do I use the Gate.io API together with other crypto exchanges?
+
+Install the SDK for each exchange in the same application. The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the [cross-exchange WebSocket guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

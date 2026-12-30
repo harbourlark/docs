@@ -1,6 +1,15 @@
 ---
 title: "Coinbase TypeScript & JavaScript SDK for Node.js"
 description: "Open-source Coinbase TypeScript and JavaScript SDK for Node.js (coinbase-api). Typed REST and WebSocket clients for Advanced Trade and Global derivatives APIs."
+faq:
+  - q: "How do I get started with the Coinbase API in TypeScript?"
+    a: "Install coinbase-api, which includes TypeScript definitions and works with plain JavaScript. Start with CBAdvancedTradeClient for public prices and no credentials. Choose the TypeScript project setup or the JavaScript project setup, then read the Coinbase API guide."
+  - q: "How do I use a Coinbase API key with the SDK?"
+    a: "Pass the Coinbase Developer Platform key and secret as apiKey and apiSecret to CBAdvancedTradeClient. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The Coinbase authentication guide has a complete example."
+  - q: "Can I test the Coinbase API without trading real funds?"
+    a: "Coinbase Advanced Trade offers a static REST sandbox through useSandbox: true on CBAdvancedTradeClient. It returns predefined responses and does not simulate fills. Coinbase Exchange has a separate sandbox that supports WebSocket feeds. See Coinbase testing environments."
+  - q: "How do I use the Coinbase API together with other crypto exchanges?"
+    a: "Install the SDK for each exchange in the same application. The crypto exchange API guide reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the cross-exchange WebSocket guide."
 ---
 
 <script setup>
@@ -72,6 +81,24 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Choose another Coinbase API](/products).
 - [Prepare for production](/guides/production) or [browse the reference](/reference).
 - [Read the Coinbase SDK FAQ](/faq/) or visit the [Coinbase SDK overview on Siebly.com](https://siebly.com/sdk/coinbase/).
+
+## Coinbase API and SDK questions {#api-faq}
+
+### How do I get started with the Coinbase API in TypeScript?
+
+Install `coinbase-api`, which includes TypeScript definitions and works with plain JavaScript. Start with `CBAdvancedTradeClient` for public prices and no credentials. Choose the [TypeScript project setup](/environments/typescript) or the [JavaScript project setup](/environments/node), then read the [Coinbase API guide](/guides/coinbase-api-nodejs).
+
+### How do I use a Coinbase API key with the SDK?
+
+Pass the Coinbase Developer Platform key and secret as `apiKey` and `apiSecret` to `CBAdvancedTradeClient`. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The [Coinbase authentication guide](/guides/authentication) has a complete example.
+
+### Can I test the Coinbase API without trading real funds?
+
+Coinbase Advanced Trade offers a static REST sandbox through `useSandbox: true` on `CBAdvancedTradeClient`. It returns predefined responses and does not simulate fills. Coinbase Exchange has a separate sandbox that supports WebSocket feeds. See [Coinbase testing environments](/guides/testing-environments).
+
+### How do I use the Coinbase API together with other crypto exchanges?
+
+Install the SDK for each exchange in the same application. The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the [cross-exchange WebSocket guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

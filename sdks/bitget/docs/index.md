@@ -1,6 +1,15 @@
 ---
 title: "Bitget TypeScript & JavaScript SDK for Node.js"
 description: "Open-source Bitget TypeScript and JavaScript SDK for Node.js (bitget-api). Typed REST, streams and WebSocket trading clients for Unified Trading Account V3 and Classic V2."
+faq:
+  - q: "How do I get started with the Bitget API in TypeScript?"
+    a: "Install bitget-api, which includes TypeScript definitions and works with plain JavaScript. Start with RestClientV3 for public prices and no credentials. Choose the TypeScript project setup or the JavaScript project setup, then read the Bitget API guide."
+  - q: "How do I use a Bitget API key with the SDK?"
+    a: "Pass apiKey, apiSecret and apiPass to RestClientV3 for a Unified Trading Account, or to RestClientV2 for a Classic account. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The Bitget authentication guide has a complete example."
+  - q: "Can I test the Bitget API without trading real funds?"
+    a: "Yes. Create credentials in Bitget Demo mode and set demoTrading: true on each REST and WebSocket client. The SDK does not use a testnet flag for Bitget. See Bitget testing environments."
+  - q: "How do I use the Bitget API together with other crypto exchanges?"
+    a: "Install the SDK for each exchange in the same application. The crypto exchange API guide reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the cross-exchange WebSocket guide."
 ---
 
 <script setup>
@@ -70,6 +79,24 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Send UTA WebSocket API commands](/guides/websocket-api).
 - Choose a [runtime setup](/compatibility), including [Cloudflare Workers](/environments/cloudflare-workers), or browse the [API reference](/reference).
 - [Read the Bitget SDK FAQ](/faq/) or visit the [Bitget SDK overview on Siebly.com](https://siebly.com/sdk/bitget/).
+
+## Bitget API and SDK questions {#api-faq}
+
+### How do I get started with the Bitget API in TypeScript?
+
+Install `bitget-api`, which includes TypeScript definitions and works with plain JavaScript. Start with `RestClientV3` for public prices and no credentials. Choose the [TypeScript project setup](/environments/typescript) or the [JavaScript project setup](/environments/node), then read the [Bitget API guide](/guides/bitget-api-nodejs).
+
+### How do I use a Bitget API key with the SDK?
+
+Pass `apiKey`, `apiSecret` and `apiPass` to `RestClientV3` for a Unified Trading Account, or to `RestClientV2` for a Classic account. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The [Bitget authentication guide](/guides/authentication) has a complete example.
+
+### Can I test the Bitget API without trading real funds?
+
+Yes. Create credentials in Bitget Demo mode and set `demoTrading: true` on each REST and WebSocket client. The SDK does not use a `testnet` flag for Bitget. See [Bitget testing environments](/guides/testing-environments).
+
+### How do I use the Bitget API together with other crypto exchanges?
+
+Install the SDK for each exchange in the same application. The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the [cross-exchange WebSocket guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

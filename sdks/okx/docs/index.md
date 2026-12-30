@@ -1,6 +1,15 @@
 ---
 title: "OKX TypeScript & JavaScript SDK for Node.js"
 description: "Open-source OKX TypeScript and JavaScript SDK for Node.js (okx-api). Typed V5 REST, market streams and WebSocket trading clients for Spot, margin and derivatives."
+faq:
+  - q: "How do I get started with the OKX API in TypeScript?"
+    a: "Install okx-api, which includes TypeScript definitions and works with plain JavaScript. Start with RestClient for public prices and no credentials. Choose the TypeScript project setup or the JavaScript project setup, then read the OKX API guide."
+  - q: "How do I use an OKX API key with the SDK?"
+    a: "Pass apiKey, apiSecret and the passphrase as apiPass to RestClient. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The OKX authentication guide has a complete example."
+  - q: "Can I test the OKX API without trading real funds?"
+    a: "Yes. Create a demo API key, secret and passphrase in OKX Demo Trading, then set demoTrading: true on each client. Keep the same account market setting on REST and WebSocket clients. See OKX testing environments."
+  - q: "How do I use the OKX API together with other crypto exchanges?"
+    a: "Install the SDK for each exchange in the same application. The crypto exchange API guide reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the cross-exchange WebSocket guide."
 ---
 
 <script setup>
@@ -72,6 +81,24 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Send WebSocket API requests](/guides/websocket-api).
 - [Configure regional services](/guides/configuration), [prepare for production](/guides/production) or [browse the reference](/reference).
 - [Read the OKX SDK FAQ](/faq/) or visit the [OKX SDK overview on Siebly.com](https://siebly.com/sdk/okx/).
+
+## OKX API and SDK questions {#api-faq}
+
+### How do I get started with the OKX API in TypeScript?
+
+Install `okx-api`, which includes TypeScript definitions and works with plain JavaScript. Start with `RestClient` for public prices and no credentials. Choose the [TypeScript project setup](/environments/typescript) or the [JavaScript project setup](/environments/node), then read the [OKX API guide](/guides/okx-api-nodejs).
+
+### How do I use an OKX API key with the SDK?
+
+Pass `apiKey`, `apiSecret` and the passphrase as `apiPass` to `RestClient`. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The [OKX authentication guide](/guides/authentication) has a complete example.
+
+### Can I test the OKX API without trading real funds?
+
+Yes. Create a demo API key, secret and passphrase in OKX Demo Trading, then set `demoTrading: true` on each client. Keep the same account `market` setting on REST and WebSocket clients. See [OKX testing environments](/guides/testing-environments).
+
+### How do I use the OKX API together with other crypto exchanges?
+
+Install the SDK for each exchange in the same application. The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the [cross-exchange WebSocket guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

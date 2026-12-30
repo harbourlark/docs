@@ -1,6 +1,15 @@
 ---
 title: "Kraken TypeScript & JavaScript SDK for Node.js"
 description: "Open-source Kraken TypeScript and JavaScript SDK for Node.js (@siebly/kraken-api). Typed Spot and Futures REST and WebSocket clients with automatic signing and resubscription."
+faq:
+  - q: "How do I get started with the Kraken API in TypeScript?"
+    a: "Install @siebly/kraken-api, which includes TypeScript definitions and works with plain JavaScript. Start with SpotClient for public prices and no credentials. Choose the TypeScript project setup or the JavaScript project setup, then read the Kraken API guide."
+  - q: "How do I use a Kraken API key with the SDK?"
+    a: "Pass the Kraken API key and private key as apiKey and apiSecret to SpotClient. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The Kraken authentication guide has a complete example."
+  - q: "Can I test the Kraken API without trading real funds?"
+    a: "Kraken Spot has no public testnet. The validate: true option checks an authenticated Spot order on production without placing it in the market. See Kraken testing environments."
+  - q: "How do I use the Kraken API together with other crypto exchanges?"
+    a: "Install the SDK for each exchange in the same application. The crypto exchange API guide reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the cross-exchange WebSocket guide."
 ---
 
 <script setup>
@@ -77,6 +86,24 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
 - [Browse the API reference](/reference).
 - [Read the Kraken SDK FAQ](/faq/) or visit the [Kraken SDK overview on Siebly.com](https://siebly.com/sdk/kraken/).
+
+## Kraken API and SDK questions {#api-faq}
+
+### How do I get started with the Kraken API in TypeScript?
+
+Install `@siebly/kraken-api`, which includes TypeScript definitions and works with plain JavaScript. Start with `SpotClient` for public prices and no credentials. Choose the [TypeScript project setup](/environments/typescript) or the [JavaScript project setup](/environments/node), then read the [Kraken API guide](/guides/kraken-api-nodejs).
+
+### How do I use a Kraken API key with the SDK?
+
+Pass the Kraken API key and private key as `apiKey` and `apiSecret` to `SpotClient`. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The [Kraken authentication guide](/guides/authentication) has a complete example.
+
+### Can I test the Kraken API without trading real funds?
+
+Kraken Spot has no public testnet. The `validate: true` option checks an authenticated Spot order on production without placing it in the market. See [Kraken testing environments](/guides/testing-environments).
+
+### How do I use the Kraken API together with other crypto exchanges?
+
+Install the SDK for each exchange in the same application. The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the [cross-exchange WebSocket guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

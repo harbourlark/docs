@@ -1,6 +1,15 @@
 ---
 title: "Bybit TypeScript & JavaScript SDK for Node.js"
 description: "Open-source Bybit TypeScript and JavaScript SDK for Node.js (bybit-api). Typed V5 REST and WebSocket clients for Spot, perpetuals, options, account queries and order management."
+faq:
+  - q: "How do I get started with the Bybit API in TypeScript?"
+    a: "Install bybit-api, which includes TypeScript definitions and works with plain JavaScript. Start with RestClientV5 for public prices and no credentials. Choose the TypeScript project setup or the JavaScript project setup, then read the Bybit API guide."
+  - q: "How do I use a Bybit API key with the SDK?"
+    a: "Pass the API key and secret as key and secret to RestClientV5. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The Bybit authentication guide has a complete example."
+  - q: "Can I test the Bybit API without trading real funds?"
+    a: "Yes. Bybit has a separate Testnet (testnet: true) and Demo Trading (demoTrading: true, testnet: false). Each environment needs its own credentials. See Bybit testing environments."
+  - q: "How do I use the Bybit API together with other crypto exchanges?"
+    a: "Install the SDK for each exchange in the same application. The crypto exchange API guide reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the cross-exchange WebSocket guide."
 ---
 
 <script setup>
@@ -78,6 +87,24 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read the Bybit SDK FAQ](/faq/) or visit the [Bybit SDK overview on Siebly.com](https://siebly.com/sdk/bybit/).
 
 For a longer walkthrough, see the [Bybit JavaScript tutorial on Siebly.io](https://siebly.io/sdk/bybit/javascript/tutorial).
+
+## Bybit API and SDK questions {#api-faq}
+
+### How do I get started with the Bybit API in TypeScript?
+
+Install `bybit-api`, which includes TypeScript definitions and works with plain JavaScript. Start with `RestClientV5` for public prices and no credentials. Choose the [TypeScript project setup](/environments/typescript) or the [JavaScript project setup](/environments/node), then read the [Bybit API guide](/guides/bybit-api-nodejs).
+
+### How do I use a Bybit API key with the SDK?
+
+Pass the API key and secret as `key` and `secret` to `RestClientV5`. Keep credentials on your server, restrict the key with a strict IP whitelist, grant only the minimum required permissions and leave withdrawals disabled. The [Bybit authentication guide](/guides/authentication) has a complete example.
+
+### Can I test the Bybit API without trading real funds?
+
+Yes. Bybit has a separate Testnet (`testnet: true`) and Demo Trading (`demoTrading: true`, `testnet: false`). Each environment needs its own credentials. See [Bybit testing environments](/guides/testing-environments).
+
+### How do I use the Bybit API together with other crypto exchanges?
+
+Install the SDK for each exchange in the same application. The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. For continuous updates, use the [cross-exchange WebSocket guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

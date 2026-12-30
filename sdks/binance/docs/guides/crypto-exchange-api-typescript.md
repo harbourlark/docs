@@ -13,6 +13,14 @@ faq:
     a: "Yes. Install the SDK for each exchange and call each client separately. Each SDK keeps the exchange's own market names and response shapes, so map the fields you need, such as the last price, into your own type. Promise.allSettled lets the program continue when one exchange request fails."
   - q: "Do I need an API key to read crypto exchange prices?"
     a: "No. Public tickers, order books and candles need no credentials on these exchanges. Account data and orders need an API key, or an approved API wallet on Hyperliquid. Use a dedicated key, restrict it with a strict IP whitelist, grant only the minimum required permissions, and keep withdrawals disabled."
+  - q: "Can I use crypto exchange APIs with plain JavaScript?"
+    a: "Yes. All 10 Siebly SDK packages work with ES modules and CommonJS, so Node.js can load them with `import` or `require()`. Install only the exchanges your application uses. Each package also includes TypeScript definitions, which editors can use to check JavaScript files without a compilation step."
+  - q: "Can I test crypto exchange API orders without real funds?"
+    a: "Binance, Bybit, OKX, Bitget, Gate.io and Hyperliquid offer test or demo environments supported by their SDKs. Coinbase sandbox behaviour depends on the product. KuCoin and Kraken Spot support order validation, while the HTX SDK uses production services. See crypto exchange test environments for the settings each SDK uses."
+  - q: "How do I connect TradingView to a crypto exchange API?"
+    a: "TradingView can send alert webhooks to a public HTTPS endpoint that your application hosts. The receiver authenticates each alert, validates its contents and uses the selected exchange SDK to place an order. The TradingView webhook guide provides a complete receiver."
+  - q: "What should I do if an order request times out?"
+    a: "Check the order status and open orders before sending another order. The exchange may have accepted the original request even though your application did not receive the response. See Binance production guidance for recovering orders after a timeout."
 ---
 
 # Crypto exchange API in TypeScript: REST and WebSocket SDKs for 10 exchanges
@@ -222,6 +230,23 @@ For AI agents, the [crypto MCP server guide](https://docs.siebly.com/hyperliquid
 
 To collect account balances, export them to CSV and read Hyperliquid trade history, see the [crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html).
 
+## Test environments for each crypto exchange API {#test-environments}
+
+Configure the test environment on every REST and WebSocket client you create. A REST client's settings do not carry over to a separate WebSocket client.
+
+| Exchange | Testing option |
+| --- | --- |
+| Hyperliquid | Separate Testnet with `testnet: true` and a Testnet API wallet. [Hyperliquid Testnet](https://docs.siebly.com/hyperliquid/guides/testing-environments.html) |
+| Binance | Testnet with `testnet: true` or Demo Trading with `demoTrading: true`. [Binance testing](/guides/testing-environments) |
+| Bybit | Separate Testnet or Demo Trading, each with its own credentials. [Bybit testing](https://docs.siebly.com/bybit/guides/testing-environments.html) |
+| OKX | Demo trading with `demoTrading: true` and a demo API key, secret and passphrase. [OKX demo trading](https://docs.siebly.com/okx/guides/testing-environments.html) |
+| Bitget | Demo trading with `demoTrading: true` for Unified Trading Account or Classic clients. [Bitget demo trading](https://docs.siebly.com/bitget/guides/testing-environments.html) |
+| KuCoin | Validate Spot orders with `SpotClient.submitHFOrderTest()`. Live credentials are required. [KuCoin testing](https://docs.siebly.com/kucoin/guides/testing-environments.html) |
+| Gate.io | TestNet with `useTestnet: true` for supported Spot and USDT perpetual futures. [Gate.io TestNet](https://docs.siebly.com/gateio/guides/testing-environments.html) |
+| Coinbase | Advanced Trade has a static REST sandbox; Coinbase Exchange has its own sandbox. [Coinbase sandboxes](https://docs.siebly.com/coinbase/guides/testing-environments.html) |
+| Kraken | No Spot testnet. Check a Spot order with `validate: true` without sending it to the market. [Kraken testing](https://docs.siebly.com/kraken/guides/testing-environments.html) |
+| HTX | Start with public data and read-only account access, then test order handling with local fixtures. [HTX testing](https://docs.siebly.com/htx/guides/testing-environments.html) |
+
 ## Cross-exchange guides by task {#cross-exchange-guides}
 
 ### Market data and streams
@@ -276,6 +301,22 @@ Yes. Install the SDK for each exchange and call each client separately. Each SDK
 ### Do I need an API key to read crypto exchange prices?
 
 No. Public tickers, order books and candles need no credentials on these exchanges. Account data and orders need an API key, or an approved API wallet on Hyperliquid. Use a dedicated key, restrict it with a strict IP whitelist, grant only the minimum required permissions, and keep withdrawals disabled.
+
+### Can I use crypto exchange APIs with plain JavaScript?
+
+Yes. All 10 Siebly SDK packages work with ES modules and CommonJS, so Node.js can load them with import or require(). Install only the exchanges your application uses. Each package also includes TypeScript definitions, which editors can use to check JavaScript files without a compilation step.
+
+### Can I test crypto exchange API orders without real funds?
+
+Binance, Bybit, OKX, Bitget, Gate.io and Hyperliquid offer test or demo environments supported by their SDKs. Coinbase sandbox behaviour depends on the product. KuCoin and Kraken Spot support order validation, while the HTX SDK uses production services. See [crypto exchange test environments](#test-environments) for the settings each SDK uses.
+
+### How do I connect TradingView to a crypto exchange API?
+
+TradingView can send alert webhooks to a public HTTPS endpoint that your application hosts. The receiver authenticates each alert, validates its contents and uses the selected exchange SDK to place an order. The [TradingView webhook guide](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html) provides a complete receiver.
+
+### What should I do if an order request times out?
+
+Check the order status and open orders before sending another order. The exchange may have accepted the original request even though your application did not receive the response. See [Binance production guidance](/guides/production) for recovering orders after a timeout.
 
 ## Where to go next
 
