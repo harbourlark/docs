@@ -253,6 +253,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Compare crypto exchange APIs, authentication and live market data across 10 exchanges](/guides/crypto-exchange-api-comparison).
 - [Screen crypto markets for gainers, losers, volume and spreads across 10 exchanges](/guides/crypto-market-screener-api).
 - [Read current, historical and live Hyperliquid prices](/guides/hyperliquid-price-api).
+- [Record Hyperliquid trades and find the wallets behind them](/guides/hyperliquid-trades-api).
 - [Read, record and stream Hyperliquid order books for perpetual, Spot and HIP-3 markets](/guides/hyperliquid-order-book-api).
 - [Use the Hyperliquid Spot API for tokens, balances and Spot orders](/guides/hyperliquid-spot-api).
 - [Read and monitor Hyperliquid positions, margin and account history](/guides/hyperliquid-positions-api).
