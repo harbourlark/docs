@@ -230,6 +230,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Follow the complete Hyperliquid API guide in Node.js and TypeScript](/guides/hyperliquid-api-nodejs).
 - [Build a live dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk).
 - [Read market data, order books and candles](/guides/market-data).
+- [Compare crypto trading volume and build volume profiles across 10 exchanges](/guides/crypto-volume-api).
 - [Read Hyperliquid token supply, market capitalisation and distribution with the Hyperliquid Token API](/guides/hyperliquid-token-api).
 - [Calculate crypto technical indicators from 10 exchanges](/guides/crypto-technical-indicators-api).
 - [Export crypto order history from 10 exchanges](/guides/crypto-order-history-api).
