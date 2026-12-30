@@ -71,6 +71,7 @@ export default {
   ],
   guides: [
     { text: 'Complete Gate.io API guide', link: '/guides/gateio-api-nodejs' },
+    { text: 'Gate.io Futures API', link: '/guides/gateio-futures-api' },
     { text: 'Spot order management', link: '/guides/orders' },
     {
       text: 'Private account updates (WebSocket)',
