@@ -58,7 +58,7 @@ Hyperliquid settles perpetual funding every hour, so the `funding` field from `g
 
 `getPredictedFundingRates` returns a rate per venue with `fundingIntervalHours`. Divide by that interval before you compare venues that settle on different schedules. A venue entry can be `null`.
 
-[getFundingHistory reference](/api/classes/RestClient#getfundinghistory) · [getPredictedFundingRates reference](/api/classes/RestClient#getpredictedfundingrates)
+[getFundingHistory reference](/api/classes/RestClient#getfundinghistory) · [getPredictedFundingRates reference](/api/classes/RestClient#getpredictedfundingrates) · [Crypto funding rate API for 10 exchanges](/guides/crypto-funding-rate-api)
 
 ## Asset names
 
