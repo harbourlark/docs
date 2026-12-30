@@ -268,6 +268,7 @@ Configure the test environment on every REST and WebSocket client you create. A 
 | Guide | What the examples cover |
 | --- | --- |
 | [Read crypto portfolio balances](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html) | Account balances and portfolio value |
+| [Migrate older crypto exchange npm packages](/guides/crypto-exchange-npm-migration) | Package replacements, credentials, market names and WebSocket subscriptions |
 | [Place, check and cancel crypto orders](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html) | Limit, post-only and market orders with exchange-specific rounding |
 
 ### Trading bots and AI agents

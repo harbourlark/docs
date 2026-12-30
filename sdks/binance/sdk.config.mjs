@@ -320,6 +320,10 @@ export default {
       "link": "/guides/binance-sdk-migration"
     },
     {
+      "text": "Crypto exchange npm migration",
+      "link": "/guides/crypto-exchange-npm-migration"
+    },
+    {
       "text": "Binance Earn and Staking API",
       "link": "/guides/binance-earn-api"
     },

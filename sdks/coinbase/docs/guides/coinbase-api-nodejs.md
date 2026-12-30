@@ -179,6 +179,7 @@ Yes. The order preview returns an estimate and any validation errors without pla
 - [Coinbase JavaScript tutorial on Siebly.io](https://siebly.io/sdk/coinbase/javascript/tutorial)
 - [Bybit API in Node.js and TypeScript](https://docs.siebly.com/bybit/guides/bybit-api-nodejs.html)
 - [Use crypto exchange APIs in TypeScript across 10 exchanges](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html)
+- [Migrate older crypto exchange npm packages](https://docs.siebly.com/binance/guides/crypto-exchange-npm-migration.html)
 
 ## Add other exchanges to a Coinbase application
 

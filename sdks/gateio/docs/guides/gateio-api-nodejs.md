@@ -183,6 +183,7 @@ An order response does not by itself mean the order filled. Read the order with 
 - [Gate.io JavaScript tutorial on Siebly.io](https://siebly.io/sdk/gate/javascript/tutorial)
 - [KuCoin API in Node.js and TypeScript](https://docs.siebly.com/kucoin/guides/kucoin-api-nodejs.html)
 - [Use crypto exchange APIs in TypeScript across 10 exchanges](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html)
+- [Migrate older crypto exchange npm packages](https://docs.siebly.com/binance/guides/crypto-exchange-npm-migration.html)
 
 ## Add other exchanges to a Gate.io application
 
