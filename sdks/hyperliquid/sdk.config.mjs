@@ -10,6 +10,7 @@ export default {
     { text: 'Complete Hyperliquid API guide', link: '/guides/hyperliquid-api-nodejs' },
     { text: 'Hyperliquid JavaScript SDK', link: '/guides/hyperliquid-javascript-sdk' },
     { text: 'Hyperliquid Spot API', link: '/guides/hyperliquid-spot-api' },
+    { text: 'Hyperliquid positions and account API', link: '/guides/hyperliquid-positions-api' },
     { text: 'API key and API wallet', link: '/guides/api-key' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'Trading bot in TypeScript', link: '/guides/trading-bot' },

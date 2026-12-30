@@ -30,6 +30,7 @@ The response includes `assetPositions` alongside margin and withdrawable balance
 
 ## Where to go next
 
+- [Complete Hyperliquid positions and account API guide](/guides/hyperliquid-positions-api)
 - [Read Hyperliquid account balances and order history in JavaScript](/guides/hyperliquid-javascript-sdk#account)
 - [Authentication and API wallets guide](/guides/authentication)
 - [Private WebSocket streams guide](/guides/private-streams)
