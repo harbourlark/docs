@@ -316,6 +316,10 @@ export default {
       "link": "/guides/binance-api-nodejs"
     },
     {
+      "text": "Binance Convert API",
+      "link": "/guides/binance-convert-api"
+    },
+    {
       "text": "Crypto long/short ratio API",
       "link": "/guides/crypto-long-short-ratio-api"
     },
