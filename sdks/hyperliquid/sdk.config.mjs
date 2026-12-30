@@ -17,6 +17,7 @@ export default {
     { text: 'Crypto WebSocket API', link: '/guides/crypto-websocket-api' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
+    { text: 'AI crypto trading bot', link: '/guides/ai-crypto-trading-bot' },
     { text: 'MCP servers and AI agents', link: '/guides/mcp-server' },
   ],
   website: 'https://siebly.io/sdk/hyperliquid/javascript',

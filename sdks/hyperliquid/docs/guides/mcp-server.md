@@ -286,4 +286,4 @@ Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and 
 | `@siebly/kraken-api` | [Kraken docs](https://docs.siebly.com/kraken/) | [Kraken JavaScript SDK](https://siebly.io/sdk/kraken/javascript) | [sieblyio/kraken-api](https://github.com/sieblyio/kraken-api) |
 | `@siebly/htx-api` | [HTX docs](https://docs.siebly.com/htx/) | [HTX JavaScript SDK](https://siebly.io/sdk/htx/javascript) | [sieblyio/htx-api](https://github.com/sieblyio/htx-api) |
 
-Also see [Siebly.com](https://siebly.com/) and the [Siebly SDK overview](https://siebly.io/).
+Also see [Siebly.com](https://siebly.com/) and the [Siebly SDK overview](https://siebly.io/). To write your own agent loop with order limits, follow the [AI crypto trading bot guide](/guides/ai-crypto-trading-bot).
