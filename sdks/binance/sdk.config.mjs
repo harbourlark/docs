@@ -316,6 +316,10 @@ export default {
       "link": "/guides/binance-api-nodejs"
     },
     {
+      "text": "Binance open interest API",
+      "link": "/guides/binance-open-interest-api"
+    },
+    {
       "text": "API key setup",
       "link": "/guides/api-key"
     },
