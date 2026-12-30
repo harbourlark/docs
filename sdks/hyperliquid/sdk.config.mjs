@@ -36,6 +36,7 @@ export default {
     { text: 'Hyperliquid Liquidations API', link: '/guides/hyperliquid-liquidations-api' },
     { text: 'Crypto correlation API', link: '/guides/crypto-correlation-api' },
     { text: 'Hyperliquid Wallet API', link: '/guides/hyperliquid-wallet-api' },
+    { text: 'Crypto index API', link: '/guides/crypto-index-api' },
     { text: 'Hyperliquid Order Book API', link: '/guides/hyperliquid-order-book-api' },
     { text: 'Hyperliquid Spot API', link: '/guides/hyperliquid-spot-api' },
     { text: 'Hyperliquid positions and account API', link: '/guides/hyperliquid-positions-api' },
