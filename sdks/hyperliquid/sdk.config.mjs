@@ -29,6 +29,7 @@ export default {
     { text: 'Hyperliquid JavaScript SDK', link: '/guides/hyperliquid-javascript-sdk' },
     { text: 'Hyperliquid Perpetuals API', link: '/guides/hyperliquid-perpetuals-api' },
     { text: 'Hyperliquid Open Interest API', link: '/guides/hyperliquid-open-interest-api' },
+    { text: 'Crypto exchange API comparison', link: '/guides/crypto-exchange-api-comparison' },
     { text: 'Hyperliquid Order Book API', link: '/guides/hyperliquid-order-book-api' },
     { text: 'Hyperliquid Spot API', link: '/guides/hyperliquid-spot-api' },
     { text: 'Hyperliquid positions and account API', link: '/guides/hyperliquid-positions-api' },
