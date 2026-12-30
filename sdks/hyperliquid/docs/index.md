@@ -1,6 +1,19 @@
 ---
 title: "Hyperliquid TypeScript & JavaScript SDK for Node.js"
 description: "Open-source Hyperliquid TypeScript and JavaScript SDK for Node.js (@siebly/hyperliquid-api). Typed REST, WebSocket streams, WebSocket API, perpetuals, Spot, HIP-3, Testnet and API wallet signing."
+faq:
+  - q: "Can I use the Hyperliquid API without an account?"
+    a: "Yes. Public Hyperliquid market data requires no account, registration or API key. Call getAllMids() for current perpetual and Spot mid prices. Requests are subject to Hyperliquid API rate limits: each IP address has a REST weight budget of 1200 per minute."
+  - q: "Does Hyperliquid have an API key?"
+    a: "Hyperliquid uses API wallets instead of API key and secret pairs. Your main account approves an API wallet, which signs orders and cancellations on its behalf. Reading positions and balances needs only the public address of the main account. Use a dedicated API wallet with minimum required permissions, keep its key on your server, and apply strict IP whitelists on servers and infrastructure wherever supported."
+  - q: "Can I use the Hyperliquid SDK with JavaScript and TypeScript?"
+    a: "Yes. @siebly/hyperliquid-api includes ES module and CommonJS builds along with its own TypeScript definitions. Follow the Hyperliquid JavaScript SDK guide to run a program without compiling, or use the typed Hyperliquid TypeScript examples."
+  - q: "Does the Hyperliquid SDK support Spot and HIP-3 markets?"
+    a: "Yes. The same SDK covers native perpetuals, Hyperliquid Spot and HIP-3 perpetual markets. Call nameToCoin() to resolve a readable Spot pair such as HYPE/USDC to the coin identifier used by the API. See the Hyperliquid perpetuals API guide for futures positions, funding and orders."
+  - q: "How do I stream live Hyperliquid prices?"
+    a: "Create a WebsocketClient, register a listener for the message event, and subscribe to { type: 'allMids' } or { type: 'l2Book', coin: 'BTC' }. The client reconnects and restores subscriptions after an unexpected disconnect. Close it with closeAll() when the program stops. See Hyperliquid WebSocket streams, or use the WebSocket API when you want a promise for a single request."
+  - q: "Is there a Hyperliquid testnet for API development?"
+    a: "Yes. Pass testnet: true to REST and WebSocket clients. Approve a separate API wallet on Testnet and use a Testnet account funded with test USDC. The Hyperliquid Testnet guide shows how to check the connection and place a test order."
 ---
 
 <script setup>
@@ -41,6 +54,9 @@ See [Clients](/clients) for setup and cleanup, or the [API reference](/reference
 | Receive market updates               | [WebSocket subscriptions](/guides/websockets) |
 | Query accounts or configure a signer | [Authentication](/guides/authentication)      |
 | Choose a network and set timeouts    | [Configuration](/guides/configuration)        |
+| Trade perpetuals, Spot or HIP-3 | [Perpetuals](/guides/hyperliquid-perpetuals-api), [Spot](/guides/hyperliquid-spot-api) and [HIP-3](/guides/hyperliquid-hip3-api) |
+| Set up a TypeScript project | [Hyperliquid TypeScript SDK](/environments/typescript) |
+| Connect alerts from TradingView | [TradingView webhooks](/guides/tradingview-webhook) |
 
 ## Read Hyperliquid prices with TypeScript {#typescript-example}
 
@@ -277,6 +293,32 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read the Hyperliquid SDK FAQ](/faq/).
 - [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
 - [Browse the complete API reference](/reference).
+
+## Hyperliquid API and SDK questions {#hyperliquid-api-faq}
+
+### Can I use the Hyperliquid API without an account?
+
+Yes. Public Hyperliquid market data requires no account, registration or API key. Call `getAllMids()` for current perpetual and Spot mid prices. Requests are subject to [Hyperliquid API rate limits](/guides/rate-limits): each IP address has a REST weight budget of 1200 per minute.
+
+### Does Hyperliquid have an API key?
+
+Hyperliquid uses API wallets instead of API key and secret pairs. Your main account approves an [API wallet](/guides/api-key), which signs orders and cancellations on its behalf. Reading positions and balances needs only the public address of the main account. Use a dedicated API wallet with minimum required permissions, keep its key on your server, and apply strict IP whitelists on servers and infrastructure wherever supported.
+
+### Can I use the Hyperliquid SDK with JavaScript and TypeScript?
+
+Yes. `@siebly/hyperliquid-api` includes ES module and CommonJS builds along with its own TypeScript definitions. Follow the [Hyperliquid JavaScript SDK guide](/guides/hyperliquid-javascript-sdk) to run a program without compiling, or use the [typed Hyperliquid TypeScript examples](/faq/is-there-a-hyperliquid-typescript-sdk).
+
+### Does the Hyperliquid SDK support Spot and HIP-3 markets?
+
+Yes. The same SDK covers native perpetuals, [Hyperliquid Spot](/guides/hyperliquid-spot-api) and [HIP-3 perpetual markets](/guides/hyperliquid-hip3-api). Call `nameToCoin()` to resolve a readable Spot pair such as HYPE/USDC to the coin identifier used by the API. See the [Hyperliquid perpetuals API guide](/guides/hyperliquid-perpetuals-api) for futures positions, funding and orders.
+
+### How do I stream live Hyperliquid prices?
+
+Create a `WebsocketClient`, register a listener for the `message` event, and subscribe to `{ type: 'allMids' }` or `{ type: 'l2Book', coin: 'BTC' }`. The client reconnects and restores subscriptions after an unexpected disconnect. Close it with `closeAll()` when the program stops. See [Hyperliquid WebSocket streams](/guides/websockets), or use the [WebSocket API](/guides/websocket-api) when you want a promise for a single request.
+
+### Is there a Hyperliquid testnet for API development?
+
+Yes. Pass `testnet: true` to REST and WebSocket clients. Approve a separate API wallet on Testnet and use a Testnet account funded with test USDC. The [Hyperliquid Testnet guide](/guides/testing-environments) shows how to check the connection and place a test order.
 
 ## Using the SDK
 

@@ -122,3 +122,4 @@ Add `--testnet` to any command. Testnet Spot identifiers and listed markets can 
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+- [Build a price dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)

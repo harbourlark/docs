@@ -131,3 +131,4 @@ Add `--testnet` to a command. Some markets listed on Mainnet are unavailable on 
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+- [Stream Hyperliquid trades with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)

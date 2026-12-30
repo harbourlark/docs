@@ -122,3 +122,4 @@ The program accepts up to 8,760 hours in `--hours`. Requests remain subject to t
 - [Hyperliquid SDK overview](https://siebly.io/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.com/)
+- [Type Hyperliquid perpetual requests and positions with the Hyperliquid TypeScript SDK](/faq/is-there-a-hyperliquid-typescript-sdk)

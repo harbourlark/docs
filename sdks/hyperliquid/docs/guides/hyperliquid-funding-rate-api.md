@@ -189,3 +189,4 @@ Funding applies only to perpetual markets. See the [Hyperliquid Spot API guide](
 - [Hyperliquid WebSocket API](/guides/websockets)
 - [Hyperliquid API rate limits](/guides/rate-limits)
 - [Learn more about Siebly](https://siebly.com)
+- [Set up the Hyperliquid TypeScript SDK and its exported types](/faq/is-there-a-hyperliquid-typescript-sdk)

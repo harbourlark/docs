@@ -132,3 +132,4 @@ Add `--testnet` to a command that connects to Hyperliquid.
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+- [Display a live order book with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)

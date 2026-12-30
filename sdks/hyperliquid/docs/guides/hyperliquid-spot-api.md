@@ -169,3 +169,4 @@ Yes. `RestClient` and `WebsocketClient` support both. The SDK resolves readable 
 - [Binance API in Node.js and TypeScript](https://docs.siebly.com/binance/guides/binance-api-nodejs.html)
 - [Hyperliquid SDK on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript)
 - [Hyperliquid SDK overview on Siebly.com](https://siebly.com/sdk/hyperliquid/)
+- [Use exported types from the Hyperliquid TypeScript SDK](/faq/is-there-a-hyperliquid-typescript-sdk)

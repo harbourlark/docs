@@ -11,6 +11,12 @@ faq:
     a: "Yes. Public REST requests and public WebSocket subscriptions work in browser apps bundled with Vite or React. Keep signing keys on a server."
   - q: "How do I switch these JavaScript examples to Hyperliquid Testnet?"
     a: "Set HYPERLIQUID_TESTNET=true before running the market export, account report or dashboard. Use a Testnet account address for Testnet account queries."
+  - q: "How do I stream Hyperliquid prices in plain JavaScript?"
+    a: "Import WebsocketClient from @siebly/hyperliquid-api, add a message listener and call subscribe({ type: 'allMids' }). In CommonJS, load the client with require('@siebly/hyperliquid-api'). Call closeAll() before exiting a long-running process. See the Hyperliquid WebSocket guide."
+  - q: "Can I use the Hyperliquid JavaScript SDK in React or Next.js?"
+    a: "Yes. Use React or Vite for public browser data. In Next.js, keep any API wallet operations in server-side code. Browser requests still depend on Hyperliquid CORS policy; the dashboard server on this page avoids that dependency by sending its own data to the browser."
+  - q: "How do I place Hyperliquid orders from JavaScript?"
+    a: "Create a RestClient with the approved API wallet privateKey and the main accountAddress, then call submitLimitOrder() with the coin, side, price and size. Prices and sizes are decimal strings. Follow the JavaScript Testnet order example first. Use a dedicated API wallet with minimum permissions and strict IP whitelists on your server infrastructure wherever supported."
 ---
 
 # Hyperliquid JavaScript SDK
@@ -196,3 +202,15 @@ Yes. Public REST requests and public WebSocket subscriptions work in browser app
 ### How do I switch these JavaScript examples to Hyperliquid Testnet?
 
 Set HYPERLIQUID_TESTNET=true before running the market export, account report or dashboard. Use a Testnet account address for Testnet account queries.
+
+### How do I stream Hyperliquid prices in plain JavaScript?
+
+Import `WebsocketClient` from `@siebly/hyperliquid-api`, add a `message` listener and call `subscribe({ type: 'allMids' })`. In CommonJS, load the client with `require('@siebly/hyperliquid-api')`. Call `closeAll()` before exiting a long-running process. See the [Hyperliquid WebSocket guide](/guides/websockets).
+
+### Can I use the Hyperliquid JavaScript SDK in React or Next.js?
+
+Yes. Use [React](/environments/react) or [Vite](/environments/vite) for public browser data. In [Next.js](/environments/next), keep any API wallet operations in server-side code. Browser requests still depend on Hyperliquid CORS policy; the dashboard server on this page avoids that dependency by sending its own data to the browser.
+
+### How do I place Hyperliquid orders from JavaScript?
+
+Create a `RestClient` with the approved API wallet `privateKey` and the main `accountAddress`, then call `submitLimitOrder()` with the coin, side, price and size. Prices and sizes are decimal strings. Follow the [JavaScript Testnet order example](/getting-started#place-a-testnet-order) first. Use a dedicated API wallet with minimum permissions and strict IP whitelists on your server infrastructure wherever supported.
