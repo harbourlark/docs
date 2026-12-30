@@ -9,6 +9,7 @@ export default {
   guides: [
     { text: 'Complete Hyperliquid API guide', link: '/guides/hyperliquid-api-nodejs' },
     { text: 'Hyperliquid PnL API', link: '/guides/hyperliquid-pnl-api' },
+    { text: 'Crypto Paper Trading API', link: '/guides/crypto-paper-trading-api' },
     { text: 'TradingView Crypto Datafeed', link: '/guides/tradingview-crypto-datafeed' },
     { text: 'Crypto Volatility API', link: '/guides/crypto-volatility-api' },
     { text: 'Crypto Volume API', link: '/guides/crypto-volume-api' },

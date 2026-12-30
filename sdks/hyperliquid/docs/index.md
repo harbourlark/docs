@@ -231,6 +231,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Build a live dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk).
 - [Read market data, order books and candles](/guides/market-data).
 - [Calculate Hyperliquid PnL by market, day and month](/guides/hyperliquid-pnl-api).
+- [Simulate crypto orders on 10 exchanges with the crypto paper trading API](/guides/crypto-paper-trading-api).
 - [Serve crypto candlesticks from 10 exchanges to TradingView charts with a UDF datafeed](/guides/tradingview-crypto-datafeed).
 - [Calculate crypto historical volatility, rolling volatility and drawdowns across 10 exchanges](/guides/crypto-volatility-api).
 - [Compare crypto trading volume and build volume profiles across 10 exchanges](/guides/crypto-volume-api).
