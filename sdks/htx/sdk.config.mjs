@@ -49,6 +49,7 @@ export default {
   guides: [
     { text: 'Complete HTX API guide', link: '/guides/htx-api-nodejs' },
     { text: 'Spot order management', link: '/guides/orders' },
+    { text: 'HTX Futures API', link: '/guides/htx-futures-api' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
   ],
