@@ -87,3 +87,5 @@ Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchan
 | HTX | [HTX TypeScript and JavaScript SDK docs](https://docs.siebly.com/htx/) | [`@siebly/htx-api`](https://www.npmjs.com/package/@siebly/htx-api) | [sieblyio/htx-api](https://github.com/sieblyio/htx-api) |
 
 When an exchange uses API keys, restrict each key with a strict IP whitelist and grant only the minimum required permissions.
+
+[Bitget market data explorer](/guides/market-data#bitget-market-data-api).
