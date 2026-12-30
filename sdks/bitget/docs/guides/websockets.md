@@ -46,3 +46,9 @@ The SDK restores subscriptions automatically after reconnecting; you do not need
 Call `closeAll()` when shutting down. Browser/mobile views should unsubscribe or close their owned connections when removed; do not reconnect on every render. Closing a socket does not cancel orders.
 
 [Private account updates](/guides/private-streams) · [Production usage](/guides/production)
+
+## WebSocket guides for multiple data streams
+
+- [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)

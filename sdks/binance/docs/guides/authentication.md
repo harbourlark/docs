@@ -59,3 +59,5 @@ Once account access works, start [Private order updates](/guides/private-streams
 The SDK signs private requests. Keep the host clock synchronized, since signed requests include a timestamp.
 
 [Configuration](/guides/configuration) · [Troubleshooting](/guides/troubleshooting) · [Exchange authentication documentation](https://developers.binance.com/docs/binance-spot-api-docs)
+
+To collect Binance balances together with balances from other exchanges, see [the crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html).

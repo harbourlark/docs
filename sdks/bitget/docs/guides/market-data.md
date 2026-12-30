@@ -44,3 +44,14 @@ Use historical endpoints for candles and trades instead of assuming a WebSocket 
 `RestClientV3.getFills()` returns **public market trades**. For your own UTA executions, use authenticated [`getTradeFills()`](/api/classes/RestClientV3#gettradefills).
 
 [Bitget Classic Spot market API](https://www.bitget.com/api-doc/spot/market/Get-Tickers) · [UTA market API](https://www.bitget.com/api-doc/uta/public/Tickers)
+
+## Bitget and other exchanges: market data guides
+
+- [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
+- [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html)
+- [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)
+- [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html)
+- [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
+- [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)

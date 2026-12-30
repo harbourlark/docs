@@ -1,0 +1,38 @@
+export const crossExchangeGroups = [
+  {
+    text: 'Market data and streams',
+    guides: [
+      { sdk: 'hyperliquid', slug: 'crypto-trading-pairs-api', text: 'Crypto trading pairs API', link: 'List crypto trading pairs and map symbols', detail: 'find listed markets, read tick sizes and detect listings and delistings' },
+      { sdk: 'hyperliquid', slug: 'crypto-price-api', text: 'Crypto price API', link: 'Get Bitcoin and crypto prices', detail: 'current prices, 24-hour changes and trading volume' },
+      { sdk: 'hyperliquid', slug: 'crypto-order-book-api', text: 'Crypto order book API', link: 'Read crypto order books and market depth', detail: 'bid-ask spreads, liquidity and estimated execution prices' },
+      { sdk: 'hyperliquid', slug: 'crypto-trades-api', text: 'Crypto trades API', link: 'Read and record crypto trades', detail: 'recent and live public trades, VWAP and buy and sell volume' },
+      { sdk: 'hyperliquid', slug: 'crypto-ohlcv-api', text: 'Crypto OHLCV API', link: 'Build live crypto candlestick charts', detail: 'OHLCV candles, resampling and chart data' },
+      { sdk: 'hyperliquid', slug: 'historical-crypto-data-api', text: 'Historical crypto data API', link: 'Download historical crypto data', detail: 'candles for a date range, exported to CSV, JSON or SQLite' },
+      { sdk: 'hyperliquid', slug: 'crypto-futures-api', text: 'Crypto futures API', link: 'Read crypto futures and open interest', detail: 'perpetual contract specifications, mark prices and index prices' },
+      { sdk: 'hyperliquid', slug: 'crypto-funding-rate-api', text: 'Crypto funding rate API', link: 'Compare crypto funding rates', detail: 'current and historical perpetual funding rates' },
+      { sdk: 'hyperliquid', slug: 'crypto-websocket-api', text: 'Crypto WebSocket API', link: 'Stream live crypto prices over WebSocket', detail: 'price updates from every exchange in one program' },
+    ],
+  },
+  {
+    text: 'Accounts and trading',
+    guides: [
+      { sdk: 'hyperliquid', slug: 'crypto-portfolio-api', text: 'Crypto portfolio API', link: 'Read crypto portfolio balances', detail: 'account balances and portfolio value' },
+      { sdk: 'hyperliquid', slug: 'crypto-trading-api', text: 'Crypto trading API', link: 'Place, check and cancel crypto orders', detail: 'limit, post-only and market orders with exchange-specific rounding' },
+    ],
+  },
+  {
+    text: 'Trading bots and AI agents',
+    guides: [
+      { sdk: 'hyperliquid', slug: 'trading-bot', text: 'Hyperliquid trading bot', link: 'Build a Hyperliquid trading bot', detail: 'a TypeScript bot for Hyperliquid market data and orders', hyperliquidOnly: true },
+      { sdk: 'binance', slug: 'crypto-trading-bot-typescript', text: 'Crypto trading bot in TypeScript', link: 'Build a crypto trading bot for 10 exchanges', detail: 'closed candles and orders across several exchanges' },
+      { sdk: 'hyperliquid', slug: 'tradingview-webhook', text: 'TradingView webhooks', link: 'Connect TradingView webhooks to crypto exchanges', detail: 'authenticated alerts converted to exchange orders' },
+      { sdk: 'hyperliquid', slug: 'ai-crypto-trading-bot', text: 'AI crypto trading bot', link: 'Build an AI crypto trading bot', detail: 'language model tools with order limits' },
+      { sdk: 'hyperliquid', slug: 'mcp-server', text: 'Crypto MCP servers and AI agents', link: 'Use crypto exchange data in an MCP server', detail: 'read-only market data tools for AI agents' },
+    ],
+  },
+];
+
+export const crossExchangeHub = {
+  sdk: 'binance', slug: 'crypto-exchange-api-typescript',
+  text: 'Crypto exchange APIs in TypeScript', link: 'Use crypto exchange APIs in TypeScript',
+};

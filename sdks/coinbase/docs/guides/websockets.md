@@ -38,3 +38,9 @@ Pass the same topic/payload and feed key to `unsubscribe()`. It removes that sub
 Reconnect restores transport and cached subscriptions, not missed data. See [production recovery](/guides/production#recover-streaming-state) and [private streams](/guides/private-streams).
 
 [WebsocketClient reference](/api/classes/WebsocketClient) · [Coinbase WebSocket documentation](https://docs.cdp.coinbase.com/coinbase-app/advanced-trade-apis/websocket/websocket-overview)
+
+## WebSocket guides for multiple data streams
+
+- [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)

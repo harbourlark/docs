@@ -36,3 +36,9 @@ The SDK restores subscriptions automatically; you do not need to subscribe again
 Call `closeAll()` when shutting down to stop connections. This does not cancel orders.
 
 [Private account updates](/guides/private-streams) · [WebsocketClient reference](/api/classes/WebsocketClient)
+
+## WebSocket guides for multiple data streams
+
+- [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)

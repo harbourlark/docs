@@ -41,6 +41,8 @@ The `.mjs` extension selects ES modules. In a CommonJS `.cjs` file, use `const {
 
 [Market data](/guides/market-data) · [WebSocket subscriptions](/guides/websockets) · [Choose a client](/clients) · [Troubleshooting](/guides/troubleshooting)
 
+For multi-exchange examples using Kraken, browse the [Kraken market data, trading and bot guides](/#cross-exchange-guides). Start with [crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html), [live WebSocket prices](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) or [historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html), none of which requires an API key.
+
 ## TypeScript integrations
 
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->

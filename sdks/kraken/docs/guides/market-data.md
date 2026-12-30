@@ -30,3 +30,14 @@ Futures responses have a different structure: `getTickers()` returns `tickers` d
 Use [WebSocket subscriptions](/guides/websockets) for updates instead of repeatedly polling a ticker. To maintain a local order book, apply the channel's snapshot, update and checksum rules.
 
 [SpotClient reference](/api/classes/SpotClient) · [DerivativesClient reference](/api/classes/DerivativesClient)
+
+## Kraken and other exchanges: market data guides
+
+- [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
+- [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html)
+- [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)
+- [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html)
+- [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
+- [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)

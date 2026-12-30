@@ -55,3 +55,5 @@ This setup is for Advanced Trade. For another product's keys and account identif
 Check the full key name, private-key format, permissions, environment and system clock. Advanced Trade JWT lifetime defaults to 120 seconds; increasing it is not a substitute for correcting clock drift. If credentials are accidentally exposed, revoke and replace them.
 
 [Configuration](/guides/configuration) · [Private streams](/guides/private-streams) · [API families](/products)
+
+To collect Coinbase balances together with balances from other exchanges, see [the crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html).

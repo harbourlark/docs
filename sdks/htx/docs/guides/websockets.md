@@ -32,3 +32,9 @@ Call `unsubscribe('market.btcusdt.detail', 'spotPublic')` to remove this topic. 
 ## Recover after a connection gap
 
 Mark cached data stale on `reconnecting` or an unexpected close. `reconnected` means a socket reopened, not that your data is current. Wait for fresh market updates; rebuild local order books according to the channel's rules. Private account recovery also requires [REST reconciliation](/guides/private-streams#recover-after-a-gap).
+
+## WebSocket guides for multiple data streams
+
+- [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)

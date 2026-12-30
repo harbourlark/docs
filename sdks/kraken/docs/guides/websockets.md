@@ -34,3 +34,9 @@ The SDK reconnects and restores subscriptions automatically. `reconnecting` is a
 The timer only limits this demonstration. Long-running services can omit it and call `closeAll()` when intentionally stopping the client. See [stream recovery](/guides/production#recover-streaming-state).
 
 [Private account updates](/guides/private-streams) · [WebsocketClient reference](/api/classes/WebsocketClient)
+
+## WebSocket guides for multiple data streams
+
+- [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)

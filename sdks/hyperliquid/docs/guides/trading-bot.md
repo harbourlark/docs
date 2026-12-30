@@ -113,3 +113,7 @@ Reading candles and streaming updates needs no credentials. Placing or cancellin
 - [TradingView webhook alerts to crypto exchange orders](/guides/tradingview-webhook)
 - [Crypto trading bot in TypeScript across 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
 - [Hyperliquid SDK overview on Siebly.com](https://siebly.com/sdk/hyperliquid/)
+
+## More Hyperliquid and cross-exchange documentation
+
+Browse [all cross-exchange guides by task](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html#cross-exchange-guides).

@@ -44,3 +44,8 @@ For perpetual contract sizes, mark prices and open interest from Hyperliquid, Bi
 - [Portfolio Margin](/api/classes/PortfolioClient)
 
 [API reference](/reference) · [USD-M orders](/guides/usdm-orders) · [Testnet and demo trading](/guides/testing-environments)
+
+## Binance futures compared with other exchanges
+
+- [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
+- [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)

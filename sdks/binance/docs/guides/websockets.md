@@ -59,3 +59,9 @@ Call `closeAll()` to close this client's connections. Clear application timers a
 [Production usage](/guides/production) · [WebsocketClient reference](/api/classes/WebsocketClient)
 
 Common questions: [Does Binance have a WebSocket API?](/faq/does-binance-have-a-websocket-api) and [How do I get Binance futures liquidations in Node.js?](/faq/how-do-i-get-binance-futures-liquidations-in-nodejs)
+
+## WebSocket guides for multiple data streams
+
+- [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)

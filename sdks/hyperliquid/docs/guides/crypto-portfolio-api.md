@@ -592,3 +592,5 @@ Each request reads the account types listed in this guide. Separate funding, mar
 - [Crypto exchange API in TypeScript for prices and WebSockets](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html)
 - [Hyperliquid API reference](/reference)
 - [Siebly SDKs on Siebly.io](https://siebly.io/) and [Siebly.com](https://siebly.com/)
+
+For other tasks, browse [all cross-exchange guides by task](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html#cross-exchange-guides).

@@ -26,3 +26,9 @@ The client reconnects and restores subscriptions. Use `reconnect`, `reconnected`
 Call `closeAll()` to close this client's connections. Clear application timers and stop new work during shutdown.
 
 [Production usage](/guides/production) · [WebsocketClient reference](/api/classes/WebsocketClient)
+
+## WebSocket guides for multiple data streams
+
+- [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)

@@ -34,3 +34,14 @@ Keep price and size values as decimal strings when sending requests. Do not assu
 For ongoing data use [WebSocket subscriptions](/guides/websockets). For a small order-book display, use a snapshot channel such as `books5`. For incremental books, apply the initial snapshot and subsequent updates, and check continuity with `seqId` and `prevSeqId` according to the [order-book channel rules](https://www.okx.com/docs-v5/en/#order-book-trading-market-data-ws-order-book-channel). The `checksum` field for `books`, `books-l2-tbt` and `books50-l2-tbt` is deprecated and fixed at `0`; do not use it to validate these books. Recover after a sequence gap before applying further updates.
 
 [getInstruments reference](/api/classes/RestClient#getinstruments) · [getOrderBook reference](/api/classes/RestClient#getorderbook) · [OKX public data](https://www.okx.com/docs-v5/en/#public-data-rest-api-get-instruments)
+
+## OKX and other exchanges: market data guides
+
+- [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
+- [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html)
+- [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)
+- [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html)
+- [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
+- [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)

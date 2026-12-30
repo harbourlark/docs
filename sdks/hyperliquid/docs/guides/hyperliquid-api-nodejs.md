@@ -172,3 +172,14 @@ Use WebsocketClient. It connects to public and private streams, reconnects after
 - [Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot)
 - [Binance API in Node.js and TypeScript](https://docs.siebly.com/binance/guides/binance-api-nodejs.html)
 - [Use crypto exchange APIs in TypeScript across 10 exchanges](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html)
+
+## Add other exchanges to a Hyperliquid application
+
+- [List crypto trading pairs and map symbols](/guides/crypto-trading-pairs-api)
+- [Get Bitcoin and crypto prices](/guides/crypto-price-api)
+- [Stream live crypto prices over WebSocket](/guides/crypto-websocket-api)
+- [Read crypto portfolio balances](/guides/crypto-portfolio-api)
+- [Place, check and cancel crypto orders](/guides/crypto-trading-api)
+- [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
+- [Connect TradingView webhooks to crypto exchanges](/guides/tradingview-webhook)
+- [Use crypto exchange data in an MCP server](/guides/mcp-server)

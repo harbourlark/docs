@@ -59,3 +59,5 @@ Pass `signer` instead of `privateKey` to supply a [`HyperliquidSigner`](/api/int
 ## Next steps
 
 [Place and cancel an order](/guides/orders), or [subscribe to account order updates](/guides/private-streams).
+
+To collect Hyperliquid balances together with balances from other exchanges, see [the crypto portfolio API guide](/guides/crypto-portfolio-api).

@@ -66,33 +66,53 @@ Frequently raised questions:
 
 The [quickstart](/getting-started) is a public price request in plain JavaScript. No wallet or private key is required.
 
+## Hyperliquid guides for market data, trading and bots {#cross-exchange-guides}
+
+The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads BTC prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX in one program. Each guide below works with the Hyperliquid SDK.
+
+### Market data and streams
+
+| Guide | What the examples cover |
+| --- | --- |
+| [List crypto trading pairs and map symbols](/guides/crypto-trading-pairs-api) | Find listed markets, read tick sizes and detect listings and delistings |
+| [Get Bitcoin and crypto prices](/guides/crypto-price-api) | Current prices, 24-hour changes and trading volume |
+| [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |
+| [Read and record crypto trades](/guides/crypto-trades-api) | Recent and live public trades, VWAP and buy and sell volume |
+| [Build live crypto candlestick charts](/guides/crypto-ohlcv-api) | OHLCV candles, resampling and chart data |
+| [Download historical crypto data](/guides/historical-crypto-data-api) | Candles for a date range, exported to CSV, JSON or SQLite |
+| [Read crypto futures and open interest](/guides/crypto-futures-api) | Perpetual contract specifications, mark prices and index prices |
+| [Compare crypto funding rates](/guides/crypto-funding-rate-api) | Current and historical perpetual funding rates |
+| [Stream live crypto prices over WebSocket](/guides/crypto-websocket-api) | Price updates from every exchange in one program |
+
+### Accounts and trading
+
+| Guide | What the examples cover |
+| --- | --- |
+| [Read crypto portfolio balances](/guides/crypto-portfolio-api) | Account balances and portfolio value |
+| [Place, check and cancel crypto orders](/guides/crypto-trading-api) | Limit, post-only and market orders with exchange-specific rounding |
+
+### Trading bots and AI agents
+
+| Guide | What the examples cover |
+| --- | --- |
+| [Build a Hyperliquid trading bot](/guides/trading-bot) | A TypeScript bot for Hyperliquid market data and orders |
+| [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html) | Closed candles and orders across several exchanges |
+| [Connect TradingView webhooks to crypto exchanges](/guides/tradingview-webhook) | Authenticated alerts converted to exchange orders |
+| [Build an AI crypto trading bot](/guides/ai-crypto-trading-bot) | Language model tools with order limits |
+| [Use crypto exchange data in an MCP server](/guides/mcp-server) | Read-only market data tools for AI agents |
+
 ## Next steps
 
 - [Run your first request](/getting-started).
 - [Follow the complete Hyperliquid API guide in Node.js and TypeScript](/guides/hyperliquid-api-nodejs).
 - [Read market data, order books and candles](/guides/market-data).
-- [Read crypto portfolio balances across 10 exchanges](/guides/crypto-portfolio-api).
 - [Subscribe to WebSocket streams](/guides/websockets) or use the [WebSocket API](/guides/websocket-api).
-- [Stream live crypto prices from 10 exchanges over WebSocket](/guides/crypto-websocket-api).
-- [Download historical crypto data from 10 exchanges](/guides/historical-crypto-data-api).
-- [Read crypto order books and market depth from 10 exchanges](/guides/crypto-order-book-api).
-- [Get crypto prices and 24-hour changes from 10 exchanges](/guides/crypto-price-api).
-- [Compare crypto funding rates from 10 exchanges](/guides/crypto-funding-rate-api).
-- [Build live crypto candlestick charts from OHLCV data](/guides/crypto-ohlcv-api).
-- [Read crypto futures and open interest from 10 exchanges](/guides/crypto-futures-api).
-- [Read and record crypto trades and tick data from 10 exchanges](/guides/crypto-trades-api).
-- [Place, check and cancel crypto orders on 10 exchanges](/guides/crypto-trading-api).
-- [List crypto trading pairs and detect new listings on 10 exchanges](/guides/crypto-trading-pairs-api).
-- [Build an AI crypto trading bot with language model tools](/guides/ai-crypto-trading-bot).
 - [Set up an API wallet, the Hyperliquid API key](/guides/api-key), and [authenticate](/guides/authentication).
 - [Use Testnet](/guides/testing-environments).
 - [Stay within rate limits](/guides/rate-limits).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
 - [Read the Hyperliquid SDK FAQ](/faq/).
 - [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
-- [Use the Siebly SDKs from an MCP server or AI agent](/guides/mcp-server).
-- [Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot).
-- [TradingView webhook alerts to crypto exchange orders](/guides/tradingview-webhook).
 - [Browse the complete API reference](/reference).
 
 ## Using the SDK

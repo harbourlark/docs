@@ -116,3 +116,10 @@ This calls [`getOrderStatus()`](/api/classes/RestClient#getorderstatus) with the
 To run these order calls from an automated strategy, see [Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot).
 
 To place, check and cancel orders on Hyperliquid and nine other exchanges with one program, see the [crypto trading API guide](/guides/crypto-trading-api).
+
+## Hyperliquid orders in trading bots and cross-exchange programs
+
+- [List crypto trading pairs and map symbols](/guides/crypto-trading-pairs-api)
+- [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
+- [Connect TradingView webhooks to crypto exchanges](/guides/tradingview-webhook)
+- [Build an AI crypto trading bot](/guides/ai-crypto-trading-bot)

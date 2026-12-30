@@ -82,6 +82,8 @@ The `.mjs` extension tells Node.js to use ES modules and `import`. For CommonJS,
 - [Configure retries, recovery and shutdown for production](/guides/production).
 - [Follow the full Hyperliquid JavaScript tutorial on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript/tutorial).
 
+For multi-exchange examples using Hyperliquid, browse the [Hyperliquid market data, trading and bot guides](/#cross-exchange-guides). Start with [crypto prices](/guides/crypto-price-api), [live WebSocket prices](/guides/crypto-websocket-api) or [historical crypto data](/guides/historical-crypto-data-api), none of which requires an API key.
+
 ## TypeScript integrations
 
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->

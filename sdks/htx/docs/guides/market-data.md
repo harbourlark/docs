@@ -30,3 +30,14 @@ Use [FuturesClient](/api/classes/FuturesClient) methods for the relevant contrac
 A REST depth response is a snapshot, not a continuously synchronized book. For incremental feeds, follow the channel's snapshot, sequence and resubscription rules. Do not apply one channel's reconciliation rules to another merely because both contain bids and asks.
 
 [Public streams](/guides/websockets) · [Spot reference](https://huobiapi.github.io/docs/spot/v1/en/)
+
+## HTX and other exchanges: market data guides
+
+- [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
+- [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html)
+- [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html)
+- [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
+- [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)
+- [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html)
+- [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
+- [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)

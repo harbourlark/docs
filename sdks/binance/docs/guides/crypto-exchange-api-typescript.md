@@ -188,6 +188,8 @@ Coinbase and Kraken quote BTC in US dollars, while the other markets on this pag
 
 The same BTC market has a different name on each exchange, as the table above shows. Keep the exchange's own name in requests, and translate to your own naming only in your application code. Some exchanges also use different names for derivatives. For example, OKX perpetual swaps use names such as `BTC-USDT-SWAP`, and Bybit selects the product with a `category` parameter such as `spot` or `linear`.
 
+The [crypto trading pairs API guide](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html) maps symbols between exchanges and lists the supported markets.
+
 ## Live data over WebSocket
 
 REST requests suit one-off reads. For continuous prices, order books and trades, open a WebSocket stream with the exchange's WebSocket client. The SDK reconnects and resubscribes when a connection drops. Each exchange documents its streams separately:
@@ -203,7 +205,7 @@ REST requests suit one-off reads. For continuous prices, order books and trades,
 - [Kraken WebSocket streams](https://docs.siebly.com/kraken/guides/websockets.html)
 - [HTX WebSocket streams](https://docs.siebly.com/htx/guides/websockets.html)
 
-The [crypto WebSocket API guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) streams all 10 exchanges in one program and displays the prices in a browser. The [historical crypto data API guide](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html) downloads OHLCV candles for a date range and exports them to CSV, JSON or SQLite. The [crypto order book API guide](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html) calculates spreads, market depth and estimated order prices across the same 10 exchanges. The [crypto price API guide](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html) returns current prices, 24-hour changes and trading volume. The [crypto funding rate API guide](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) compares current and historical perpetual funding rates. The [crypto OHLCV API guide](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html) builds live candlestick charts and prepares data for chart libraries.
+The [crypto WebSocket API guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) streams all 10 exchanges in one program and displays the prices in a browser.
 
 ## Authentication, orders and test environments
 
@@ -217,6 +219,39 @@ Account data and trading calls are signed. Pass your API key and secret to the c
 For AI agents, the [crypto MCP server guide](https://docs.siebly.com/hyperliquid/guides/mcp-server.html) shows how to expose read-only order books from the same 10 SDKs as MCP tools.
 
 To collect account balances, export them to CSV and read Hyperliquid trade history, see the [crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html).
+
+## Cross-exchange guides by task {#cross-exchange-guides}
+
+### Market data and streams
+
+| Guide | What the examples cover |
+| --- | --- |
+| [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html) | Find listed markets, read tick sizes and detect listings and delistings |
+| [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html) | Current prices, 24-hour changes and trading volume |
+| [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html) | Bid-ask spreads, liquidity and estimated execution prices |
+| [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html) | Recent and live public trades, VWAP and buy and sell volume |
+| [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html) | OHLCV candles, resampling and chart data |
+| [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html) | Candles for a date range, exported to CSV, JSON or SQLite |
+| [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html) | Perpetual contract specifications, mark prices and index prices |
+| [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
+| [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
+
+### Accounts and trading
+
+| Guide | What the examples cover |
+| --- | --- |
+| [Read crypto portfolio balances](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html) | Account balances and portfolio value |
+| [Place, check and cancel crypto orders](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html) | Limit, post-only and market orders with exchange-specific rounding |
+
+### Trading bots and AI agents
+
+| Guide | What the examples cover |
+| --- | --- |
+| [Build a Hyperliquid trading bot](https://docs.siebly.com/hyperliquid/guides/trading-bot.html) | A TypeScript bot for Hyperliquid market data and orders |
+| [Build a crypto trading bot for 10 exchanges](/guides/crypto-trading-bot-typescript) | Closed candles and orders across several exchanges |
+| [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html) | Authenticated alerts converted to exchange orders |
+| [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html) | Language model tools with order limits |
+| [Use crypto exchange data in an MCP server](https://docs.siebly.com/hyperliquid/guides/mcp-server.html) | Read-only market data tools for AI agents |
 
 ## Frequently asked questions
 

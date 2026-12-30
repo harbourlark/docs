@@ -113,3 +113,5 @@ node --env-file=.env usdm-order.ts status
 Use this for diagnosis or recovery, not after every order. If no ID is available, reconcile [`getAllOpenOrders()`](/api/classes/USDMClient#getallopenorders), [`getAllOrders()`](/api/classes/USDMClient#getallorders), [`getAccountTrades()`](/api/classes/USDMClient#getaccounttrades) and [`getPositionsV3()`](/api/classes/USDMClient#getpositionsv3) using the symbol, request time, side, price and quantity. Resolve the outcome before sending another order. An order missing from the open list may already have filled or been cancelled.
 
 [USD-M reference](/api/classes/USDMClient) · [Error handling](/guides/errors) · [Production usage](/guides/production)
+
+See [the crypto trading API guide](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html) to place and manage orders on Binance and nine other exchanges.

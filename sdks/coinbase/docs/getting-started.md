@@ -39,6 +39,8 @@ The other guides show TypeScript examples, but TypeScript is not required to use
 
 [Complete Coinbase API guide in Node.js and TypeScript](/guides/coinbase-api-nodejs) · [Choose a client](/clients) · [Market data](/guides/market-data) · [Troubleshooting](/guides/troubleshooting)
 
+For multi-exchange examples using Coinbase, browse the [Coinbase market data, trading and bot guides](/#cross-exchange-guides). Start with [crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html), [live WebSocket prices](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) or [historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html), none of which requires an API key.
+
 ## TypeScript integrations
 
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->

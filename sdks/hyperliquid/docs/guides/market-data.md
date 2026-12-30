@@ -89,3 +89,9 @@ The resolver caches metadata. Call `refreshAssetMetadata` after a new listing or
 [resolveAsset reference](/api/classes/RestClient#resolveasset) · [getPerpDexs reference](/api/classes/RestClient#getperpdexs)
 
 [Hyperliquid tutorial](https://siebly.io/sdk/hyperliquid/javascript/tutorial)
+
+## Hyperliquid and other exchanges: market data guides
+
+- [List crypto trading pairs and map symbols](/guides/crypto-trading-pairs-api)
+- [Get Bitcoin and crypto prices](/guides/crypto-price-api)
+- [Read crypto futures and open interest](/guides/crypto-futures-api)

@@ -79,3 +79,9 @@ Runnable Node.js examples on Siebly.io:
 - [Public streams](https://siebly.io/examples/Hyperliquid/Websocket/ws-public)
 - [Account streams](https://siebly.io/examples/Hyperliquid/Websocket/ws-private)
 - [WebSocket API client](https://siebly.io/examples/Hyperliquid/Websocket/WS-API/ws-api-client)
+
+## WebSocket guides for multiple data streams
+
+- [Stream live crypto prices over WebSocket](/guides/crypto-websocket-api)
+- [Read and record crypto trades](/guides/crypto-trades-api)
+- [Build live crypto candlestick charts](/guides/crypto-ohlcv-api)

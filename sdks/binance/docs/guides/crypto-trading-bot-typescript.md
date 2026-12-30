@@ -372,3 +372,20 @@ The candle that is still forming changes until its interval ends, so a signal ca
 - [Use the Siebly SDKs from an MCP server or AI agent](https://docs.siebly.com/hyperliquid/guides/mcp-server.html)
 - [Siebly SDK overview on Siebly.com](https://siebly.com/)
 - [Siebly.io](https://siebly.io/)
+
+## SDK documentation for each exchange
+
+Browse [all cross-exchange guides by task](/guides/crypto-exchange-api-typescript).
+
+| Exchange | SDK documentation | Exchange-specific API guide |
+| --- | --- | --- |
+| Hyperliquid | [Hyperliquid TypeScript SDK](https://docs.siebly.com/hyperliquid/) | [Hyperliquid API in Node.js](https://docs.siebly.com/hyperliquid/guides/hyperliquid-api-nodejs.html) |
+| Binance | [Binance TypeScript SDK](/) | [Binance API in Node.js](/guides/binance-api-nodejs) |
+| Bybit | [Bybit TypeScript SDK](https://docs.siebly.com/bybit/) | [Bybit API in Node.js](https://docs.siebly.com/bybit/guides/bybit-api-nodejs.html) |
+| OKX | [OKX TypeScript SDK](https://docs.siebly.com/okx/) | [OKX API in Node.js](https://docs.siebly.com/okx/guides/okx-api-nodejs.html) |
+| Bitget | [Bitget TypeScript SDK](https://docs.siebly.com/bitget/) | [Bitget API in Node.js](https://docs.siebly.com/bitget/guides/bitget-api-nodejs.html) |
+| KuCoin | [KuCoin TypeScript SDK](https://docs.siebly.com/kucoin/) | [KuCoin API in Node.js](https://docs.siebly.com/kucoin/guides/kucoin-api-nodejs.html) |
+| Gate.io | [Gate.io TypeScript SDK](https://docs.siebly.com/gateio/) | [Gate.io API in Node.js](https://docs.siebly.com/gateio/guides/gateio-api-nodejs.html) |
+| Coinbase | [Coinbase TypeScript SDK](https://docs.siebly.com/coinbase/) | [Coinbase API in Node.js](https://docs.siebly.com/coinbase/guides/coinbase-api-nodejs.html) |
+| Kraken | [Kraken TypeScript SDK](https://docs.siebly.com/kraken/) | [Kraken API in Node.js](https://docs.siebly.com/kraken/guides/kraken-api-nodejs.html) |
+| HTX | [HTX TypeScript SDK](https://docs.siebly.com/htx/) | [HTX API in Node.js](https://docs.siebly.com/htx/guides/htx-api-nodejs.html) |

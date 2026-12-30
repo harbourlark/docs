@@ -89,3 +89,11 @@ An empty result is inconclusive, and history can lag behind order updates. See [
 Stopping the process or closing a WebSocket does not cancel an open order.
 
 [Authentication](/guides/authentication) · [Private order stream](/guides/private-streams) · [Error handling](/guides/errors)
+
+## Bybit orders in trading bots and cross-exchange programs
+
+- [Place, check and cancel crypto orders](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html)
+- [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
+- [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
+- [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html)
+- [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html)
