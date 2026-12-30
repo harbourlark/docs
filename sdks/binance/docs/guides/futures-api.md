@@ -35,6 +35,8 @@ The [USD-M order walkthrough](/guides/usdm-orders) covers account reads, a post-
 
 Futures REST traffic has its own request-weight and order-count limits. Read them with `getExchangeInfo()` and `getRateLimitStates()` on the futures client. See [rate limits](/guides/rate-limits). Follow fills and position changes on the [user data stream](/guides/private-streams), using the futures WebSocket client.
 
+For perpetual contract sizes, mark prices and open interest from Hyperliquid, Binance and eight other exchanges, see the [crypto futures API guide](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html).
+
 ## Reference
 
 - [`USDMClient`](/api/classes/USDMClient)

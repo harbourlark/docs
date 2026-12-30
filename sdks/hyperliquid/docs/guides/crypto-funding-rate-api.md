@@ -171,6 +171,7 @@ No. Funding payments apply to perpetual contracts. The programs in this guide re
 
 ## Related funding rate and market data guides
 
+- [Read crypto futures data and open interest from 10 exchanges](/guides/crypto-futures-api).
 - [Read crypto prices from 10 exchanges](/guides/crypto-price-api).
 - [Download historical crypto data](/guides/historical-crypto-data-api).
 - [Read crypto order books and market depth](/guides/crypto-order-book-api).
