@@ -82,6 +82,7 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 - [Read crypto futures and open interest from 10 exchanges](/guides/crypto-futures-api).
 - [Read and record crypto trades and tick data from 10 exchanges](/guides/crypto-trades-api).
 - [Place, check and cancel crypto orders on 10 exchanges](/guides/crypto-trading-api).
+- [List crypto trading pairs and detect new listings on 10 exchanges](/guides/crypto-trading-pairs-api).
 - [Build an AI crypto trading bot with language model tools](/guides/ai-crypto-trading-bot).
 - [Set up an API wallet, the Hyperliquid API key](/guides/api-key), and [authenticate](/guides/authentication).
 - [Use Testnet](/guides/testing-environments).

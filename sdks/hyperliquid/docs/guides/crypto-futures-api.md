@@ -187,3 +187,4 @@ No. It reads market data and calculates an order quantity and initial margin for
 - [Place and cancel Hyperliquid orders](/guides/orders).
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/).
 - [Binance SDK overview](https://siebly.io/sdk/binance/).
+- [List crypto trading pairs and detect new listings on 10 exchanges](/guides/crypto-trading-pairs-api).

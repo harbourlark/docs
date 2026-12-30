@@ -23,6 +23,7 @@ export default {
     { text: 'Crypto futures API', link: '/guides/crypto-futures-api' },
     { text: 'Crypto trades API', link: '/guides/crypto-trades-api' },
     { text: 'Crypto trading API', link: '/guides/crypto-trading-api' },
+    { text: 'Crypto trading pairs API', link: '/guides/crypto-trading-pairs-api' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
     { text: 'AI crypto trading bot', link: '/guides/ai-crypto-trading-bot' },

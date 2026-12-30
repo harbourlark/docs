@@ -191,3 +191,4 @@ Each exchange defines increments for price and quantity. Read the current market
 - [Read crypto account balances and portfolio value](/guides/crypto-portfolio-api).
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/).
 - [Binance SDK overview](https://siebly.io/sdk/binance/).
+- [List crypto trading pairs and detect new listings on 10 exchanges](/guides/crypto-trading-pairs-api).
