@@ -72,7 +72,7 @@ For continuously updated prices, subscribe to a WebSocket channel. Save this as 
 
 <<< @/../examples/htx-api-nodejs-stream.ts
 
-The program prints btcusdt and ethusdt Spot prices for 15 seconds and then closes. It adds its listeners before subscribing and sends both topics on the `spotPublic` connection. HTX channel data arrives on the `message` event. For more frequently updated best bid and ask prices, subscribe to `market.btcusdt.bbo`, which contains `bid`, `bidSize`, `ask` and `askSize`. For more channels, see [WebSocket streams](/guides/websockets).
+The program prints btcusdt and ethusdt Spot prices for 15 seconds and then closes. It adds its listeners before subscribing and sends both topics on the `spotPublic` connection. HTX channel data arrives on the `message` event. For more frequently updated best bid and ask prices, subscribe to `market.btcusdt.bbo`, which contains `bid`, `bidSize`, `ask` and `askSize`. For more channels, see [WebSocket streams](/guides/websockets). To stream Spot and perpetual swaps together, use the [HTX WebSocket service](/guides/websockets#htx-websocket-service).
 
 ## Read your HTX account balance {#account-balance}
 
