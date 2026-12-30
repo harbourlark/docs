@@ -23,6 +23,10 @@ Before placing an order, check the symbol's `enableTrading`, increments, minimum
 
 Do not assume every interval has a candle or that responses are in ascending time order. Sort and deduplicate when combining overlapping requests, and treat the current candle as incomplete.
 
+## Keep market data live
+
+The [KuCoin WebSocket service](/guides/websockets#kucoin-websocket-service) loads Spot and Futures candles and trades through REST and then applies live WebSocket updates. It also exports the resulting candles to CSV.
+
 ## Other products
 
 Use [FuturesClient](/api/classes/FuturesClient) for Classic futures and [UnifiedAPIClient](/api/classes/UnifiedAPIClient) for UTA market data. Choose symbols and request parameters from each product's reference instead of substituting a Spot symbol into a futures call.

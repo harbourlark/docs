@@ -72,7 +72,7 @@ For continuously updated prices, subscribe to a WebSocket channel. Save this as 
 
 <<< @/../examples/kucoin-api-nodejs-stream.ts
 
-The program prints BTC-USDT and ETH-USDT Spot prices for 15 seconds and then closes. It adds its listeners before subscribing and sends both topics on the `spotPublicV1` connection. The SDK obtains the WebSocket connection token automatically, including for public channels. A `welcome` response means the connection is open; an `ack` response confirms a subscription. For more channels, see [WebSocket streams](/guides/websockets).
+The program prints BTC-USDT and ETH-USDT Spot prices for 15 seconds and then closes. It adds its listeners before subscribing and sends both topics on the `spotPublicV1` connection. The SDK obtains the WebSocket connection token automatically, including for public channels. A `welcome` response means the connection is open; an `ack` response confirms a subscription. For more channels, see [WebSocket streams](/guides/websockets). To stream several Spot and Futures markets together, use the [KuCoin WebSocket service](/guides/websockets#kucoin-websocket-service), which includes order books, trades, candles, a dashboard and CSV export.
 
 ## Read your KuCoin account balance {#account-balance}
 
