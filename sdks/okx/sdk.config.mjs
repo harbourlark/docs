@@ -86,6 +86,7 @@ export default {
   ],
   guides: [
     { text: 'Complete OKX API guide', link: '/guides/okx-api-nodejs' },
+    { text: 'OKX Margin API', link: '/guides/okx-margin-api' },
     { text: 'OKX Options API', link: '/guides/okx-options-api' },
     { text: 'OKX Futures API', link: '/guides/okx-futures-api' },
     { text: 'Order management', link: '/guides/orders' },

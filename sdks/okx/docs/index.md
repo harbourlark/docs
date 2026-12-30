@@ -63,6 +63,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 
 - [Follow the complete OKX API guide in Node.js and TypeScript](/guides/okx-api-nodejs).
 - [Read market data](/guides/market-data) or [stream tickers](/guides/websockets).
+- [Read OKX margin interest rates, liabilities and positions](/guides/okx-margin-api).
 - [Read the OKX options chain, contract sizes and Greeks](/guides/okx-options-api).
 - [Explore OKX futures and perpetual contracts](/guides/okx-futures-api).
 - [Read account balances](/guides/authentication) and [subscribe to private account changes](/guides/private-streams).
