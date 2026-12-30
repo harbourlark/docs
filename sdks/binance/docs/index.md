@@ -1,6 +1,19 @@
 ---
 title: "Binance TypeScript & JavaScript SDK for Node.js"
 description: "Open-source Binance TypeScript and JavaScript SDK for Node.js (binance). Unified typed REST and WebSocket clients for Spot, USD-M Futures, COIN-M Futures and Portfolio Margin."
+faq:
+  - q: "How do I use the Binance TypeScript SDK without an API key?"
+    a: "Install binance and create new MainClient(). Public requests such as getSymbolPriceTicker(), getOrderBook() and getKlines() work without credentials. The Binance TypeScript project guide includes the compiler settings; the Node.js project guide shows the same SDK in plain JavaScript with import or require()."
+  - q: "Which Binance client should I use for Spot and Futures?"
+    a: "Use MainClient for Binance Spot, USDMClient for USD-M Futures and CoinMClient for COIN-M Futures. The Binance Futures API guide covers both futures clients, including positions and live streams."
+  - q: "How do I connect to the Binance API with an API key?"
+    a: "Pass api_key and api_secret to the client. The SDK detects HMAC, RSA and Ed25519 keys from the secret. Restrict the key with a strict IP whitelist, grant only the minimum required permissions and disable withdrawals. If Binance returns error -2015, follow Binance API key troubleshooting and check the key's environment, IP restrictions and permissions."
+  - q: "What is the difference between Binance Testnet and demo trading?"
+    a: "Testnet and Binance Demo Trading are separate environments with their own API keys. Set testnet: true for Testnet, or demoTrading: true with testnet: false for demo trading. Configure REST and WebSocket clients separately. See Binance testing environments."
+  - q: "Why does the Binance API return HTTP 429 or 418?"
+    a: "HTTP 429 means a request or order limit was reached. Continuing to send requests can lead to HTTP 418 and an automatic IP ban. Wait for the Retry-After period, monitor getRateLimitStates() and move continuous market data to WebSocket streams. See Binance API rate limits."
+  - q: "Can I build a Binance trading bot or connect TradingView alerts?"
+    a: "Yes. The crypto trading bot guide reads closed candles and places orders across Binance and nine other exchanges. To act on alerts instead, run the authenticated receiver in the TradingView webhook guide."
 ---
 
 <script setup>
@@ -108,6 +121,32 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 For a longer walkthrough, see the [Binance JavaScript tutorial on Siebly.io](https://siebly.io/sdk/binance/javascript/tutorial).
 
 Looking for a quick answer? Read the [frequently asked questions](/faq/).
+
+## Binance API and SDK questions {#binance-api-faq}
+
+### How do I use the Binance TypeScript SDK without an API key?
+
+Install `binance` and create `new MainClient()`. Public requests such as `getSymbolPriceTicker()`, `getOrderBook()` and `getKlines()` work without credentials. The [Binance TypeScript project guide](/environments/typescript) includes the compiler settings; the [Node.js project guide](/environments/node) shows the same SDK in plain JavaScript with `import` or `require()`.
+
+### Which Binance client should I use for Spot and Futures?
+
+Use `MainClient` for [Binance Spot](/guides/binance-spot-api), `USDMClient` for USD-M Futures and `CoinMClient` for COIN-M Futures. The [Binance Futures API guide](/guides/futures-api) covers both futures clients, including positions and live streams.
+
+### How do I connect to the Binance API with an API key?
+
+Pass `api_key` and `api_secret` to the client. The SDK detects HMAC, RSA and Ed25519 keys from the secret. Restrict the key with a strict IP whitelist, grant only the minimum required permissions and disable withdrawals. If Binance returns error -2015, follow [Binance API key troubleshooting](/guides/api-key) and check the key's environment, IP restrictions and permissions.
+
+### What is the difference between Binance Testnet and demo trading?
+
+Testnet and Binance Demo Trading are separate environments with their own API keys. Set `testnet: true` for Testnet, or `demoTrading: true` with `testnet: false` for demo trading. Configure REST and WebSocket clients separately. See [Binance testing environments](/guides/testing-environments).
+
+### Why does the Binance API return HTTP 429 or 418?
+
+HTTP 429 means a request or order limit was reached. Continuing to send requests can lead to HTTP 418 and an automatic IP ban. Wait for the `Retry-After` period, monitor `getRateLimitStates()` and move continuous market data to WebSocket streams. See [Binance API rate limits](/guides/rate-limits).
+
+### Can I build a Binance trading bot or connect TradingView alerts?
+
+Yes. The [crypto trading bot guide](/guides/crypto-trading-bot-typescript) reads closed candles and places orders across Binance and nine other exchanges. To act on alerts instead, run the authenticated receiver in the [TradingView webhook guide](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html).
 
 ## Other Siebly crypto exchange API SDKs {#other-sdks}
 

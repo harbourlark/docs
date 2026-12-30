@@ -258,3 +258,4 @@ Yes. Set `demoTrading` to `true` and `testnet` to `false` on both REST and WebSo
 - [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)
 - [Bybit Futures API](https://docs.siebly.com/bybit/guides/bybit-futures-api.html)
 - [OKX Futures API](https://docs.siebly.com/okx/guides/okx-futures-api.html)
+- [Get started with the Binance TypeScript SDK](/faq/is-there-a-binance-sdk-for-typescript-and-nodejs)

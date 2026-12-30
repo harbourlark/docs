@@ -103,3 +103,4 @@ A connection failure or process exit does not cancel an open order. Keep the sav
 - [Build a crypto trading bot for 10 exchanges](/guides/crypto-trading-bot-typescript)
 - [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html)
 - [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html)
+- [Get started with the Binance TypeScript SDK](/faq/is-there-a-binance-sdk-for-typescript-and-nodejs)

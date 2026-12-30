@@ -65,3 +65,4 @@ Common questions: [Does Binance have a WebSocket API?](/faq/does-binance-have-a-
 - [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html)
 - [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html)
 - [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html)
+- [Get started with the Binance TypeScript SDK](/faq/is-there-a-binance-sdk-for-typescript-and-nodejs)

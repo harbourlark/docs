@@ -126,3 +126,4 @@ Yes. Add `--testnet` and use Testnet API keys. Testnet balances and order books 
 - [Binance SDK overview](https://siebly.com/)
 - [Binance documentation home](https://docs.siebly.com/binance/)
 - [Siebly SDKs](https://siebly.io/)
+- [Get started with the Binance TypeScript SDK](/faq/is-there-a-binance-sdk-for-typescript-and-nodejs)

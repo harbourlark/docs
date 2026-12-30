@@ -147,3 +147,5 @@ Run the historical data downloader with the markets, interval and dates you need
 ### What is the difference between Binance Spot, USD-M and COIN-M candle volume?
 
 Spot and USD-M Futures report candle volume in the base asset. COIN-M Futures report candle volume as a number of contracts.
+
+For typed market data and WebSocket requests, see [the Binance TypeScript SDK examples](/faq/is-there-a-binance-sdk-for-typescript-and-nodejs).
