@@ -101,6 +101,7 @@ export default {
   guides: [
     { text: 'Complete KuCoin API guide', link: '/guides/kucoin-api-nodejs' },
     { text: 'Spot order management', link: '/guides/orders' },
+    { text: 'KuCoin Futures API', link: '/guides/kucoin-futures-api' },
     {
       text: 'Private account updates (WebSocket)',
       link: '/guides/private-streams',

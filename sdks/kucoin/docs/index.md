@@ -65,6 +65,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read market data](/guides/market-data) or [stream tickers](/guides/websockets).
 - [Read account balances](/guides/authentication) and [subscribe to private updates](/guides/private-streams).
 - [Place, amend and cancel Spot orders](/guides/orders).
+- [Read KuCoin futures contracts and manage futures orders and positions](/guides/kucoin-futures-api).
 - [Send WebSocket API requests](/guides/websocket-api).
 - [Configure your clients](/guides/configuration), [prepare for production](/guides/production) or [browse the reference](/reference).
 - [Read the KuCoin SDK FAQ](/faq/) or visit the [KuCoin SDK overview on Siebly.com](https://siebly.com/sdk/kucoin/).
