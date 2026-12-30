@@ -316,6 +316,10 @@ export default {
       "link": "/guides/binance-api-nodejs"
     },
     {
+      "text": "Crypto long/short ratio API",
+      "link": "/guides/crypto-long-short-ratio-api"
+    },
+    {
       "text": "Binance open interest API",
       "link": "/guides/binance-open-interest-api"
     },
