@@ -256,3 +256,5 @@ Yes. Set `demoTrading` to `true` and `testnet` to `false` on both REST and WebSo
 
 - [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)
+- [Bybit Futures API](https://docs.siebly.com/bybit/guides/bybit-futures-api.html)
+- [OKX Futures API](https://docs.siebly.com/okx/guides/okx-futures-api.html)
