@@ -257,6 +257,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Map Hyperliquid liquidation prices and read liquidation history](/guides/hyperliquid-liquidations-api).
 - [Calculate crypto correlations and Bitcoin beta across 10 exchanges](/guides/crypto-correlation-api).
 - [Read a Hyperliquid wallet across Spot, perpetuals, staking and vaults](/guides/hyperliquid-wallet-api).
+- [Archive Hyperliquid historical candles and funding rates in SQLite](/guides/hyperliquid-historical-data-api).
 - [Build a custom crypto index from 10 exchanges](/guides/crypto-index-api).
 - [Read, record and stream Hyperliquid order books for perpetual, Spot and HIP-3 markets](/guides/hyperliquid-order-book-api).
 - [Use the Hyperliquid Spot API for tokens, balances and Spot orders](/guides/hyperliquid-spot-api).
