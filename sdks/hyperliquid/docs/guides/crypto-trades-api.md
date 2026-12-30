@@ -199,3 +199,4 @@ Check the taker side. Exchanges encode it differently: Hyperliquid uses `B` and 
 - [Stream crypto prices over WebSocket](/guides/crypto-websocket-api).
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/).
 - [Binance SDK overview](https://siebly.io/sdk/binance/).
+- [Place, check and cancel crypto orders on 10 exchanges](/guides/crypto-trading-api).

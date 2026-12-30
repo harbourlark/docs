@@ -114,3 +114,5 @@ This calls [`getOrderStatus()`](/api/classes/RestClient#getorderstatus) with the
 [Account order updates](/guides/private-streams) · [Order results](/guides/errors#order-results) · [Production usage](/guides/production)
 
 To run these order calls from an automated strategy, see [Build a Hyperliquid trading bot in TypeScript](/guides/trading-bot).
+
+To place, check and cancel orders on Hyperliquid and nine other exchanges with one program, see the [crypto trading API guide](/guides/crypto-trading-api).
