@@ -73,6 +73,7 @@ The [quickstart](/getting-started) is a public price request in plain JavaScript
 - [Read market data, order books and candles](/guides/market-data).
 - [Read crypto portfolio balances across 10 exchanges](/guides/crypto-portfolio-api).
 - [Subscribe to WebSocket streams](/guides/websockets) or use the [WebSocket API](/guides/websocket-api).
+- [Stream live crypto prices from 10 exchanges over WebSocket](/guides/crypto-websocket-api).
 - [Set up an API wallet, the Hyperliquid API key](/guides/api-key), and [authenticate](/guides/authentication).
 - [Use Testnet](/guides/testing-environments).
 - [Stay within rate limits](/guides/rate-limits).

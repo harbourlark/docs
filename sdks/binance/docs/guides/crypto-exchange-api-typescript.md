@@ -203,6 +203,8 @@ REST requests suit one-off reads. For continuous prices, order books and trades,
 - [Kraken WebSocket streams](https://docs.siebly.com/kraken/guides/websockets.html)
 - [HTX WebSocket streams](https://docs.siebly.com/htx/guides/websockets.html)
 
+The [crypto WebSocket API guide](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) streams all 10 exchanges in one program and displays the prices in a browser.
+
 ## Authentication, orders and test environments
 
 Account data and trading calls are signed. Pass your API key and secret to the client, and the SDK signs each private request. On Hyperliquid, orders are signed by an approved API wallet instead of an API key.
