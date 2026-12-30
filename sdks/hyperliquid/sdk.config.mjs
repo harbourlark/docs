@@ -16,6 +16,7 @@ export default {
     { text: 'Hyperliquid deposits, withdrawals and transfers API', link: '/guides/hyperliquid-transfers-api' },
     { text: 'Hyperliquid vaults API', link: '/guides/hyperliquid-vaults-api' },
     { text: 'Hyperliquid funding rate API', link: '/guides/hyperliquid-funding-rate-api' },
+    { text: 'Hyperliquid prediction markets API', link: '/guides/hyperliquid-prediction-markets-api' },
     { text: 'API key and API wallet', link: '/guides/api-key' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'Trading bot in TypeScript', link: '/guides/trading-bot' },

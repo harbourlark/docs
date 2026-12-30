@@ -242,6 +242,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Use Testnet](/guides/testing-environments).
 - [Stay within rate limits](/guides/rate-limits).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
+- [Discover, stream and trade Hyperliquid HIP-4 prediction markets](/guides/hyperliquid-prediction-markets-api).
 - [Read the Hyperliquid SDK FAQ](/faq/).
 - [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
 - [Browse the complete API reference](/reference).
