@@ -340,6 +340,10 @@ export default {
       "link": "/guides/binance-open-interest-api"
     },
     {
+      "text": "Binance Funding Rate API",
+      "link": "/guides/binance-funding-rate-api"
+    },
+    {
       "text": "API key setup",
       "link": "/guides/api-key"
     },
