@@ -134,3 +134,7 @@ Call getTickers once with instType SPOT and once with instType SWAP, then join t
 ### Why are OKX perpetual swap volumes different from Spot volumes?
 
 OKX reports perpetual swap quantities in contracts. Use the contract value and multiplier from the instrument metadata to convert contracts into the underlying asset or quote value.
+
+## OKX futures and perpetual contracts
+
+See the [OKX Futures API guide](/guides/okx-futures-api) for contract rules, expiry dates, basis, funding and positions.
