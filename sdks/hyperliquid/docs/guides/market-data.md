@@ -176,6 +176,8 @@ HIP-3 DEXs are builder-deployed perpetual exchanges that run beside the main per
 
 Account reads are per DEX too. `getPerpAccountSummary` without `dex` answers for the main perp DEX only, so an account that trades on a HIP-3 DEX can look flat there. Ask each DEX by name, as the loop above does. Some DEXs currently list only delisted markets, so check `isDelisted` before you show them.
 
+See the [complete Hyperliquid HIP-3 API guide](/guides/hyperliquid-hip3-api) for market categories, open interest caps, live streams and orders.
+
 [getPerpDexs reference](/api/classes/RestClient#getperpdexs) · [getPerpAssetContexts reference](/api/classes/RestClient#getperpassetcontexts) · [getPerpAccountSummary reference](/api/classes/RestClient#getperpaccountsummary)
 
 ## Asset IDs {#asset-ids}
