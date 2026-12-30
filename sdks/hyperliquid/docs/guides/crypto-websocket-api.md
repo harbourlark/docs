@@ -126,6 +126,8 @@ The exchanges have separate order books and use different quote currencies. In t
 
 ## REST prices, trading bots and MCP tools
 
+For current prices, 24-hour changes and volume without opening a stream, see the [crypto price API guide](/guides/crypto-price-api).
+
 - [Read crypto prices over REST from 10 exchanges](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html)
 - [Crypto trading bot in TypeScript](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
 - [Crypto MCP server for AI agents](/guides/mcp-server)
