@@ -250,6 +250,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read Hyperliquid lending reserves, interest rates and wallet borrowing data](/guides/hyperliquid-lending-api).
 - [Use the Hyperliquid perpetuals API for futures markets, funding and positions](/guides/hyperliquid-perpetuals-api).
 - [Read and record Hyperliquid open interest across perpetual DEXs](/guides/hyperliquid-open-interest-api).
+- [Read, record and stream Hyperliquid order books for perpetual, Spot and HIP-3 markets](/guides/hyperliquid-order-book-api).
 - [Use the Hyperliquid Spot API for tokens, balances and Spot orders](/guides/hyperliquid-spot-api).
 - [Read and monitor Hyperliquid positions, margin and account history](/guides/hyperliquid-positions-api).
 - [Discover, stream and trade Hyperliquid HIP-3 markets](/guides/hyperliquid-hip3-api).
