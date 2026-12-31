@@ -111,3 +111,7 @@ Use --out to save HTML, CSV or JSON, or download HTML or CSV from the running ch
 - [Crypto OHLCV API for 10 exchanges](/guides/crypto-ohlcv-api)
 - [TradingView datafeed API](https://docs.siebly.com/hyperliquid/guides/tradingview-crypto-datafeed.html)
 - [Hyperliquid SDK on Siebly.com](https://siebly.com/sdk/hyperliquid/)
+
+## Hyperliquid Technical Indicators API guide {#hyperliquid-technical-indicators-api}
+
+See the [Hyperliquid Technical Indicators API guide](/guides/hyperliquid-technical-indicators-api).
