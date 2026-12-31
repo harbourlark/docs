@@ -98,3 +98,7 @@ Yes. Add `--testnet` and use an account address on Testnet. Mainnet and Testnet 
 - [Hyperliquid vaults API](/guides/hyperliquid-vaults-api)
 - [Hyperliquid SDK on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript)
 - [Crypto portfolio API for 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html)
+
+## Cross-exchange crypto risk API {#crypto-risk-api}
+
+To calculate value at risk, expected shortfall and stress scenarios for a portfolio across Hyperliquid and nine other exchanges, see the [crypto risk API guide](/guides/crypto-risk-api).

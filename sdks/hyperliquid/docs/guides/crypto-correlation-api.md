@@ -95,3 +95,7 @@ That asset is reported on standard error and left out for the affected exchange.
 - [Siebly Hyperliquid SDK](https://siebly.com/sdk/hyperliquid/)
 - [Documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+
+## Cross-exchange crypto risk API {#crypto-risk-api}
+
+To calculate value at risk, expected shortfall and stress scenarios for a portfolio across Hyperliquid and nine other exchanges, see the [crypto risk API guide](/guides/crypto-risk-api).

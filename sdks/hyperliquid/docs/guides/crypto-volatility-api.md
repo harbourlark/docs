@@ -122,3 +122,7 @@ The program returns data from the other exchanges and prints a warning. One-off 
 - [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html)
 - [Compare crypto trading volume](/guides/crypto-volume-api)
 - [Explore Hyperliquid APIs](https://siebly.com/)
+
+## Cross-exchange crypto risk API {#crypto-risk-api}
+
+To calculate value at risk, expected shortfall and stress scenarios for a portfolio across Hyperliquid and nine other exchanges, see the [crypto risk API guide](/guides/crypto-risk-api).
