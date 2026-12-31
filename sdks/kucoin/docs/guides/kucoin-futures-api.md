@@ -232,3 +232,7 @@ Call `getFundingRates()` with the symbol and millisecond `from` and `to` values,
 - [OKX Futures API](https://docs.siebly.com/okx/guides/okx-futures-api.html)
 - [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Learn more about Siebly](https://siebly.com)
+
+## KuCoin Funding Rate API guide {#kucoin-funding-rate-api}
+
+To read current and historical KuCoin funding rates and estimate funding payments, see the [KuCoin Funding Rate API guide](/guides/kucoin-funding-rate-api).

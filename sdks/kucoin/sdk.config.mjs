@@ -108,6 +108,7 @@ export default {
     { text: 'KuCoin Order Book API', link: '/guides/kucoin-order-book-api' },
     { text: 'KuCoin Technical Indicators API', link: '/guides/kucoin-technical-indicators-api' },
     { text: 'KuCoin Futures API', link: '/guides/kucoin-futures-api' },
+    { text: 'KuCoin Funding Rate API', link: '/guides/kucoin-funding-rate-api' },
     { text: 'KuCoin Margin API', link: '/guides/kucoin-margin-api' },
     {
       text: 'Private account updates (WebSocket)',
