@@ -55,6 +55,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Gate.io Price API](/guides/gateio-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
 | [Gate.io Trading Pairs API](/guides/gateio-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Gate.io Volume API](/guides/gateio-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
+| [Gate.io Chart API](/guides/gateio-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [Gate.io Funding Rate API](/guides/gateio-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [Gate.io Positions API](/guides/gateio-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
