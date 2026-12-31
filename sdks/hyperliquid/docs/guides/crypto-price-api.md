@@ -194,3 +194,7 @@ To embed live prices from Hyperliquid and nine other exchanges in a website, see
 ## Google Sheets and Excel crypto API {#crypto-google-sheets-excel}
 
 To export current and historical prices from Hyperliquid and nine other exchanges to a spreadsheet, see the [Google Sheets and Excel crypto API guide](/guides/crypto-google-sheets-excel).
+
+## Crypto GraphQL API {#crypto-graphql-api}
+
+To query prices and candles from Hyperliquid and nine other exchanges through a single GraphQL endpoint, see the [crypto GraphQL API guide](/guides/crypto-graphql-api).
