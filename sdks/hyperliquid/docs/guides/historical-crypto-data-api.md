@@ -182,3 +182,7 @@ Browse [all cross-exchange guides by task](https://docs.siebly.com/binance/guide
 | Coinbase | [Coinbase TypeScript SDK](https://docs.siebly.com/coinbase/) | [Coinbase API in Node.js](https://docs.siebly.com/coinbase/guides/coinbase-api-nodejs.html) |
 | Kraken | [Kraken TypeScript SDK](https://docs.siebly.com/kraken/) | [Kraken API in Node.js](https://docs.siebly.com/kraken/guides/kraken-api-nodejs.html) |
 | HTX | [HTX TypeScript SDK](https://docs.siebly.com/htx/) | [HTX API in Node.js](https://docs.siebly.com/htx/guides/htx-api-nodejs.html) |
+
+## Crypto database API for 10 exchanges {#crypto-database-api}
+
+To record prices and volume from Hyperliquid and nine other exchanges in SQLite and query the saved history, see the [crypto database API guide](/guides/crypto-database-api).

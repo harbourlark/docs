@@ -202,3 +202,7 @@ To query prices and candles from Hyperliquid and nine other exchanges through a 
 ## Crypto market data API {#crypto-market-data-api}
 
 To serve prices, order books and candlestick statistics from Hyperliquid and nine other exchanges through a self-hosted REST API, see the [crypto market data API guide](/guides/crypto-market-data-api).
+
+## Crypto database API for 10 exchanges {#crypto-database-api}
+
+To record prices and volume from Hyperliquid and nine other exchanges in SQLite and query the saved history, see the [crypto database API guide](/guides/crypto-database-api).
