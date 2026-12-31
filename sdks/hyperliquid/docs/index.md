@@ -224,6 +224,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Backtest crypto trading rules](/guides/crypto-backtesting-api) | Compare simulated trading rules across 10 exchanges and replay saved candles |
 | [Compare crypto Spot markets](/guides/crypto-spot-api) | Read Spot order books and candles from 10 exchanges and estimate buy and sell prices |
 | [Calculate crypto PnL](/guides/crypto-pnl-api) | Calculate realised and unrealised profit and loss across 10 exchanges |
+| [Aggregate crypto open interest](/guides/crypto-open-interest-api) | Compare and monitor perpetual futures open interest across 10 exchanges |
 | [Build a crypto market heatmap](/guides/crypto-heatmap-api) | Market treemap sized by trading volume and coloured by price change across 10 exchanges |
 | [Measure crypto market sentiment](/guides/crypto-market-sentiment-api) | Sentiment scores across 10 exchanges and Hyperliquid funding |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |

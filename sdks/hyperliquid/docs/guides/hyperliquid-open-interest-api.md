@@ -111,3 +111,7 @@ Add `--testnet` to any command that connects to Hyperliquid.
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+
+## Cross-exchange crypto open interest API {#crypto-open-interest-api}
+
+To aggregate Hyperliquid open interest with nine other exchanges and compare saved snapshots, see the [crypto open interest API guide](/guides/crypto-open-interest-api).

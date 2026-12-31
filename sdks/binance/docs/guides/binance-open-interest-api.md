@@ -135,3 +135,7 @@ The program uses production market data. Binance Testnet can return current open
 - [Stream Binance market data over WebSocket](https://docs.siebly.com/binance/guides/websockets.html)
 - [Compare crypto futures data across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
+
+## Cross-exchange crypto open interest API {#crypto-open-interest-api}
+
+To compare Binance open interest with Hyperliquid and eight other exchanges, see the [crypto open interest API guide](https://docs.siebly.com/hyperliquid/guides/crypto-open-interest-api.html).
