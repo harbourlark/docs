@@ -148,3 +148,7 @@ See the [HTX historical data API guide](/guides/htx-historical-data-api).
 ## HTX Order Book API guide {#htx-order-book-api}
 
 See the [HTX Order Book API guide](/guides/htx-order-book-api).
+
+## HTX Technical Indicators API guide {#htx-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [HTX Technical Indicators API guide](/guides/htx-technical-indicators-api).
