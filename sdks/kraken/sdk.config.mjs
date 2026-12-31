@@ -165,6 +165,10 @@ export default {
       link: '/guides/kraken-api-nodejs',
     },
     {
+      "text": "Kraken historical data API",
+      "link": "/guides/kraken-historical-data-api"
+    },
+    {
       "text": "Kraken margin trading API",
       "link": "/guides/kraken-margin-api"
     },

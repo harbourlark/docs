@@ -120,6 +120,8 @@ Import `KrakenMarketData` or `serveKrakenMarketData` to reuse this program. For 
 
 ## Kraken and other exchanges: market data guides
 
+To rebuild older Kraken Spot candles or keep an archive across several downloads, see the [Kraken historical data API](/guides/kraken-historical-data-api).
+
 - [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
 - [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html)
 - [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html)
