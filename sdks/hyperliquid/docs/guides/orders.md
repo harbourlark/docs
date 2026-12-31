@@ -308,3 +308,7 @@ Yes. The SDK resolves Spot pairs such as PURR/USDC and HIP-3 markets at runtime.
 ### Can I read Hyperliquid orders and positions without a private key?
 
 Yes. Account information on Hyperliquid is public. Set the account address to read orders, positions, balances and fills. A signing key is required only when sending actions.
+
+## Hyperliquid Trailing Stop API guide {#hyperliquid-trailing-stop-api}
+
+See the [Hyperliquid Trailing Stop API guide](/guides/hyperliquid-trailing-stop-api).

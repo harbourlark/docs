@@ -287,6 +287,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Calculate crypto correlations and Bitcoin beta across 10 exchanges](/guides/crypto-correlation-api).
 - [Read a Hyperliquid wallet across Spot, perpetuals, staking and vaults](/guides/hyperliquid-wallet-api).
 - [Read Hyperliquid portfolio history and export portfolio reports](/guides/hyperliquid-portfolio-api).
+- [Read Hyperliquid unified account and portfolio margin balances](/guides/hyperliquid-unified-account-api).
 - [Archive Hyperliquid historical candles and funding rates in SQLite](/guides/hyperliquid-historical-data-api).
 - [Migrate Hyperliquid API code from another npm package](/guides/hyperliquid-sdk-migration).
 - [Compare crypto arbitrage prices across 10 exchanges](/guides/crypto-arbitrage-api).
@@ -294,6 +295,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read, record and stream Hyperliquid order books for perpetual, Spot and HIP-3 markets](/guides/hyperliquid-order-book-api).
 - [Use the Hyperliquid Spot API for tokens, balances and Spot orders](/guides/hyperliquid-spot-api).
 - [Read and monitor Hyperliquid positions, margin and account history](/guides/hyperliquid-positions-api).
+- [Place, monitor and cancel native Hyperliquid trailing stop orders](/guides/hyperliquid-trailing-stop-api).
 - [Discover, stream and trade Hyperliquid HIP-3 markets](/guides/hyperliquid-hip3-api).
 - [Read Hyperliquid HYPE staking balances, validators and rewards](/guides/hyperliquid-staking-api).
 - [Track and make Hyperliquid deposits, withdrawals and transfers](/guides/hyperliquid-transfers-api).
