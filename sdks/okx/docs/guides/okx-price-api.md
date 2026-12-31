@@ -138,3 +138,7 @@ It uses USDT. In the conversion command, you can also express one asset in terms
 ## OKX Volume API guide {#okx-volume-api}
 
 To rank markets by trading volume and detect volume spikes, see the [OKX Volume API guide](/guides/okx-volume-api).
+
+## OKX Trading Pairs API guide {#okx-trading-pairs-api}
+
+To list Spot trading pairs, check their order rules and detect listing changes, see the [OKX Trading Pairs API guide](/guides/okx-trading-pairs-api).
