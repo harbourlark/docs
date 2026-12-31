@@ -178,6 +178,8 @@ The client reconnects after unexpected disconnects by default and restores cache
 
 After an account-stream gap, [reload affected state](/guides/production#recover-after-a-disconnect) before applying incremental updates. If updates do not arrive, see [Troubleshooting](/guides/troubleshooting#websocket-subscriptions).
 
+To reuse one connection for several Hyperliquid requests, see the [persistent Hyperliquid WebSocket session](/guides/websocket-api#persistent-session).
+
 ## Unsubscribe and close
 
 Call [`unsubscribe()`](/api/classes/WebsocketClient#unsubscribe) with the original subscription object to remove a topic, including its cached subscription while disconnected. Removing an event listener leaves the subscription active.
