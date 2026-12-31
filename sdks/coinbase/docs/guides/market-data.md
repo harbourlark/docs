@@ -234,3 +234,7 @@ Yes. The stream command reads public ticker, market trade or candle updates for 
 - [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html)
 - [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)
+
+## More Coinbase market data {#coinbase-historical-data-api}
+
+See the [Coinbase historical data API guide](/guides/coinbase-historical-data-api).
