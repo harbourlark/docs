@@ -137,3 +137,5 @@ Run an order command without `--send` to print the request without submitting it
 - [HTX SDK overview](https://siebly.com/sdk/htx/)
 - [HTX documentation home](https://docs.siebly.com/htx/)
 - [Siebly SDKs](https://siebly.io/)
+
+For an automated Spot example, see [Build an HTX trading bot](/guides/htx-trading-bot).

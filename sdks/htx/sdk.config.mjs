@@ -52,6 +52,7 @@ export default {
     { text: 'Spot order management', link: '/guides/orders' },
     { text: 'HTX Spot API', link: '/guides/htx-spot-api' },
     { text: 'HTX Futures API', link: '/guides/htx-futures-api' },
+    { text: 'HTX trading bot', link: '/guides/htx-trading-bot' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
   ],

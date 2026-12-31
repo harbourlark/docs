@@ -76,6 +76,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read Spot balances](/guides/authentication) and [receive private updates](/guides/private-streams).
 - [Manage Spot orders](/guides/orders) or [send WebSocket trading requests](/guides/websocket-api).
 - [Use the HTX Spot API for market data, balances and orders](/guides/htx-spot-api).
+- [Build an HTX trading bot with backtesting and paper trading](/guides/htx-trading-bot).
 - [Read HTX futures contracts and manage futures orders and positions](/guides/htx-futures-api).
 - Choose a [runtime setup](/compatibility), including [Cloudflare Workers](/environments/cloudflare-workers), or browse the [API reference](/reference).
 - [Read the HTX SDK FAQ](/faq/) or visit the [HTX SDK overview on Siebly.com](https://siebly.com/sdk/htx/).
