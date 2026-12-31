@@ -130,3 +130,7 @@ Run any order command without `--send` to check the rounded order locally. Coinb
 - [Coinbase SDK overview](https://siebly.com/)
 - [Coinbase documentation home](https://docs.siebly.com/coinbase/)
 - [Siebly SDKs](https://siebly.io/)
+
+## Coinbase Price API guide {#coinbase-price-api}
+
+To read current and historical prices, convert assets and set price alerts, see the [Coinbase Price API guide](/guides/coinbase-price-api).
