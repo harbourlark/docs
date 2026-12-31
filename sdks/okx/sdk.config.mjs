@@ -100,6 +100,7 @@ export default {
     { text: 'OKX Order Book API', link: '/guides/okx-order-book-api' },
     { text: 'OKX Technical Indicators API', link: '/guides/okx-technical-indicators-api' },
     { text: 'OKX Chart API', link: '/guides/okx-chart-api' },
+    { text: 'OKX React API', link: '/guides/okx-react' },
     { text: 'OKX Candlestick Patterns API', link: '/guides/okx-candlestick-patterns-api' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'OKX trading bot', link: '/guides/okx-trading-bot' },
