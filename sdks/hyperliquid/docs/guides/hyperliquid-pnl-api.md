@@ -100,3 +100,7 @@ Account value also changes with deposits, withdrawals and transfers. Use the [Hy
 - [Export Hyperliquid funding payments](/guides/hyperliquid-funding-rate-api)
 - [Simulate orders with the crypto paper trading API](/guides/crypto-paper-trading-api)
 - [Explore Hyperliquid APIs](https://siebly.com/)
+
+## Hyperliquid Trade History API guide {#hyperliquid-trade-history-api}
+
+To download, filter and archive the individual fills in a Hyperliquid account, see the [Hyperliquid Trade History API guide](/guides/hyperliquid-trade-history-api).
