@@ -104,3 +104,7 @@ Account value also changes with deposits, withdrawals and transfers. Use the [Hy
 ## Hyperliquid Trade History API guide {#hyperliquid-trade-history-api}
 
 To download, filter and archive the individual fills in a Hyperliquid account, see the [Hyperliquid Trade History API guide](/guides/hyperliquid-trade-history-api).
+
+## Cross-exchange crypto PnL API {#crypto-pnl-api}
+
+To calculate realised and unrealised PnL for long and short positions on Hyperliquid and nine other exchanges, see the [crypto PnL API guide](/guides/crypto-pnl-api).
