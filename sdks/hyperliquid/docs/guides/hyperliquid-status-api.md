@@ -122,3 +122,4 @@ The result is down when every request fails. It is degraded when at least one re
 - [Hyperliquid API rate limits](/guides/rate-limits)
 - [Hyperliquid troubleshooting](/guides/troubleshooting)
 - [Siebly crypto exchange SDKs](https://siebly.com/)
+- [Crypto exchange status API](/guides/crypto-exchange-status-api): monitor Hyperliquid and nine other exchanges together.

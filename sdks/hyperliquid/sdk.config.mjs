@@ -39,6 +39,7 @@ export default {
     { text: 'Hyperliquid Price API', link: '/guides/hyperliquid-price-api' },
     { text: 'Hyperliquid Price Alerts API', link: '/guides/hyperliquid-price-alerts-api' },
     { text: 'Hyperliquid Status API', link: '/guides/hyperliquid-status-api' },
+    { text: 'Crypto exchange status API', link: '/guides/crypto-exchange-status-api' },
     { text: 'Hyperliquid Oracle API', link: '/guides/hyperliquid-oracle-api' },
     { text: 'Hyperliquid chart API', link: '/guides/hyperliquid-chart-api' },
     { text: 'Hyperliquid React API', link: '/guides/hyperliquid-react' },
