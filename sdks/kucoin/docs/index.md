@@ -54,6 +54,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html) | Perpetual contract specifications, mark prices and index prices |
 | [KuCoin Price API](/guides/kucoin-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
 | [KuCoin Volume API](/guides/kucoin-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
+| [KuCoin Trade History API](/guides/kucoin-trade-history-api) | Export account fills to CSV and JSON, calculate average execution prices and maintain an archive |
 | [KuCoin Chart API](/guides/kucoin-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [KuCoin Funding Rate API](/guides/kucoin-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [KuCoin Positions API](/guides/kucoin-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |

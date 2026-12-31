@@ -114,3 +114,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 - [KuCoin authentication](/guides/authentication)
 - [Compare crypto positions across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-positions-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.io/)
+
+## KuCoin Trade History API guide {#kucoin-trade-history-api}
+
+To download and export your KuCoin account fills, see the [KuCoin Trade History API guide](/guides/kucoin-trade-history-api).
