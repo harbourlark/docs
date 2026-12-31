@@ -199,3 +199,7 @@ A DCA bot repeats a fixed purchase amount over daily, weekly or other recurring 
 ## Crypto grid trading bot for 10 exchanges {#crypto-grid-bot}
 
 To backtest or paper trade arithmetic and geometric grids on Hyperliquid and nine other exchanges, see the [crypto grid trading bot guide](/guides/crypto-grid-bot).
+
+## Crypto TWAP API for 10 exchanges {#crypto-twap-api}
+
+To schedule and simulate TWAP, VWAP and percentage-of-volume orders on Hyperliquid and nine other exchanges, see the [crypto TWAP API guide](/guides/crypto-twap-api).

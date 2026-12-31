@@ -105,3 +105,7 @@ Yes. See the [Hyperliquid orders guide](/guides/orders) for limit and market ord
 - [Track Hyperliquid positions and account data](/guides/hyperliquid-positions-api)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
 - [Schedule recurring Hyperliquid purchases with a DCA bot](/guides/hyperliquid-dca-bot)
+
+## Crypto TWAP API for 10 exchanges {#crypto-twap-api}
+
+To schedule and simulate TWAP, VWAP and percentage-of-volume orders on Hyperliquid and nine other exchanges, see the [crypto TWAP API guide](/guides/crypto-twap-api).
