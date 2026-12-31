@@ -119,3 +119,7 @@ See the [Hyperliquid Technical Indicators API guide](/guides/hyperliquid-technic
 ## Hyperliquid Candlestick Patterns API guide {#hyperliquid-candlestick-patterns-api}
 
 To detect candlestick patterns and find support and resistance levels, see the [Hyperliquid Candlestick Patterns API guide](/guides/hyperliquid-candlestick-patterns-api).
+
+## Hyperliquid React dashboard {#hyperliquid-react}
+
+To build a reusable React dashboard with a saved watchlist, see the [Hyperliquid React API guide](/guides/hyperliquid-react).
