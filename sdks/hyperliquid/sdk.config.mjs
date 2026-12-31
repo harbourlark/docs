@@ -93,6 +93,7 @@ export default {
     { text: 'Historical crypto data API', link: '/guides/historical-crypto-data-api' },
     { text: 'Crypto order book API', link: '/guides/crypto-order-book-api' },
     { text: 'Crypto price API', link: '/guides/crypto-price-api' },
+    { text: 'Crypto converter API', link: '/guides/crypto-converter-api' },
     { text: 'Crypto heatmap API', link: '/guides/crypto-heatmap-api' },
     { text: 'Crypto market sentiment API', link: '/guides/crypto-market-sentiment-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
