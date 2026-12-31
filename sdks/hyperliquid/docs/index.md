@@ -278,6 +278,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Calculate crypto historical volatility, rolling volatility and drawdowns across 10 exchanges](/guides/crypto-volatility-api).
 - [Compare crypto trading volume and build volume profiles across 10 exchanges](/guides/crypto-volume-api).
 - [Read Hyperliquid token supply, market capitalisation and distribution with the Hyperliquid Token API](/guides/hyperliquid-token-api).
+- [Read balances and move tokens between HyperCore and HyperEVM with the Hyperliquid HyperEVM API](/guides/hyperliquid-hyperevm-api).
 - [Calculate crypto technical indicators from 10 exchanges](/guides/crypto-technical-indicators-api).
 - [Export crypto order history from 10 exchanges](/guides/crypto-order-history-api).
 - [Track Hyperliquid wallets and calculate copy trading orders](/guides/hyperliquid-copy-trading-api).
