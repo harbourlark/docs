@@ -106,3 +106,7 @@ Recursive indicators such as EMA, RSI and ATR depend on the starting data. Chart
 - [Hyperliquid HIP-3 API](/guides/hyperliquid-hip3-api)
 - [Technical indicators for ten crypto exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-technical-indicators-api.html)
 - [Hyperliquid SDK on Siebly.com](https://siebly.com/)
+
+## Hyperliquid Volatility API guide {#hyperliquid-volatility-api}
+
+To measure historical volatility and find price spikes, see the [Hyperliquid Volatility API guide](/guides/hyperliquid-volatility-api).
