@@ -104,6 +104,7 @@ export default {
     { text: 'Crypto spot API', link: '/guides/crypto-spot-api' },
     { text: 'Crypto PnL API', link: '/guides/crypto-pnl-api' },
     { text: 'Crypto Open Interest API', link: '/guides/crypto-open-interest-api' },
+    { text: 'Crypto Candlestick Patterns API', link: '/guides/crypto-candlestick-patterns-api' },
     { text: 'Crypto heatmap API', link: '/guides/crypto-heatmap-api' },
     { text: 'Crypto market sentiment API', link: '/guides/crypto-market-sentiment-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },

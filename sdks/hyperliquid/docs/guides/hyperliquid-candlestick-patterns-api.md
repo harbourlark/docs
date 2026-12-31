@@ -124,3 +124,7 @@ It supports main perpetual markets such as BTC, Spot pairs such as HYPE/USDC and
 - [Hyperliquid historical data API](/guides/hyperliquid-historical-data-api)
 - [Hyperliquid backtesting API](/guides/hyperliquid-backtesting-api)
 - [Siebly crypto exchange SDKs](https://siebly.com/)
+
+## Cross-exchange crypto candlestick patterns API {#crypto-candlestick-patterns-api}
+
+To scan candlestick patterns, support and resistance across Hyperliquid and nine other exchanges with one program, see the [crypto candlestick patterns API guide](/guides/crypto-candlestick-patterns-api).

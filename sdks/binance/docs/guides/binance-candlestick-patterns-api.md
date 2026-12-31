@@ -123,3 +123,7 @@ A swing high or low is confirmed after the number of following candles set by `-
 - [Binance market data](/guides/market-data)
 - [Hyperliquid candlestick patterns API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-candlestick-patterns-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.com/)
+
+## Cross-exchange crypto candlestick patterns API {#crypto-candlestick-patterns-api}
+
+To scan candlestick patterns, support and resistance across Hyperliquid and nine other exchanges with one program, see the [crypto candlestick patterns API guide](https://docs.siebly.com/hyperliquid/guides/crypto-candlestick-patterns-api.html).
