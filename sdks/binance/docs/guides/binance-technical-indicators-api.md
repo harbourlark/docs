@@ -122,3 +122,7 @@ Indicator values depend on the starting data, smoothing method and whether the c
 ## Binance Candlestick Patterns API guide {#binance-candlestick-patterns-api}
 
 To detect candlestick patterns and find support and resistance levels, see the [Binance Candlestick Patterns API guide](/guides/binance-candlestick-patterns-api).
+
+## Binance Chart API guide {#binance-chart-api}
+
+To create a Binance candlestick chart and save it as HTML, SVG, CSV or JSON, see the [Binance Chart API guide](/guides/binance-chart-api).

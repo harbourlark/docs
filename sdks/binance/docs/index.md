@@ -82,6 +82,7 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 | [Binance Price API](/guides/binance-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
 | [Binance Trading Pairs API](/guides/binance-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Binance Volume API](/guides/binance-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
+| [Binance Chart API](/guides/binance-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [Binance historical data API](/guides/binance-historical-data-api) | Candles and funding rates in SQLite, CSV and JSON |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
