@@ -129,3 +129,7 @@ Use the same SDK for [Kraken Spot market data](/guides/market-data). Find SDKs f
 - [Read crypto futures data across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Bybit Futures API](https://docs.siebly.com/bybit/guides/bybit-futures-api.html)
 - [OKX Futures API](https://docs.siebly.com/okx/guides/okx-futures-api.html)
+
+## Kraken Funding Rate API guide {#kraken-funding-rate-api}
+
+To read current and historical Kraken funding rates and estimate funding payments, see the [Kraken Funding Rate API guide](/guides/kraken-funding-rate-api).
