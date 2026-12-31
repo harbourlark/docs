@@ -60,6 +60,7 @@ export default {
     { text: 'HTX Chart API', link: '/guides/htx-chart-api' },
     { text: 'HTX Futures API', link: '/guides/htx-futures-api' },
     { text: 'HTX Positions API', link: '/guides/htx-positions-api' },
+    { text: 'HTX Trade History API', link: '/guides/htx-trade-history-api' },
     { text: 'HTX Funding Rate API', link: '/guides/htx-funding-rate-api' },
     { text: 'HTX trading bot', link: '/guides/htx-trading-bot' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
