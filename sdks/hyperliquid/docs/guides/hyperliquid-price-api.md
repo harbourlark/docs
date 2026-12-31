@@ -124,3 +124,7 @@ Add `--testnet` to any command. Testnet Spot identifiers and listed markets can 
 - [Siebly SDKs](https://siebly.io/)
 - [Build a price dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)
 - [Build a Hyperliquid Telegram bot](/guides/hyperliquid-telegram-bot)
+
+## Hyperliquid Oracle API guide {#hyperliquid-oracle-api}
+
+To compare oracle, mark and mid prices and stream their differences, see the [Hyperliquid Oracle API guide](/guides/hyperliquid-oracle-api).
