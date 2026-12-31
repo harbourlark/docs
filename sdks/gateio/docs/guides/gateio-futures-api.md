@@ -119,3 +119,7 @@ Yes. Add `--testnet` to use [Gate.io TestNet](/guides/testing-environments). Som
 - [Stream Gate.io WebSocket data](https://docs.siebly.com/gateio/guides/websockets.html)
 - [Compare crypto futures across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
+
+## Gate.io Funding Rate API guide {#gateio-funding-rate-api}
+
+To read current and historical Gate.io funding rates and estimate funding payments, see the [Gate.io Funding Rate API guide](/guides/gateio-funding-rate-api).

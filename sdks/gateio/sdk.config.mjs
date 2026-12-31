@@ -76,6 +76,7 @@ export default {
     { text: 'Gate.io Order Book API', link: '/guides/gateio-order-book-api' },
     { text: 'Gate.io Technical Indicators API', link: '/guides/gateio-technical-indicators-api' },
     { text: 'Gate.io Futures API', link: '/guides/gateio-futures-api' },
+    { text: 'Gate.io Funding Rate API', link: '/guides/gateio-funding-rate-api' },
     { text: 'Spot order management', link: '/guides/orders' },
     { text: 'Gate.io trading bot', link: '/guides/gateio-trading-bot' },
     {
