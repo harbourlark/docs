@@ -138,3 +138,7 @@ OKX reports perpetual swap quantities in contracts. Use the contract value and m
 ## OKX futures and perpetual contracts
 
 See the [OKX Futures API guide](/guides/okx-futures-api) for contract rules, expiry dates, basis, funding and positions.
+
+## More OKX market data {#okx-historical-data-api}
+
+See the [OKX historical data API guide](/guides/okx-historical-data-api).
