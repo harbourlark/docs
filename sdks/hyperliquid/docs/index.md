@@ -222,6 +222,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Build a crypto GraphQL API](/guides/crypto-graphql-api) | Query prices, candles and Hyperliquid funding across 10 exchanges through one GraphQL endpoint |
 | [Build a crypto market data API](/guides/crypto-market-data-api) | Self-hosted REST API with OpenAPI, combined market snapshots and price streams across 10 exchanges |
 | [Backtest crypto trading rules](/guides/crypto-backtesting-api) | Compare simulated trading rules across 10 exchanges and replay saved candles |
+| [Compare crypto Spot markets](/guides/crypto-spot-api) | Read Spot order books and candles from 10 exchanges and estimate buy and sell prices |
 | [Build a crypto market heatmap](/guides/crypto-heatmap-api) | Market treemap sized by trading volume and coloured by price change across 10 exchanges |
 | [Measure crypto market sentiment](/guides/crypto-market-sentiment-api) | Sentiment scores across 10 exchanges and Hyperliquid funding |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |
