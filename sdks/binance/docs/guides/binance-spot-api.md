@@ -130,3 +130,7 @@ Yes. Add `--testnet` and use Testnet API keys. Testnet balances and order books 
 - [Binance Spot order types, OCO orders and order replacement](/guides/orders#binance-spot-order-manager)
 
 For an automated Spot example, see [Build a Binance trading bot](/guides/binance-trading-bot).
+
+## Binance Price API guide {#binance-price-api}
+
+To read current and historical prices, convert assets and set price alerts, see the [Binance Price API guide](/guides/binance-price-api).
