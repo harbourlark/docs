@@ -203,3 +203,7 @@ Browse [all cross-exchange guides by task](https://docs.siebly.com/binance/guide
 ## Complete multi-market Hyperliquid trading bot program {#complete-multi-market-program}
 
 <<< @/../examples/hyperliquid-multi-market-bot.ts
+
+## Claude Code crypto trading bot {#claude-code-crypto-trading-bot}
+
+To set up a Claude Code project and run a paper trading bot on Hyperliquid and nine other exchanges, see the [Claude Code trading bot guide](/guides/claude-code-crypto-trading-bot).

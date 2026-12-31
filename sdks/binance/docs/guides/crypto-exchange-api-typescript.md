@@ -262,6 +262,7 @@ Configure the test environment on every REST and WebSocket client you create. A 
 | [Aggregate crypto open interest](https://docs.siebly.com/hyperliquid/guides/crypto-open-interest-api.html) | Aggregate and monitor perpetual futures open interest across 10 exchanges |
 | [Detect crypto candlestick patterns](https://docs.siebly.com/hyperliquid/guides/crypto-candlestick-patterns-api.html) | Scan closed candles for patterns, support, resistance and breakouts across 10 exchanges |
 | [Calculate crypto portfolio risk](https://docs.siebly.com/hyperliquid/guides/crypto-risk-api.html) | Calculate value at risk, expected shortfall and portfolio stress scenarios across 10 exchanges |
+| [Build a Claude Code crypto trading bot](https://docs.siebly.com/hyperliquid/guides/claude-code-crypto-trading-bot.html) | Build a paper trading bot with Claude Code across 10 exchanges |
 | [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html) | Bid-ask spreads, liquidity and estimated execution prices |
 | [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html) | Recent and live public trades, VWAP and buy and sell volume |
 | [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html) | OHLCV candles, resampling and chart data |

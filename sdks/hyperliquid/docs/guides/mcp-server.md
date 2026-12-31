@@ -289,3 +289,7 @@ Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and 
 Also see [Siebly.com](https://siebly.com/) and the [Siebly SDK overview](https://siebly.io/). To write your own agent loop with order limits, follow the [AI crypto trading bot guide](/guides/ai-crypto-trading-bot).
 
 For other tasks, browse [all cross-exchange guides by task](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html#cross-exchange-guides).
+
+## Claude Code crypto trading bot {#claude-code-crypto-trading-bot}
+
+To set up a Claude Code project and run a paper trading bot on Hyperliquid and nine other exchanges, see the [Claude Code trading bot guide](/guides/claude-code-crypto-trading-bot).
