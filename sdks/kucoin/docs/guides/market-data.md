@@ -163,3 +163,7 @@ Yes. Use SpotClient and FuturesClient from kucoin-api. The contract specificatio
 ## More KuCoin market data guides {#kucoin-historical-data-api}
 
 See the [KuCoin historical data API guide](/guides/kucoin-historical-data-api).
+
+## KuCoin Order Book API guide {#kucoin-order-book-api}
+
+See the [KuCoin Order Book API guide](/guides/kucoin-order-book-api).

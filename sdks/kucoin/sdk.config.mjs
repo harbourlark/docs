@@ -105,6 +105,7 @@ export default {
     { text: 'KuCoin trading bot', link: '/guides/kucoin-trading-bot' },
     { text: 'KuCoin Spot API', link: '/guides/kucoin-spot-api' },
     { text: 'KuCoin historical data API', link: '/guides/kucoin-historical-data-api' },
+    { text: 'KuCoin Order Book API', link: '/guides/kucoin-order-book-api' },
     { text: 'KuCoin Futures API', link: '/guides/kucoin-futures-api' },
     { text: 'KuCoin Margin API', link: '/guides/kucoin-margin-api' },
     {
