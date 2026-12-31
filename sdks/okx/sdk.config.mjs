@@ -91,6 +91,7 @@ export default {
     { text: 'OKX Spot API', link: '/guides/okx-spot-api' },
     { text: 'OKX Futures API', link: '/guides/okx-futures-api' },
     { text: 'Order management', link: '/guides/orders' },
+    { text: 'OKX trading bot', link: '/guides/okx-trading-bot' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
   ],

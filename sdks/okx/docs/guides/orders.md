@@ -73,6 +73,7 @@ Closing a process or WebSocket does not cancel open orders.
 
 ## OKX orders in trading bots and cross-exchange programs
 
+- [Build an OKX trading bot for Spot and perpetual swaps](/guides/okx-trading-bot)
 - [Place, check and cancel crypto orders](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html)
 - [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
 - [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
