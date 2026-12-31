@@ -138,3 +138,7 @@ It uses USD. In the conversion command, you can also express one asset in terms 
 ## Coinbase Volume API guide {#coinbase-volume-api}
 
 To rank markets by trading volume and detect volume spikes, see the [Coinbase Volume API guide](/guides/coinbase-volume-api).
+
+## Coinbase Trading Pairs API guide {#coinbase-trading-pairs-api}
+
+To list Spot trading pairs, check their order rules and detect listing changes, see the [Coinbase Trading Pairs API guide](/guides/coinbase-trading-pairs-api).

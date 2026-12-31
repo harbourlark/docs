@@ -262,6 +262,7 @@ export default {
     { text: 'Complete Coinbase API guide', link: '/guides/coinbase-api-nodejs' },
     { text: 'Coinbase Spot API', link: '/guides/coinbase-spot-api' },
     { text: 'Coinbase Price API', link: '/guides/coinbase-price-api' },
+    { text: 'Coinbase Trading Pairs API', link: '/guides/coinbase-trading-pairs-api' },
     { text: 'Coinbase Volume API', link: '/guides/coinbase-volume-api' },
     { text: 'Coinbase historical data API', link: '/guides/coinbase-historical-data-api' },
     { text: 'Coinbase Order Book API', link: '/guides/coinbase-order-book-api' },

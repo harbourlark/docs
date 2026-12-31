@@ -52,6 +52,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html) | Candles for a date range, exported to CSV, JSON or SQLite |
 | [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html) | Perpetual contract specifications, mark prices and index prices |
 | [Coinbase Price API](/guides/coinbase-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
+| [Coinbase Trading Pairs API](/guides/coinbase-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Coinbase Volume API](/guides/coinbase-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [Coinbase Funding Rate API](/guides/coinbase-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [Coinbase historical data API](/guides/coinbase-historical-data-api) | Advanced Trade and Exchange candles in SQLite, CSV and JSON |
