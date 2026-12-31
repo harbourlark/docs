@@ -123,3 +123,7 @@ The program accepts up to 8,760 hours in `--hours`. Requests remain subject to t
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.com/)
 - [Type Hyperliquid perpetual requests and positions with the Hyperliquid TypeScript SDK](/faq/is-there-a-hyperliquid-typescript-sdk)
+
+## Hyperliquid Trading Pairs API guide {#hyperliquid-pairs-api}
+
+To list trading pairs, calculate their precision and track listings, see the [Hyperliquid Trading Pairs API guide](/guides/hyperliquid-pairs-api).
