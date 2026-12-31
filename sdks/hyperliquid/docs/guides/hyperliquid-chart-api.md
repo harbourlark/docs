@@ -123,3 +123,7 @@ To detect candlestick patterns and find support and resistance levels, see the [
 ## Hyperliquid React dashboard {#hyperliquid-react}
 
 To build a reusable React dashboard with a saved watchlist, see the [Hyperliquid React API guide](/guides/hyperliquid-react).
+
+## Crypto chart API for 10 exchanges {#crypto-chart-api}
+
+To create candlestick, line, Heikin Ashi and comparison charts across Hyperliquid and nine other exchanges, see the [crypto chart API guide](/guides/crypto-chart-api).
