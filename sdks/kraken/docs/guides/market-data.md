@@ -158,3 +158,7 @@ Yes. Use SpotClient and DerivativesClient from @siebly/kraken-api. Their respons
 ## Kraken Futures contracts and funding
 
 See the [Kraken Futures API guide](/guides/kraken-futures-api) for perpetual and dated contracts, basis, funding, historical candles and futures positions.
+
+## Kraken Order Book API guide {#kraken-order-book-api}
+
+See the [Kraken Order Book API guide](/guides/kraken-order-book-api).
