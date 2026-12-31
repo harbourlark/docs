@@ -166,3 +166,7 @@ Set ALERT_WEBHOOK_URL to send each alert as a JSON HTTP POST request. Add ALERT_
 - [Crypto Discord bot](/guides/crypto-discord-bot): send crypto market updates to Discord.
 - [Crypto Telegram bot](https://docs.siebly.com/hyperliquid/guides/hyperliquid-telegram-bot.html): build Telegram notifications for Hyperliquid.
 - [Siebly crypto exchange SDKs](https://siebly.com/): explore all ten TypeScript SDKs.
+
+## Crypto n8n integration for 10 exchanges {#crypto-n8n}
+
+To connect n8n workflows to market data and price alerts on Hyperliquid and nine other exchanges, see the [crypto n8n integration guide](/guides/crypto-n8n).

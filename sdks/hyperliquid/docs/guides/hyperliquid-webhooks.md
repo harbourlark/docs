@@ -166,3 +166,7 @@ node hyperliquid-webhooks.mts demo --testnet --coins BTC --min-notional 0 --seco
 - [Hyperliquid WebSocket streams](/guides/websockets)
 - [Read Hyperliquid account updates](https://docs.siebly.com/hyperliquid/guides/private-streams.html)
 - [Hyperliquid SDK on Siebly.com](https://siebly.com/sdk/hyperliquid/)
+
+## Crypto n8n integration for 10 exchanges {#crypto-n8n}
+
+To connect n8n workflows to market data and price alerts on Hyperliquid and nine other exchanges, see the [crypto n8n integration guide](/guides/crypto-n8n).

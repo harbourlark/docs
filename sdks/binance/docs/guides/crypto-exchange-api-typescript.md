@@ -264,6 +264,7 @@ Configure the test environment on every REST and WebSocket client you create. A 
 | [Calculate crypto portfolio risk](https://docs.siebly.com/hyperliquid/guides/crypto-risk-api.html) | Calculate value at risk, expected shortfall and portfolio stress scenarios across 10 exchanges |
 | [Build a Claude Code crypto trading bot](https://docs.siebly.com/hyperliquid/guides/claude-code-crypto-trading-bot.html) | Build a paper trading bot with Claude Code across 10 exchanges |
 | [Build a crypto DCA bot](https://docs.siebly.com/hyperliquid/guides/crypto-dca-bot.html) | Schedule and simulate recurring crypto purchases across 10 exchanges |
+| [Connect crypto exchanges to n8n](https://docs.siebly.com/hyperliquid/guides/crypto-n8n.html) | Automate crypto market reports and price alerts across 10 exchanges |
 | [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html) | Bid-ask spreads, liquidity and estimated execution prices |
 | [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html) | Recent and live public trades, VWAP and buy and sell volume |
 | [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html) | OHLCV candles, resampling and chart data |
