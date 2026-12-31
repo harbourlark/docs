@@ -242,3 +242,7 @@ See the [Coinbase historical data API guide](/guides/coinbase-historical-data-ap
 ## Coinbase Order Book API guide {#coinbase-order-book-api}
 
 See the [Coinbase Order Book API guide](/guides/coinbase-order-book-api).
+
+## Coinbase Technical Indicators API guide {#coinbase-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [Coinbase Technical Indicators API guide](/guides/coinbase-technical-indicators-api).
