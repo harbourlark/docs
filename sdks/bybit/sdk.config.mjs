@@ -322,6 +322,7 @@ export default {
     { text: 'Bybit Order Book API', link: '/guides/bybit-order-book-api' },
     { text: 'Bybit Technical Indicators API', link: '/guides/bybit-technical-indicators-api' },
     { text: 'Bybit Chart API', link: '/guides/bybit-chart-api' },
+    { text: 'Bybit React API', link: '/guides/bybit-react' },
     { text: 'Bybit Candlestick Patterns API', link: '/guides/bybit-candlestick-patterns-api' },
     {
       "text": "Order management",

@@ -132,3 +132,7 @@ Yes. Start the server and read `/api/library`. It returns chronological candles 
 - [Bybit technical indicators API](/guides/bybit-technical-indicators-api): calculate and monitor more indicators.
 - [Crypto OHLCV API for 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html): read and stream candles across exchanges.
 - [Hyperliquid chart API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-chart-api.html): build live Hyperliquid charts.
+
+## Bybit React dashboard {#bybit-react}
+
+To build a reusable React dashboard with a saved watchlist, see the [Bybit React API guide](/guides/bybit-react).
