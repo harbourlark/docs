@@ -173,3 +173,7 @@ Yes. Run it with the demo option, or construct BitgetMarketData with true, to us
 ## Bitget Order Book API guide {#bitget-order-book-api}
 
 See the [Bitget Order Book API guide](/guides/bitget-order-book-api).
+
+## Bitget Technical Indicators API guide {#bitget-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [Bitget Technical Indicators API guide](/guides/bitget-technical-indicators-api).

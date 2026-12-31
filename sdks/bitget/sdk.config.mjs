@@ -115,6 +115,7 @@ export default {
     { text: 'Bitget Futures API', link: '/guides/bitget-futures-api' },
     { text: 'Bitget historical data API', link: '/guides/bitget-historical-data-api' },
     { text: 'Bitget Order Book API', link: '/guides/bitget-order-book-api' },
+    { text: 'Bitget Technical Indicators API', link: '/guides/bitget-technical-indicators-api' },
     { text: 'Bitget trading bot', link: '/guides/bitget-trading-bot' },
     { text: 'UTA order management', link: '/guides/orders' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
