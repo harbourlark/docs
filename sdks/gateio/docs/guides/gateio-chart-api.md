@@ -132,3 +132,7 @@ Yes. Start the server and read `/api/library`. It returns chronological candles 
 - [Gate.io technical indicators API](/guides/gateio-technical-indicators-api): calculate and monitor more indicators.
 - [Crypto OHLCV API for 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html): read and stream candles across exchanges.
 - [Hyperliquid chart API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-chart-api.html): build live Hyperliquid charts.
+
+## Gate.io React dashboard {#gateio-react}
+
+To build a reusable React dashboard with a saved watchlist, see the [Gate.io React API guide](/guides/gateio-react).
