@@ -162,3 +162,7 @@ See the [Kraken Futures API guide](/guides/kraken-futures-api) for perpetual and
 ## Kraken Order Book API guide {#kraken-order-book-api}
 
 See the [Kraken Order Book API guide](/guides/kraken-order-book-api).
+
+## Kraken Technical Indicators API guide {#kraken-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [Kraken Technical Indicators API guide](/guides/kraken-technical-indicators-api).

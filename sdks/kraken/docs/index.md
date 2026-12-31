@@ -78,6 +78,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read Spot and Futures market data](/guides/market-data).
 - [Download and store Kraken historical data](/guides/kraken-historical-data-api).
 - [Read and record Kraken order books](/guides/kraken-order-book-api).
+- [Calculate Kraken RSI, MACD and other technical indicators](/guides/kraken-technical-indicators-api).
 - [Read Kraken margin pairs and collateral and manage margin positions](/guides/kraken-margin-api).
 - [Build a Kraken trading bot that places Spot orders from live WebSocket prices](/guides/kraken-trading-bot).
 - [Use the Kraken Spot API for market data, balances and orders](/guides/kraken-spot-api).
