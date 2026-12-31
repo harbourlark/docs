@@ -262,3 +262,7 @@ Use getFuturesContract(), getFuturesTickers() and getFundingRates(). The funding
 ## More Gate.io market data guides {#gateio-historical-data-api}
 
 See the [Gate.io historical data API guide](/guides/gateio-historical-data-api).
+
+## Gate.io Order Book API guide {#gateio-order-book-api}
+
+See the [Gate.io Order Book API guide](/guides/gateio-order-book-api).
