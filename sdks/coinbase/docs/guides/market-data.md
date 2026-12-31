@@ -238,3 +238,7 @@ Yes. The stream command reads public ticker, market trade or candle updates for 
 ## More Coinbase market data {#coinbase-historical-data-api}
 
 See the [Coinbase historical data API guide](/guides/coinbase-historical-data-api).
+
+## Coinbase Order Book API guide {#coinbase-order-book-api}
+
+See the [Coinbase Order Book API guide](/guides/coinbase-order-book-api).
