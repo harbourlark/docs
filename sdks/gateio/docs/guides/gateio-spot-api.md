@@ -132,3 +132,7 @@ node --env-file=.env gateio-spot-api.mts order --testnet --symbol BTC_USDT --sid
 - [Gate.io SDK overview](https://siebly.com/sdk/gateio/)
 - [Gate.io documentation home](https://docs.siebly.com/gateio/)
 - [Siebly SDKs](https://siebly.io/)
+
+## Gate.io Price API guide {#gateio-price-api}
+
+To read current and historical prices, convert assets and set price alerts, see the [Gate.io Price API guide](/guides/gateio-price-api).

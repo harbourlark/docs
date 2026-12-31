@@ -52,6 +52,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Gate.io Order Book API](/guides/gateio-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
 | [Gate.io Technical Indicators API](/guides/gateio-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |
 | [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html) | Perpetual contract specifications, mark prices and index prices |
+| [Gate.io Price API](/guides/gateio-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
 | [Gate.io Funding Rate API](/guides/gateio-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
