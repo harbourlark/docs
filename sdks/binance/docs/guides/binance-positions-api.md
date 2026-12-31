@@ -114,3 +114,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 - [Binance authentication](/guides/authentication)
 - [Compare crypto positions across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-positions-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.io/)
+
+## Binance Trade History API guide {#binance-trade-history-api}
+
+To download and export your Binance account fills, see the [Binance Trade History API guide](/guides/binance-trade-history-api).

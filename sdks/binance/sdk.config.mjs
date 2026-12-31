@@ -378,6 +378,7 @@ export default {
       "link": "/guides/futures-api"
     },
     { text: 'Binance Positions API', link: '/guides/binance-positions-api' },
+    { text: 'Binance Trade History API', link: '/guides/binance-trade-history-api' },
     {
       "text": "USD-M futures order management",
       "link": "/guides/usdm-orders"
