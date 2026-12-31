@@ -132,3 +132,7 @@ Add `--testnet` to a command. Some markets listed on Mainnet are unavailable on 
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
 - [Stream Hyperliquid trades with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)
+
+## Hyperliquid Whale Tracker API guide {#hyperliquid-whale-tracker-api}
+
+To discover wallets behind large trades and read their positions, see the [Hyperliquid Whale Tracker API guide](/guides/hyperliquid-whale-tracker-api).
