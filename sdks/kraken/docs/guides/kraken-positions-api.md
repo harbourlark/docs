@@ -114,3 +114,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 - [Kraken authentication](/guides/authentication)
 - [Compare crypto positions across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-positions-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.io/)
+
+## Kraken Trade History API guide {#kraken-trade-history-api}
+
+To download and export your Kraken account fills, see the [Kraken Trade History API guide](/guides/kraken-trade-history-api).
