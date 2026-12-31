@@ -120,3 +120,4 @@ No. Market limits are public, and account margin can be read with a public walle
 - [Read Hyperliquid positions](/guides/hyperliquid-positions-api)
 - [Read Kraken margin data](https://docs.siebly.com/kraken/guides/kraken-margin-api.html)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
+- [Hyperliquid paper trading with virtual USDC](/guides/hyperliquid-paper-trading)

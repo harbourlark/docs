@@ -66,6 +66,7 @@ export default {
     { text: 'Hyperliquid scalping bot', link: '/guides/hyperliquid-scalping-bot' },
     { text: 'Hyperliquid arbitrage bot', link: '/guides/hyperliquid-arbitrage-bot' },
     { text: 'Hyperliquid backtesting API', link: '/guides/hyperliquid-backtesting-api' },
+    { text: 'Hyperliquid paper trading', link: '/guides/hyperliquid-paper-trading' },
     { text: 'TradingView webhooks', link: '/guides/tradingview-webhook' },
     { text: 'Account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'Crypto portfolio API', link: '/guides/crypto-portfolio-api' },
