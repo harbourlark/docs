@@ -145,3 +145,7 @@ No. Preview, backtesting and paper trading read public market data without crede
 ## Complete Hyperliquid DCA bot program {#complete-program}
 
 <<< @/../examples/hyperliquid-dca-bot.ts
+
+## Crypto DCA bot for 10 exchanges {#crypto-dca-bot}
+
+To schedule recurring purchases, simulate historical dollar-cost averaging and run a paper account on Hyperliquid and nine other exchanges, see the [crypto DCA bot guide](/guides/crypto-dca-bot).

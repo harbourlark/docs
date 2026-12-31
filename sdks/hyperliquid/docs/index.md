@@ -228,6 +228,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Detect crypto candlestick patterns](/guides/crypto-candlestick-patterns-api) | Find candlestick patterns, support and resistance across 10 exchanges |
 | [Calculate crypto portfolio risk](/guides/crypto-risk-api) | Calculate value at risk, expected shortfall and stress scenarios across 10 exchanges |
 | [Build a Claude Code crypto trading bot](/guides/claude-code-crypto-trading-bot) | Build a paper trading bot with Claude Code across 10 exchanges |
+| [Build a crypto DCA bot](/guides/crypto-dca-bot) | Schedule and simulate recurring crypto purchases across 10 exchanges |
 | [Build a crypto market heatmap](/guides/crypto-heatmap-api) | Market treemap sized by trading volume and coloured by price change across 10 exchanges |
 | [Measure crypto market sentiment](/guides/crypto-market-sentiment-api) | Sentiment scores across 10 exchanges and Hyperliquid funding |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |

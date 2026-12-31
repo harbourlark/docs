@@ -204,3 +204,7 @@ Yes. Save the downloaded candles with `--save` and pass that file to `--replay`.
 - [Hyperliquid API market data](https://docs.siebly.com/hyperliquid/guides/market-data.html): read Hyperliquid data directly with its SDK.
 - [Siebly crypto exchange SDKs](https://siebly.com/): find the SDK for each exchange.
 - [Siebly Hyperliquid SDK](https://siebly.io/sdk/hyperliquid/javascript): get started with the Hyperliquid JavaScript SDK.
+
+## Crypto DCA bot for 10 exchanges {#crypto-dca-bot}
+
+To schedule recurring purchases, simulate historical dollar-cost averaging and run a paper account on Hyperliquid and nine other exchanges, see the [crypto DCA bot guide](/guides/crypto-dca-bot).
