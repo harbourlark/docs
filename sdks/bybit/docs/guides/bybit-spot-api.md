@@ -124,3 +124,4 @@ Add \`--testnet\` and use credentials created on Bybit Testnet. Without this opt
 - [Bybit SDK overview](https://siebly.com/)
 - [Bybit documentation home](https://docs.siebly.com/bybit/)
 - [Siebly SDKs](https://siebly.io/)
+- [Place Bybit Spot market orders in USDT and manage orders by client ID](/guides/orders#bybit-order-manager)

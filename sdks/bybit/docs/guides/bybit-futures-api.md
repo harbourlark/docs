@@ -109,6 +109,8 @@ Put `BYBIT_API_KEY` and `BYBIT_API_SECRET` in the `.env` file and keep that file
 
 ## Testnet, WebSockets and orders
 
+Use the [Bybit order manager](/guides/orders#bybit-order-manager) to place linear futures orders, attach stop-loss and take-profit levels, set trailing stops and close positions on Testnet.
+
 Add `--testnet` to any command to use Bybit Testnet. For continuous updates, subscribe with `WebsocketClient.subscribeV5()` using the `linear` or `inverse` category. Merge ticker delta updates into the initial snapshot, as described in the [Bybit WebSocket guide](/guides/websockets).
 
 To place or cancel orders, follow [order management](/guides/orders) and [WebSocket API requests](/guides/websocket-api). If a request times out, check the order and your positions before sending it again. See [rate limits and production usage](/guides/production) when polling several contracts.
