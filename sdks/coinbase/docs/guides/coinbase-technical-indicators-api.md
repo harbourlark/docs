@@ -119,3 +119,7 @@ Indicator values depend on the starting data, smoothing method and whether the c
 ## Coinbase Candlestick Patterns API guide {#coinbase-candlestick-patterns-api}
 
 To detect candlestick patterns and find support and resistance levels, see the [Coinbase Candlestick Patterns API guide](/guides/coinbase-candlestick-patterns-api).
+
+## Coinbase Chart API guide {#coinbase-chart-api}
+
+To create a Coinbase candlestick chart and save it as HTML, SVG, CSV or JSON, see the [Coinbase Chart API guide](/guides/coinbase-chart-api).
