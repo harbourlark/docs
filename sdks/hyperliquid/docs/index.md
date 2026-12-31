@@ -245,6 +245,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 
 - [Run your first request](/getting-started).
 - [Follow the complete Hyperliquid API guide in Node.js and TypeScript](/guides/hyperliquid-api-nodejs).
+- [Send Hyperliquid REST API requests and run a local JSON API](/guides/hyperliquid-rest-api).
 - [Build a live dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk).
 - [Read market data, order books and candles](/guides/market-data).
 - [Calculate Hyperliquid PnL by market, day and month](/guides/hyperliquid-pnl-api).

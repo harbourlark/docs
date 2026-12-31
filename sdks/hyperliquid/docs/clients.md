@@ -185,3 +185,5 @@ No. `HyperliquidSession` adds REST fallback for selected market data reads. Its 
 - [Hyperliquid API in Node.js](/guides/hyperliquid-api-nodejs)
 - [Hyperliquid JavaScript SDK tutorial](https://siebly.io/sdk/hyperliquid/javascript/tutorial)
 - [Siebly SDKs for other crypto exchanges](https://siebly.com/)
+
+For a mapping from Hyperliquid REST request types to SDK methods, see the [Hyperliquid REST API guide](/guides/hyperliquid-rest-api).
