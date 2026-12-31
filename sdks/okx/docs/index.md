@@ -52,6 +52,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [OKX historical data API](/guides/okx-historical-data-api) | Candles and funding rates in SQLite, CSV and JSON |
 | [OKX Order Book API](/guides/okx-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
 | [OKX Technical Indicators API](/guides/okx-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |
+| [OKX Candlestick Patterns API](/guides/okx-candlestick-patterns-api) | Candlestick patterns, support and resistance, breakouts and daily pivots |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
 
