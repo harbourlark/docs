@@ -72,6 +72,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 
 - [Follow the complete Gate.io API guide in Node.js and TypeScript](/guides/gateio-api-nodejs).
 - [Read market data](/guides/market-data) or [stream tickers](/guides/websockets).
+- [Run a Gate.io WebSocket service](/guides/websockets#live-service) to record Spot and futures data or serve a live dashboard.
 - [Use the Gate.io Spot API for market data, balances and orders](/guides/gateio-spot-api).
 - [Read Gate.io perpetual and delivery futures and manage futures orders](/guides/gateio-futures-api).
 - [Read account balances](/guides/authentication) and [subscribe to private updates](/guides/private-streams).
