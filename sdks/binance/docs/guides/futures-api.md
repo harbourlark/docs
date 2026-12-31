@@ -250,7 +250,7 @@ Yes. Set `demoTrading` to `true` and `testnet` to `false` on both REST and WebSo
 - [`CoinMClient`](/api/classes/CoinMClient)
 - [Portfolio Margin](/api/classes/PortfolioClient)
 
-[API reference](/reference) · [USD-M orders](/guides/usdm-orders) · [Testnet and demo trading](/guides/testing-environments) · [Siebly crypto exchange SDKs](https://siebly.com)
+[API reference](/reference) · [USD-M orders](/guides/usdm-orders) · [Binance Futures trading bot](/guides/binance-futures-trading-bot) · [Testnet and demo trading](/guides/testing-environments) · [Siebly crypto exchange SDKs](https://siebly.com)
 
 ## Binance futures compared with other exchanges
 

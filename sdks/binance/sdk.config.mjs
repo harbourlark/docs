@@ -388,6 +388,10 @@ export default {
       "link": "/guides/binance-trading-bot"
     },
     {
+      "text": "Binance Futures trading bot",
+      "link": "/guides/binance-futures-trading-bot"
+    },
+    {
       "text": "Crypto trading bot in TypeScript",
       "link": "/guides/crypto-trading-bot-typescript"
     }
