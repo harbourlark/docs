@@ -78,7 +78,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read Coinbase futures, compare the futures curve and manage futures orders](/guides/coinbase-futures-api).
 - [Configure credentials](/guides/authentication) and [manage orders](/guides/orders).
 - [Observe private account updates](/guides/private-streams).
-- [Choose another Coinbase API](/products).
+- [Use the Coinbase Exchange API](/products/exchange#exchange-program) or [choose another Coinbase API](/products).
 - [Prepare for production](/guides/production) or [browse the reference](/reference).
 - [Read the Coinbase SDK FAQ](/faq/) or visit the [Coinbase SDK overview on Siebly.com](https://siebly.com/sdk/coinbase/).
 
