@@ -112,6 +112,7 @@ Reading candles and streaming updates needs no credentials. Placing or cancellin
 - [Use the Siebly SDKs from an MCP server or AI agent](/guides/mcp-server)
 - [TradingView webhook alerts to crypto exchange orders](/guides/tradingview-webhook)
 - [Crypto trading bot in TypeScript across 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
+- [Build a Hyperliquid Telegram bot](/guides/hyperliquid-telegram-bot)
 - [Hyperliquid SDK overview on Siebly.com](https://siebly.com/sdk/hyperliquid/)
 
 ## More Hyperliquid and cross-exchange documentation
