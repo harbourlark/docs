@@ -134,3 +134,7 @@ It uses USDT. In the conversion command, you can also express one asset in terms
 - [Compare crypto prices across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html)
 - [Hyperliquid Price API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-price-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.com/)
+
+## Bitget Volume API guide {#bitget-volume-api}
+
+To rank markets by trading volume and detect volume spikes, see the [Bitget Volume API guide](/guides/bitget-volume-api).
