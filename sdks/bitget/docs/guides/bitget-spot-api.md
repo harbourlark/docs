@@ -126,3 +126,7 @@ The [Bitget Futures API guide](/guides/bitget-futures-api) covers futures catego
 - [Bitget SDK overview](https://siebly.io/sdk/bitget/javascript)
 - [Bitget documentation home](https://docs.siebly.com/bitget/)
 - [Siebly SDKs](https://siebly.com/)
+
+## Bitget Price API guide {#bitget-price-api}
+
+To read current and historical prices, convert assets and set price alerts, see the [Bitget Price API guide](/guides/bitget-price-api).
