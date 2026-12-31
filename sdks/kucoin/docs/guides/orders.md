@@ -58,6 +58,7 @@ For batch operations, inspect each item's result. Do not assume the entire batch
 
 ## KuCoin orders in trading bots and cross-exchange programs
 
+- [Build a KuCoin trading bot for several Spot pairs](/guides/kucoin-trading-bot)
 - [Place, check and cancel crypto orders](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html)
 - [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
 - [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)

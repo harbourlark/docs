@@ -102,6 +102,7 @@ export default {
     { text: 'Complete KuCoin API guide', link: '/guides/kucoin-api-nodejs' },
     { text: 'KuCoin trading pairs and currencies API', link: '/guides/kucoin-trading-pairs-api' },
     { text: 'Spot order management', link: '/guides/orders' },
+    { text: 'KuCoin trading bot', link: '/guides/kucoin-trading-bot' },
     { text: 'KuCoin Spot API', link: '/guides/kucoin-spot-api' },
     { text: 'KuCoin Futures API', link: '/guides/kucoin-futures-api' },
     { text: 'KuCoin Margin API', link: '/guides/kucoin-margin-api' },
