@@ -90,6 +90,7 @@ export default {
     { text: 'OKX Options API', link: '/guides/okx-options-api' },
     { text: 'OKX Spot API', link: '/guides/okx-spot-api' },
     { text: 'OKX Price API', link: '/guides/okx-price-api' },
+    { text: 'OKX Volume API', link: '/guides/okx-volume-api' },
     { text: 'OKX Futures API', link: '/guides/okx-futures-api' },
     { text: 'OKX Funding Rate API', link: '/guides/okx-funding-rate-api' },
     { text: 'OKX historical data API', link: '/guides/okx-historical-data-api' },
