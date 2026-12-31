@@ -82,3 +82,5 @@ Closing a process or WebSocket does not cancel open orders.
 - [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
 - [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html)
 - [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html)
+
+For a complete example that combines Bitget candles, signals and saved orders, see [Build a Bitget trading bot](/guides/bitget-trading-bot).
