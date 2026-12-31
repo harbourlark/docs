@@ -314,6 +314,7 @@ export default {
       link: '/guides/bybit-historical-data-api',
     },
     { text: 'Bybit Order Book API', link: '/guides/bybit-order-book-api' },
+    { text: 'Bybit Technical Indicators API', link: '/guides/bybit-technical-indicators-api' },
     {
       "text": "Order management",
       "link": "/guides/orders"

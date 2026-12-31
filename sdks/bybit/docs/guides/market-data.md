@@ -159,3 +159,7 @@ See the [Bybit Futures API guide](/guides/bybit-futures-api) for contract rules,
 ## Bybit Order Book API guide {#bybit-order-book-api}
 
 See the [Bybit Order Book API guide](/guides/bybit-order-book-api).
+
+## Bybit Technical Indicators API guide {#bybit-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [Bybit Technical Indicators API guide](/guides/bybit-technical-indicators-api).
