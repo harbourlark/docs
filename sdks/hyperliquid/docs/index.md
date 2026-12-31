@@ -236,6 +236,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | Guide | What the examples cover |
 | --- | --- |
 | [Build a Hyperliquid trading bot](/guides/trading-bot) | A TypeScript bot for Hyperliquid market data and orders |
+| [Backtest Hyperliquid strategies](/guides/hyperliquid-backtesting-api) | Historical candles, funding and comparisons between trading rules |
 | [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html) | Closed candles and orders across several exchanges |
 | [Connect TradingView webhooks to crypto exchanges](/guides/tradingview-webhook) | Authenticated alerts converted to exchange orders |
 | [Build an AI crypto trading bot](/guides/ai-crypto-trading-bot) | Language model tools with order limits |

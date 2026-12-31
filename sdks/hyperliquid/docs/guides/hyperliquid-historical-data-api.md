@@ -120,3 +120,5 @@ The program reports that error and continues with the other markets, then exits 
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+
+To simulate trading rules with historical Hyperliquid candles and funding, see the [Hyperliquid backtesting API](/guides/hyperliquid-backtesting-api).

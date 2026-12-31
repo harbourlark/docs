@@ -57,6 +57,7 @@ export default {
     { text: 'API key and API wallet', link: '/guides/api-key' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'Trading bot in TypeScript', link: '/guides/trading-bot' },
+    { text: 'Hyperliquid backtesting API', link: '/guides/hyperliquid-backtesting-api' },
     { text: 'TradingView webhooks', link: '/guides/tradingview-webhook' },
     { text: 'Account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'Crypto portfolio API', link: '/guides/crypto-portfolio-api' },
