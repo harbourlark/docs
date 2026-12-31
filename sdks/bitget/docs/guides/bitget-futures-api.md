@@ -129,3 +129,7 @@ It uses `RestClientV3` and `WebsocketClientV3` for the Unified Trading Account. 
 - [Stream Bitget WebSocket data](https://docs.siebly.com/bitget/guides/websockets.html)
 - [Compare crypto futures across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
+
+## Bitget Funding Rate API guide {#bitget-funding-rate-api}
+
+To read current and historical Bitget funding rates and estimate funding payments, see the [Bitget Funding Rate API guide](/guides/bitget-funding-rate-api).

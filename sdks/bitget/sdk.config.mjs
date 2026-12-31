@@ -113,6 +113,7 @@ export default {
     { text: 'Complete Bitget API guide', link: '/guides/bitget-api-nodejs' },
     { text: 'Bitget Spot API', link: '/guides/bitget-spot-api' },
     { text: 'Bitget Futures API', link: '/guides/bitget-futures-api' },
+    { text: 'Bitget Funding Rate API', link: '/guides/bitget-funding-rate-api' },
     { text: 'Bitget historical data API', link: '/guides/bitget-historical-data-api' },
     { text: 'Bitget Order Book API', link: '/guides/bitget-order-book-api' },
     { text: 'Bitget Technical Indicators API', link: '/guides/bitget-technical-indicators-api' },
