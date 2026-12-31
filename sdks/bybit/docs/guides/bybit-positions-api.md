@@ -114,3 +114,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 - [Bybit authentication](/guides/authentication)
 - [Compare crypto positions across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-positions-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.io/)
+
+## Bybit Trade History API guide {#bybit-trade-history-api}
+
+To download and export your Bybit account fills, see the [Bybit Trade History API guide](/guides/bybit-trade-history-api).
