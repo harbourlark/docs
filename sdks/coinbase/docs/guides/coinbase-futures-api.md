@@ -118,3 +118,7 @@ It uses futures available through the Coinbase Advanced Trade API. Product avail
 - [Stream Coinbase WebSocket data](https://docs.siebly.com/coinbase/guides/websockets.html)
 - [Compare crypto futures across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
+
+## Coinbase Funding Rate API guide {#coinbase-funding-rate-api}
+
+To read current and historical Coinbase funding rates and estimate funding payments, see the [Coinbase Funding Rate API guide](/guides/coinbase-funding-rate-api).
