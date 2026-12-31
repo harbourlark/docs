@@ -186,3 +186,7 @@ Browse [all cross-exchange guides by task](https://docs.siebly.com/binance/guide
 ## Crypto converter API {#crypto-converter-api}
 
 To convert between two cryptocurrencies at current or historical prices, or convert a CSV file of amounts, see the [crypto converter API guide](/guides/crypto-converter-api).
+
+## Crypto price widget API {#crypto-price-widget-api}
+
+To embed live prices from Hyperliquid and nine other exchanges in a website, see the [crypto price widget API guide](/guides/crypto-price-widget-api).
