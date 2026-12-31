@@ -65,6 +65,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 
 | Guide | What the examples cover |
 | --- | --- |
+| [Build a Coinbase trading bot](/guides/coinbase-trading-bot) | Advanced Trade Spot backtesting, paper trading, RSI and moving averages, and live orders |
 | [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html) | Closed candles and orders across several exchanges |
 | [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html) | Authenticated alerts converted to exchange orders |
 | [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html) | Language model tools with order limits |

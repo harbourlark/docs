@@ -51,6 +51,7 @@ After a request times out, its outcome is unknown. Do not submit a new order wit
 
 ## Coinbase orders in trading bots and cross-exchange programs
 
+- [Build a Coinbase Advanced Trade Spot trading bot](/guides/coinbase-trading-bot)
 - [Place, check and cancel crypto orders](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html)
 - [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
 - [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)

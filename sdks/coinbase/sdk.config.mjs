@@ -263,6 +263,7 @@ export default {
     { text: 'Coinbase Spot API', link: '/guides/coinbase-spot-api' },
     { text: 'Coinbase Futures API', link: '/guides/coinbase-futures-api' },
     { text: 'Order management', link: '/guides/orders' },
+    { text: 'Coinbase trading bot', link: '/guides/coinbase-trading-bot' },
     { text: 'Private account updates', link: '/guides/private-streams' },
   ],
   productGroups: [
