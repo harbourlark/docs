@@ -73,6 +73,7 @@ export default {
     { text: 'Complete Gate.io API guide', link: '/guides/gateio-api-nodejs' },
     { text: 'Gate.io Spot API', link: '/guides/gateio-spot-api' },
     { text: 'Gate.io Price API', link: '/guides/gateio-price-api' },
+    { text: 'Gate.io Trading Pairs API', link: '/guides/gateio-trading-pairs-api' },
     { text: 'Gate.io Volume API', link: '/guides/gateio-volume-api' },
     { text: 'Gate.io historical data API', link: '/guides/gateio-historical-data-api' },
     { text: 'Gate.io Order Book API', link: '/guides/gateio-order-book-api' },

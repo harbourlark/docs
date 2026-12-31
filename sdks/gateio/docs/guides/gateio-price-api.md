@@ -138,3 +138,7 @@ It uses USDT. In the conversion command, you can also express one asset in terms
 ## Gate.io Volume API guide {#gateio-volume-api}
 
 To rank markets by trading volume and detect volume spikes, see the [Gate.io Volume API guide](/guides/gateio-volume-api).
+
+## Gate.io Trading Pairs API guide {#gateio-trading-pairs-api}
+
+To list Spot trading pairs, check their order rules and detect listing changes, see the [Gate.io Trading Pairs API guide](/guides/gateio-trading-pairs-api).
