@@ -266,3 +266,7 @@ See the [Gate.io historical data API guide](/guides/gateio-historical-data-api).
 ## Gate.io Order Book API guide {#gateio-order-book-api}
 
 See the [Gate.io Order Book API guide](/guides/gateio-order-book-api).
+
+## Gate.io Technical Indicators API guide {#gateio-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [Gate.io Technical Indicators API guide](/guides/gateio-technical-indicators-api).
