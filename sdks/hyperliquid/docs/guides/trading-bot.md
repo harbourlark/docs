@@ -183,6 +183,7 @@ Reading candles and streaming updates needs no credentials. Placing or cancellin
 ## Where to go next
 
 - [Hyperliquid API SDK quickstart](/getting-started)
+- [Build a Hyperliquid grid trading bot](/guides/hyperliquid-grid-bot)
 - [Place and cancel Hyperliquid orders](/guides/orders)
 - [Generate and rotate Hyperliquid API wallets](/guides/api-key#rotate-api-wallet)
 - [WebSocket streams](/guides/websockets)
