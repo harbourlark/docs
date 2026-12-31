@@ -270,6 +270,7 @@ Configure the test environment on every REST and WebSocket client you create. A 
 | [Crypto Chart API](https://docs.siebly.com/hyperliquid/guides/crypto-chart-api.html) | Create candlestick, line, Heikin Ashi and comparison charts across 10 exchanges |
 | [Crypto Whale Tracker API](https://docs.siebly.com/hyperliquid/guides/crypto-whale-tracker-api.html) | Detect large trades and order book walls across 10 exchanges and identify Hyperliquid taker wallets |
 | [Crypto Database API](https://docs.siebly.com/hyperliquid/guides/crypto-database-api.html) | Store prices and volume from 10 exchanges in SQLite, query saved snapshots and serve a crypto database API |
+| [Crypto Watchlist API](https://docs.siebly.com/hyperliquid/guides/crypto-watchlist-api.html) | Save multiple crypto watchlists, track changes across 10 exchanges and monitor price targets |
 | [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html) | Bid-ask spreads, liquidity and estimated execution prices |
 | [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html) | Recent and live public trades, VWAP and buy and sell volume |
 | [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html) | OHLCV candles, resampling and chart data |

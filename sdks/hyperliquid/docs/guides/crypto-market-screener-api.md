@@ -160,3 +160,7 @@ Set `--min-volume 0` and increase `--limit`, then use `--format csv --out export
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Crypto exchange documentation](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+
+## Crypto watchlists for 10 exchanges {#crypto-watchlist-api}
+
+To save selected assets in named lists and track their prices across Hyperliquid and nine other exchanges, see the [crypto watchlist API guide](/guides/crypto-watchlist-api).

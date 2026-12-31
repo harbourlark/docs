@@ -114,6 +114,7 @@ export default {
     { text: 'Crypto Chart API', link: '/guides/crypto-chart-api' },
     { text: 'Crypto Whale Tracker API', link: '/guides/crypto-whale-tracker-api' },
     { text: 'Crypto Database API', link: '/guides/crypto-database-api' },
+    { text: 'Crypto Watchlist API', link: '/guides/crypto-watchlist-api' },
     { text: 'Crypto heatmap API', link: '/guides/crypto-heatmap-api' },
     { text: 'Crypto market sentiment API', link: '/guides/crypto-market-sentiment-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },

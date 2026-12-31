@@ -206,3 +206,7 @@ To serve prices, order books and candlestick statistics from Hyperliquid and nin
 ## Crypto database API for 10 exchanges {#crypto-database-api}
 
 To record prices and volume from Hyperliquid and nine other exchanges in SQLite and query the saved history, see the [crypto database API guide](/guides/crypto-database-api).
+
+## Crypto watchlists for 10 exchanges {#crypto-watchlist-api}
+
+To save selected assets in named lists and track their prices across Hyperliquid and nine other exchanges, see the [crypto watchlist API guide](/guides/crypto-watchlist-api).
