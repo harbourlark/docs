@@ -128,3 +128,7 @@ Add `--testnet` to any command. Testnet Spot identifiers and listed markets can 
 ## Hyperliquid Oracle API guide {#hyperliquid-oracle-api}
 
 To compare oracle, mark and mid prices and stream their differences, see the [Hyperliquid Oracle API guide](/guides/hyperliquid-oracle-api).
+
+## Hyperliquid Status API guide {#hyperliquid-status-api}
+
+To check API availability, measure latency and monitor market data freshness, see the [Hyperliquid Status API guide](/guides/hyperliquid-status-api).

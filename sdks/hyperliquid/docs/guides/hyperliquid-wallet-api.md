@@ -110,3 +110,7 @@ The snapshot keeps the data that was returned and lists the failed request in `e
 ## More Hyperliquid wallet guides {#hyperliquid-portfolio-api}
 
 See the [Hyperliquid Portfolio API guide](/guides/hyperliquid-portfolio-api).
+
+## Hyperliquid Multisig API guide {#hyperliquid-multisig-api}
+
+To read multisig signers and thresholds and monitor changes to account permissions, see the [Hyperliquid Multisig API guide](/guides/hyperliquid-multisig-api).
