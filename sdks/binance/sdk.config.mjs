@@ -336,6 +336,7 @@ export default {
       "link": "/guides/binance-spot-api"
     },
     { text: 'Binance Price API', link: '/guides/binance-price-api' },
+    { text: 'Binance Trading Pairs API', link: '/guides/binance-trading-pairs-api' },
     { text: 'Binance Volume API', link: '/guides/binance-volume-api' },
     {
       "text": "Binance historical data API",

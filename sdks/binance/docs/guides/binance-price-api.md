@@ -138,3 +138,7 @@ It uses USDT. In the conversion command, you can also express one asset in terms
 ## Binance Volume API guide {#binance-volume-api}
 
 To rank markets by trading volume and detect volume spikes, see the [Binance Volume API guide](/guides/binance-volume-api).
+
+## Binance Trading Pairs API guide {#binance-trading-pairs-api}
+
+To list Spot trading pairs, check their order rules and detect listing changes, see the [Binance Trading Pairs API guide](/guides/binance-trading-pairs-api).
