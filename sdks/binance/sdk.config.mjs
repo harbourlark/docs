@@ -355,6 +355,7 @@ export default {
       "text": "Binance Order Book API",
       "link": "/guides/binance-order-book-api"
     },
+    { text: 'Binance Technical Indicators API', link: '/guides/binance-technical-indicators-api' },
     {
       "text": "Binance Funding Rate API",
       "link": "/guides/binance-funding-rate-api"

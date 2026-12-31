@@ -159,3 +159,7 @@ See the [Binance historical data API guide](/guides/binance-historical-data-api)
 ## Binance Order Book API guide {#binance-order-book-api}
 
 See the [Binance Order Book API guide](/guides/binance-order-book-api).
+
+## Binance Technical Indicators API guide {#binance-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [Binance Technical Indicators API guide](/guides/binance-technical-indicators-api).
