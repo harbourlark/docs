@@ -264,6 +264,7 @@ export default {
     { text: 'Coinbase historical data API', link: '/guides/coinbase-historical-data-api' },
     { text: 'Coinbase Order Book API', link: '/guides/coinbase-order-book-api' },
     { text: 'Coinbase Technical Indicators API', link: '/guides/coinbase-technical-indicators-api' },
+    { text: 'Coinbase Candlestick Patterns API', link: '/guides/coinbase-candlestick-patterns-api' },
     { text: 'Coinbase Futures API', link: '/guides/coinbase-futures-api' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'Coinbase trading bot', link: '/guides/coinbase-trading-bot' },

@@ -54,6 +54,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Coinbase historical data API](/guides/coinbase-historical-data-api) | Advanced Trade and Exchange candles in SQLite, CSV and JSON |
 | [Coinbase Order Book API](/guides/coinbase-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
 | [Coinbase Technical Indicators API](/guides/coinbase-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |
+| [Coinbase Candlestick Patterns API](/guides/coinbase-candlestick-patterns-api) | Candlestick patterns, support and resistance, breakouts and daily pivots |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
 
