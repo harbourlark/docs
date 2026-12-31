@@ -360,6 +360,7 @@ export default {
     },
     { text: 'Binance Technical Indicators API', link: '/guides/binance-technical-indicators-api' },
     { text: 'Binance Chart API', link: '/guides/binance-chart-api' },
+    { text: 'Binance React API', link: '/guides/binance-react' },
     { text: 'Binance Candlestick Patterns API', link: '/guides/binance-candlestick-patterns-api' },
     {
       "text": "Binance Funding Rate API",
