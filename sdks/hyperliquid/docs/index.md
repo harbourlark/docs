@@ -51,6 +51,7 @@ See [Clients](/clients) for setup and cleanup, or the [API reference](/reference
 | Task                                 | Guide                                         |
 | ------------------------------------ | --------------------------------------------- |
 | Read prices, order books and candles | [Market data](/guides/market-data)            |
+| Diagnose API errors and rejected orders | [Hyperliquid API errors](/guides/errors#error-diagnostics) |
 | Receive market updates               | [WebSocket subscriptions](/guides/websockets) |
 | Query accounts or configure a signer | [Authentication](/guides/authentication)      |
 | Choose a network and set timeouts    | [Configuration](/guides/configuration)        |
