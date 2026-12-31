@@ -233,6 +233,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Crypto grid trading bot](/guides/crypto-grid-bot) | Backtest and paper trade crypto grids across 10 exchanges |
 | [Crypto TWAP API](/guides/crypto-twap-api) | Plan, simulate and paper trade TWAP, VWAP and percentage-of-volume orders across 10 exchanges |
 | [Crypto chart API](/guides/crypto-chart-api) | Create candlestick, line, Heikin Ashi and comparison charts across 10 exchanges |
+| [Crypto whale tracker API](/guides/crypto-whale-tracker-api) | Detect large trades and order book walls across 10 exchanges and identify Hyperliquid taker wallets |
 | [Build a crypto market heatmap](/guides/crypto-heatmap-api) | Market treemap sized by trading volume and coloured by price change across 10 exchanges |
 | [Measure crypto market sentiment](/guides/crypto-market-sentiment-api) | Sentiment scores across 10 exchanges and Hyperliquid funding |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |

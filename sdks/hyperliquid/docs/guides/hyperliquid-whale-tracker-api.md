@@ -131,3 +131,7 @@ No. The initial scan reads each market's most recent public trades. Record the W
 - [Hyperliquid Liquidations API](/guides/hyperliquid-liquidations-api)
 - [Hyperliquid Wallet API](/guides/hyperliquid-wallet-api)
 - [Siebly Hyperliquid SDK](https://siebly.io/)
+
+## Crypto whale tracker API for 10 exchanges {#crypto-whale-tracker-api}
+
+To detect large trades and order book walls across Hyperliquid and nine other exchanges, see the [crypto whale tracker API guide](/guides/crypto-whale-tracker-api).
