@@ -310,6 +310,10 @@ export default {
       "link": "/guides/bybit-futures-api"
     },
     {
+      text: 'Bybit historical data API',
+      link: '/guides/bybit-historical-data-api',
+    },
+    {
       "text": "Order management",
       "link": "/guides/orders"
     },

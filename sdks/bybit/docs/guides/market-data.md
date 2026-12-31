@@ -117,6 +117,8 @@ To reuse this code, import `BybitMarketData` or `createBybitMarketServer` from `
 
 ## Bybit and other exchanges: market data guides
 
+To keep data from several downloads in SQLite and update it later, see the [Bybit historical data API](/guides/bybit-historical-data-api).
+
 - [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
 - [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html)
 - [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html)
