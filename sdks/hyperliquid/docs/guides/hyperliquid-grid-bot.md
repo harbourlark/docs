@@ -132,6 +132,7 @@ No. The example uses perpetual and HIP-3 perpetual markets because its initial s
 - [Hyperliquid HIP-3 API](/guides/hyperliquid-hip3-api)
 - [Binance trading bot](https://docs.siebly.com/binance/guides/binance-trading-bot.html)
 - [Hyperliquid SDK on Siebly.com](https://siebly.com/sdk/hyperliquid/)
+- [Build a Hyperliquid market making bot](/guides/hyperliquid-market-making-bot)
 
 ## Complete Hyperliquid grid bot program {#complete-program}
 
