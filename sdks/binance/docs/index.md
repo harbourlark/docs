@@ -94,6 +94,7 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 | Guide | What the examples cover |
 | --- | --- |
 | [Build a crypto trading bot for 10 exchanges](/guides/crypto-trading-bot-typescript) | Closed candles and orders across several exchanges |
+| [Build a Binance trading bot](/guides/binance-trading-bot) | Spot strategies, backtesting, paper trading and WebSocket updates |
 | [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html) | Authenticated alerts converted to exchange orders |
 | [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html) | Language model tools with order limits |
 | [Use crypto exchange data in an MCP server](https://docs.siebly.com/hyperliquid/guides/mcp-server.html) | Read-only market data tools for AI agents |

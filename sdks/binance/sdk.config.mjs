@@ -384,6 +384,10 @@ export default {
       "link": "/guides/crypto-exchange-api-typescript"
     },
     {
+      "text": "Binance trading bot",
+      "link": "/guides/binance-trading-bot"
+    },
+    {
       "text": "Crypto trading bot in TypeScript",
       "link": "/guides/crypto-trading-bot-typescript"
     }

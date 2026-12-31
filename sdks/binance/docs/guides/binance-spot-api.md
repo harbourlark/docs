@@ -128,3 +128,5 @@ Yes. Add `--testnet` and use Testnet API keys. Testnet balances and order books 
 - [Siebly SDKs](https://siebly.io/)
 - [Get started with the Binance TypeScript SDK](/faq/is-there-a-binance-sdk-for-typescript-and-nodejs)
 - [Binance Spot order types, OCO orders and order replacement](/guides/orders#binance-spot-order-manager)
+
+For an automated Spot example, see [Build a Binance trading bot](/guides/binance-trading-bot).
