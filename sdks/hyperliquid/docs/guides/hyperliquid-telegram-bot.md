@@ -129,3 +129,5 @@ Any host that runs Node.js 24 or later, can make outbound HTTPS and WebSocket co
 - [Build a Hyperliquid trading bot](/guides/trading-bot)
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
+
+To send Hyperliquid events to your own HTTP service instead, see [Hyperliquid webhooks](/guides/hyperliquid-webhooks).

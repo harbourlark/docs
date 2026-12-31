@@ -38,6 +38,7 @@ export default {
     { text: 'Hyperliquid Wallet API', link: '/guides/hyperliquid-wallet-api' },
     { text: 'Hyperliquid Historical Data API', link: '/guides/hyperliquid-historical-data-api' },
     { text: 'Hyperliquid SDK migration', link: '/guides/hyperliquid-sdk-migration' },
+    { text: 'Hyperliquid Webhooks API', link: '/guides/hyperliquid-webhooks' },
     { text: 'Hyperliquid Telegram bot', link: '/guides/hyperliquid-telegram-bot' },
     { text: 'Hyperliquid API in Next.js and React', link: '/guides/hyperliquid-nextjs' },
     { text: 'Crypto Discord bot', link: '/guides/crypto-discord-bot' },
