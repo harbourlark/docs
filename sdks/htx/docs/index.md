@@ -53,6 +53,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [HTX Technical Indicators API](/guides/htx-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |
 | [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html) | Perpetual contract specifications, mark prices and index prices |
 | [HTX Price API](/guides/htx-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
+| [HTX Volume API](/guides/htx-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [HTX Funding Rate API](/guides/htx-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
