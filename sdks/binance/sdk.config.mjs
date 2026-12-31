@@ -352,6 +352,10 @@ export default {
       "link": "/guides/binance-open-interest-api"
     },
     {
+      "text": "Binance Order Book API",
+      "link": "/guides/binance-order-book-api"
+    },
+    {
       "text": "Binance Funding Rate API",
       "link": "/guides/binance-funding-rate-api"
     },

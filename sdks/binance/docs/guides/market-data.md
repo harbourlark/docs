@@ -155,3 +155,7 @@ For continuous prices and candles, use the [Binance WebSocket streams guide](/gu
 ## More Binance market data {#binance-historical-data-api}
 
 See the [Binance historical data API guide](/guides/binance-historical-data-api).
+
+## Binance Order Book API guide {#binance-order-book-api}
+
+See the [Binance Order Book API guide](/guides/binance-order-book-api).
