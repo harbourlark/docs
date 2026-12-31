@@ -151,3 +151,7 @@ Spot and USD-M Futures report candle volume in the base asset. COIN-M Futures re
 For typed market data and WebSocket requests, see [the Binance TypeScript SDK examples](/faq/is-there-a-binance-sdk-for-typescript-and-nodejs).
 
 For continuous prices and candles, use the [Binance WebSocket streams guide](/guides/websockets#choose-streams).
+
+## More Binance market data {#binance-historical-data-api}
+
+See the [Binance historical data API guide](/guides/binance-historical-data-api).

@@ -336,6 +336,10 @@ export default {
       "link": "/guides/binance-spot-api"
     },
     {
+      "text": "Binance historical data API",
+      "link": "/guides/binance-historical-data-api"
+    },
+    {
       "text": "Binance Convert API",
       "link": "/guides/binance-convert-api"
     },
