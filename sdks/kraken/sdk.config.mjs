@@ -171,6 +171,7 @@ export default {
     { text: 'Kraken Order Book API', link: '/guides/kraken-order-book-api' },
     { text: 'Kraken Technical Indicators API', link: '/guides/kraken-technical-indicators-api' },
     { text: 'Kraken Chart API', link: '/guides/kraken-chart-api' },
+    { text: 'Kraken React API', link: '/guides/kraken-react' },
     {
       "text": "Kraken margin trading API",
       "link": "/guides/kraken-margin-api"
