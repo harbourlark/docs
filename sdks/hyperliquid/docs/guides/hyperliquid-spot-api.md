@@ -166,6 +166,7 @@ Yes. `RestClient` and `WebsocketClient` support both. The SDK resolves readable 
 - [Complete Hyperliquid API guide](/guides/hyperliquid-api-nodejs)
 - [Hyperliquid futures API for 10 exchanges](/guides/crypto-futures-api)
 - [Hyperliquid order management](/guides/orders)
+- [Build a Hyperliquid Spot rebalancing bot](/guides/hyperliquid-rebalancing-bot)
 - [Binance API in Node.js and TypeScript](https://docs.siebly.com/binance/guides/binance-api-nodejs.html)
 - [Hyperliquid SDK on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript)
 - [Hyperliquid SDK overview on Siebly.com](https://siebly.com/sdk/hyperliquid/)
