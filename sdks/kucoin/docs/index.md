@@ -50,6 +50,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html) | Candles for a date range, exported to CSV, JSON or SQLite |
 | [KuCoin historical data API](/guides/kucoin-historical-data-api) | Spot and Futures candles and funding history in SQLite, CSV and JSON |
 | [KuCoin Order Book API](/guides/kucoin-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
+| [KuCoin Technical Indicators API](/guides/kucoin-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |
 | [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html) | Perpetual contract specifications, mark prices and index prices |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |

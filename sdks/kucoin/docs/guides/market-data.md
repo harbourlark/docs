@@ -167,3 +167,7 @@ See the [KuCoin historical data API guide](/guides/kucoin-historical-data-api).
 ## KuCoin Order Book API guide {#kucoin-order-book-api}
 
 See the [KuCoin Order Book API guide](/guides/kucoin-order-book-api).
+
+## KuCoin Technical Indicators API guide {#kucoin-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [KuCoin Technical Indicators API guide](/guides/kucoin-technical-indicators-api).
