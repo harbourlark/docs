@@ -256,6 +256,7 @@ Configure the test environment on every REST and WebSocket client you create. A 
 | [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html) | Find listed markets, read tick sizes and detect listings and delistings |
 | [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html) | Current prices, 24-hour changes and trading volume |
 | [Build a crypto market data API](https://docs.siebly.com/hyperliquid/guides/crypto-market-data-api.html) | Self-hosted REST and OpenAPI server for prices, candles and order books |
+| [Backtest crypto trading rules](https://docs.siebly.com/hyperliquid/guides/crypto-backtesting-api.html) | Simulated trading rules, replayable datasets and a local backtesting API |
 | [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html) | Bid-ask spreads, liquidity and estimated execution prices |
 | [Read and record crypto trades](https://docs.siebly.com/hyperliquid/guides/crypto-trades-api.html) | Recent and live public trades, VWAP and buy and sell volume |
 | [Build live crypto candlestick charts](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html) | OHLCV candles, resampling and chart data |

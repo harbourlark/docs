@@ -100,6 +100,7 @@ export default {
     { text: 'Google Sheets and Excel crypto API', link: '/guides/crypto-google-sheets-excel' },
     { text: 'Crypto GraphQL API', link: '/guides/crypto-graphql-api' },
     { text: 'Crypto market data API', link: '/guides/crypto-market-data-api' },
+    { text: 'Crypto backtesting API', link: '/guides/crypto-backtesting-api' },
     { text: 'Crypto heatmap API', link: '/guides/crypto-heatmap-api' },
     { text: 'Crypto market sentiment API', link: '/guides/crypto-market-sentiment-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
