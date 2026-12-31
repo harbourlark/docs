@@ -144,3 +144,7 @@ Yes. Run the candles command with --format csv. Spot supports the latest candles
 ## More HTX market data guides {#htx-historical-data-api}
 
 See the [HTX historical data API guide](/guides/htx-historical-data-api).
+
+## HTX Order Book API guide {#htx-order-book-api}
+
+See the [HTX Order Book API guide](/guides/htx-order-book-api).
