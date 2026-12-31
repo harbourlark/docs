@@ -237,3 +237,7 @@ Upgraded HTX accounts require V5 for private USDT-margined requests. Update the 
 - [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [KuCoin Futures API](https://docs.siebly.com/kucoin/guides/kucoin-futures-api.html)
 - [Learn more about Siebly](https://siebly.com)
+
+## HTX Funding Rate API guide {#htx-funding-rate-api}
+
+To read current and historical HTX funding rates and estimate funding payments, see the [HTX Funding Rate API guide](/guides/htx-funding-rate-api).
