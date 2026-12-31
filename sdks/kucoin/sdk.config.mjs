@@ -104,6 +104,7 @@ export default {
     { text: 'Spot order management', link: '/guides/orders' },
     { text: 'KuCoin Spot API', link: '/guides/kucoin-spot-api' },
     { text: 'KuCoin Futures API', link: '/guides/kucoin-futures-api' },
+    { text: 'KuCoin Margin API', link: '/guides/kucoin-margin-api' },
     {
       text: 'Private account updates (WebSocket)',
       link: '/guides/private-streams',
