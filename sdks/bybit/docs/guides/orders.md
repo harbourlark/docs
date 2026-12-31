@@ -240,3 +240,5 @@ Yes. The order manager previews orders by default. Add `--live` to send them to 
 - [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
 - [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html)
 - [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html)
+
+For an automated program using closed candles, see [Build a Bybit trading bot](/guides/bybit-trading-bot).

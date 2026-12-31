@@ -314,6 +314,10 @@ export default {
       "link": "/guides/orders"
     },
     {
+      "text": "Bybit trading bot",
+      "link": "/guides/bybit-trading-bot"
+    },
+    {
       "text": "Private account updates (WebSocket)",
       "link": "/guides/private-streams"
     },
