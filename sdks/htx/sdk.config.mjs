@@ -58,6 +58,7 @@ export default {
     { text: 'HTX Order Book API', link: '/guides/htx-order-book-api' },
     { text: 'HTX Technical Indicators API', link: '/guides/htx-technical-indicators-api' },
     { text: 'HTX Chart API', link: '/guides/htx-chart-api' },
+    { text: 'HTX React API', link: '/guides/htx-react' },
     { text: 'HTX Futures API', link: '/guides/htx-futures-api' },
     { text: 'HTX Positions API', link: '/guides/htx-positions-api' },
     { text: 'HTX Trade History API', link: '/guides/htx-trade-history-api' },
