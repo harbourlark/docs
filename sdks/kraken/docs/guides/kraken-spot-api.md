@@ -126,3 +126,7 @@ Kraken Spot has no public testnet. Run order commands without `--send` for a loc
 - [Kraken SDK overview](https://siebly.io/)
 - [Kraken documentation home](https://docs.siebly.com/kraken/)
 - [Siebly SDKs](https://siebly.com/)
+
+## Kraken Price API guide {#kraken-price-api}
+
+To read current and historical prices, convert assets and set price alerts, see the [Kraken Price API guide](/guides/kraken-price-api).
