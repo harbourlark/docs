@@ -317,7 +317,16 @@ export function compare(before: Snapshot, after: Snapshot) {
   const b = new Map(
     after.positions.filter((p) => common.has(p.exchange)).map((p) => [p.id, p]),
   );
-  const changes = [];
+  const changes: Array<{
+    exchange: Exchange;
+    account: string;
+    symbol: string;
+    side: Position["side"];
+    change: "opened" | "closed" | "increased" | "decreased";
+    previousSize: number;
+    currentSize: number;
+    sizeUnit: string;
+  }> = [];
   for (const id of new Set([...a.keys(), ...b.keys()])) {
     const previous = a.get(id);
     const current = b.get(id);
