@@ -123,6 +123,7 @@ export default {
     { text: 'Bitget Order Book API', link: '/guides/bitget-order-book-api' },
     { text: 'Bitget Technical Indicators API', link: '/guides/bitget-technical-indicators-api' },
     { text: 'Bitget Chart API', link: '/guides/bitget-chart-api' },
+    { text: 'Bitget React API', link: '/guides/bitget-react' },
     { text: 'Bitget trading bot', link: '/guides/bitget-trading-bot' },
     { text: 'UTA order management', link: '/guides/orders' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },

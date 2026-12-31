@@ -132,3 +132,7 @@ Yes. Start the server and read `/api/library`. It returns chronological candles 
 - [Bitget technical indicators API](/guides/bitget-technical-indicators-api): calculate and monitor more indicators.
 - [Crypto OHLCV API for 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html): read and stream candles across exchanges.
 - [Hyperliquid chart API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-chart-api.html): build live Hyperliquid charts.
+
+## Bitget React dashboard {#bitget-react}
+
+To build a reusable React dashboard with a saved watchlist, see the [Bitget React API guide](/guides/bitget-react).
