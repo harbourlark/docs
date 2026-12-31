@@ -115,3 +115,7 @@ Indicator values depend on the starting data, smoothing method and whether the c
 - [Hyperliquid technical indicators API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-technical-indicators-api.html)
 - [Crypto technical indicators from ten exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-technical-indicators-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.com/)
+
+## HTX Chart API guide {#htx-chart-api}
+
+To create a HTX candlestick chart and save it as HTML, SVG, CSV or JSON, see the [HTX Chart API guide](/guides/htx-chart-api).
