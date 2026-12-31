@@ -104,3 +104,4 @@ Yes. See the [Hyperliquid orders guide](/guides/orders) for limit and market ord
 - [Trade HIP-3 markets](https://docs.siebly.com/hyperliquid/guides/hyperliquid-hip3-api.html)
 - [Track Hyperliquid positions and account data](/guides/hyperliquid-positions-api)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
+- [Schedule recurring Hyperliquid purchases with a DCA bot](/guides/hyperliquid-dca-bot)
