@@ -109,6 +109,7 @@ export default {
     { text: 'Claude Code Crypto Trading Bot', link: '/guides/claude-code-crypto-trading-bot' },
     { text: 'Crypto DCA Bot', link: '/guides/crypto-dca-bot' },
     { text: 'Crypto n8n Integration', link: '/guides/crypto-n8n' },
+    { text: 'Crypto Grid Trading Bot', link: '/guides/crypto-grid-bot' },
     { text: 'Crypto heatmap API', link: '/guides/crypto-heatmap-api' },
     { text: 'Crypto market sentiment API', link: '/guides/crypto-market-sentiment-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },

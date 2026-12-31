@@ -137,3 +137,7 @@ No. The example uses perpetual and HIP-3 perpetual markets because its initial s
 ## Complete Hyperliquid grid bot program {#complete-program}
 
 <<< @/../examples/hyperliquid-grid-bot.ts
+
+## Crypto grid trading bot for 10 exchanges {#crypto-grid-bot}
+
+To backtest or paper trade arithmetic and geometric grids on Hyperliquid and nine other exchanges, see the [crypto grid trading bot guide](/guides/crypto-grid-bot).

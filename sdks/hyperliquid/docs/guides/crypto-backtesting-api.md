@@ -208,3 +208,7 @@ Yes. Save the downloaded candles with `--save` and pass that file to `--replay`.
 ## Crypto DCA bot for 10 exchanges {#crypto-dca-bot}
 
 To schedule recurring purchases, simulate historical dollar-cost averaging and run a paper account on Hyperliquid and nine other exchanges, see the [crypto DCA bot guide](/guides/crypto-dca-bot).
+
+## Crypto grid trading bot for 10 exchanges {#crypto-grid-bot}
+
+To backtest or paper trade arithmetic and geometric grids on Hyperliquid and nine other exchanges, see the [crypto grid trading bot guide](/guides/crypto-grid-bot).
