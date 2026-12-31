@@ -150,3 +150,4 @@ Yes. `@siebly/hyperliquid-api` supports all three in JavaScript and TypeScript. 
 - [Place, modify and cancel Hyperliquid orders](/guides/orders)
 - [Compare perpetual futures across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Check Hyperliquid API requests with the TypeScript SDK](/faq/is-there-a-hyperliquid-typescript-sdk)
+- [Hyperliquid API in Next.js and React](/guides/hyperliquid-nextjs)
