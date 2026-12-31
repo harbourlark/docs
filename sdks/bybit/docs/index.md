@@ -54,6 +54,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Download Bybit historical data](/guides/bybit-historical-data-api) | Spot and Futures candles, funding rates and open interest in SQLite, CSV and JSON |
 | [Bybit Order Book API](/guides/bybit-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
 | [Bybit Technical Indicators API](/guides/bybit-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |
+| [Bybit Candlestick Patterns API](/guides/bybit-candlestick-patterns-api) | Candlestick patterns, support and resistance, breakouts and daily pivots |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
 
