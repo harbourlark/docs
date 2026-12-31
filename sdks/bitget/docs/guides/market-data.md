@@ -135,6 +135,8 @@ Import `BitgetMarketData` or `serveBitgetMarketData` to reuse this program. For 
 
 ## Bitget and other exchanges: market data guides
 
+To keep data from several downloads in SQLite and update it later, see the [Bitget historical data API](/guides/bitget-historical-data-api).
+
 - [List crypto trading pairs and map symbols](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html)
 - [Get Bitcoin and crypto prices](https://docs.siebly.com/hyperliquid/guides/crypto-price-api.html)
 - [Read crypto order books and market depth](https://docs.siebly.com/hyperliquid/guides/crypto-order-book-api.html)
