@@ -118,3 +118,7 @@ Indicator values depend on the starting data, smoothing method and whether the c
 - [Hyperliquid technical indicators API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-technical-indicators-api.html)
 - [Crypto technical indicators from ten exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-technical-indicators-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.com/)
+
+## Binance Candlestick Patterns API guide {#binance-candlestick-patterns-api}
+
+To detect candlestick patterns and find support and resistance levels, see the [Binance Candlestick Patterns API guide](/guides/binance-candlestick-patterns-api).

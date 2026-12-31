@@ -115,6 +115,7 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 - [Read and monitor Binance open interest, long/short ratios and liquidations](/guides/binance-open-interest-api).
 - [Read Binance Spot and Futures order books and calculate market depth](/guides/binance-order-book-api).
 - [Calculate Binance RSI, MACD and other technical indicators](/guides/binance-technical-indicators-api).
+- [Detect Binance candlestick patterns, support and resistance](/guides/binance-candlestick-patterns-api).
 - [Read and stream Binance funding rates for USD-M and COIN-M futures](/guides/binance-funding-rate-api).
 - [Subscribe to WebSocket streams](/guides/websockets) or use the [WebSocket API](/guides/websocket-api).
 - [Create an API key](/guides/api-key) and [authenticate](/guides/authentication).

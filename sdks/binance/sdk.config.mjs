@@ -356,6 +356,7 @@ export default {
       "link": "/guides/binance-order-book-api"
     },
     { text: 'Binance Technical Indicators API', link: '/guides/binance-technical-indicators-api' },
+    { text: 'Binance Candlestick Patterns API', link: '/guides/binance-candlestick-patterns-api' },
     {
       "text": "Binance Funding Rate API",
       "link": "/guides/binance-funding-rate-api"
