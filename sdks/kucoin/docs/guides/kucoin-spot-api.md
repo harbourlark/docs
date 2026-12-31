@@ -134,3 +134,7 @@ Run an order command without `--send` for a local preview, or use `--validate` t
 - [Siebly SDKs](https://siebly.io/)
 
 For borrowing and margin orders, see the [KuCoin Margin API guide](/guides/kucoin-margin-api).
+
+## KuCoin Price API guide {#kucoin-price-api}
+
+To read current and historical prices, convert assets and set price alerts, see the [KuCoin Price API guide](/guides/kucoin-price-api).
