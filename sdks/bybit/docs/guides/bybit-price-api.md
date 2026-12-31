@@ -138,3 +138,7 @@ It uses USDT. In the conversion command, you can also express one asset in terms
 ## Bybit Volume API guide {#bybit-volume-api}
 
 To rank markets by trading volume and detect volume spikes, see the [Bybit Volume API guide](/guides/bybit-volume-api).
+
+## Bybit Trading Pairs API guide {#bybit-trading-pairs-api}
+
+To list Spot trading pairs, check their order rules and detect listing changes, see the [Bybit Trading Pairs API guide](/guides/bybit-trading-pairs-api).
