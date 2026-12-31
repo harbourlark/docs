@@ -136,3 +136,7 @@ To check API availability, measure latency and monitor market data freshness, se
 ## Hyperliquid Price Alerts API guide {#hyperliquid-price-alerts-api}
 
 To monitor Hyperliquid prices and receive alerts, see the [Hyperliquid Price Alerts API guide](/guides/hyperliquid-price-alerts-api).
+
+## Crypto heatmap API guide {#crypto-heatmap-api}
+
+To draw Hyperliquid and other exchange markets as a treemap, see the [crypto heatmap API guide](/guides/crypto-heatmap-api).

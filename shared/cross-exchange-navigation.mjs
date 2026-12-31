@@ -4,6 +4,7 @@ export const crossExchangeGroups = [
     guides: [
       { sdk: 'hyperliquid', slug: 'crypto-trading-pairs-api', text: 'Crypto trading pairs API', link: 'List crypto trading pairs and map symbols', detail: 'find listed markets, read tick sizes and detect listings and delistings' },
       { sdk: 'hyperliquid', slug: 'crypto-price-api', text: 'Crypto price API', link: 'Get Bitcoin and crypto prices', detail: 'current prices, 24-hour changes and trading volume' },
+      { sdk: 'hyperliquid', slug: 'crypto-heatmap-api', text: 'Crypto heatmap API', link: 'Build a crypto market heatmap', detail: 'draw a market treemap sized by trading volume and coloured by price change' },
       { sdk: 'hyperliquid', slug: 'crypto-order-book-api', text: 'Crypto order book API', link: 'Read crypto order books and market depth', detail: 'bid-ask spreads, liquidity and estimated execution prices' },
       { sdk: 'hyperliquid', slug: 'crypto-trades-api', text: 'Crypto trades API', link: 'Read and record crypto trades', detail: 'recent and live public trades, VWAP and buy and sell volume' },
       { sdk: 'hyperliquid', slug: 'crypto-ohlcv-api', text: 'Crypto OHLCV API', link: 'Build live crypto candlestick charts', detail: 'OHLCV candles, resampling and chart data' },
