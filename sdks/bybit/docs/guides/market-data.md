@@ -155,3 +155,7 @@ Yes. Use category option with getInstrumentsInfo and getTickers. Pass an underly
 ## Bybit futures and perpetual contracts
 
 See the [Bybit Futures API guide](/guides/bybit-futures-api) for contract rules, expiry dates, basis, funding and positions.
+
+## Bybit Order Book API guide {#bybit-order-book-api}
+
+See the [Bybit Order Book API guide](/guides/bybit-order-book-api).
