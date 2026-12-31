@@ -242,6 +242,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Build a Hyperliquid Spot rebalancing bot](/guides/hyperliquid-rebalancing-bot) | Target portfolio percentages, threshold rebalancing, backtesting and paper trading |
 | [Build a Hyperliquid algorithmic trading program](/guides/hyperliquid-algorithmic-trading) | RSI, Bollinger Bands and breakouts, backtesting and long or short perpetual positions |
 | [Build a Hyperliquid scalping bot](/guides/hyperliquid-scalping-bot) | WebSocket order book and trade imbalances, recorded data replay, paper trading and live orders |
+| [Build a Hyperliquid arbitrage bot](/guides/hyperliquid-arbitrage-bot) | Spot, perpetual and HIP-3 price differences, funding estimates, paper trading and paired orders |
 | [Backtest Hyperliquid strategies](/guides/hyperliquid-backtesting-api) | Historical candles, funding and comparisons between trading rules |
 | [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html) | Closed candles and orders across several exchanges |
 | [Connect TradingView webhooks to crypto exchanges](/guides/tradingview-webhook) | Authenticated alerts converted to exchange orders |

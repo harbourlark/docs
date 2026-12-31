@@ -64,6 +64,7 @@ export default {
     { text: 'Hyperliquid Spot rebalancing bot', link: '/guides/hyperliquid-rebalancing-bot' },
     { text: 'Hyperliquid algorithmic trading API', link: '/guides/hyperliquid-algorithmic-trading' },
     { text: 'Hyperliquid scalping bot', link: '/guides/hyperliquid-scalping-bot' },
+    { text: 'Hyperliquid arbitrage bot', link: '/guides/hyperliquid-arbitrage-bot' },
     { text: 'Hyperliquid backtesting API', link: '/guides/hyperliquid-backtesting-api' },
     { text: 'TradingView webhooks', link: '/guides/tradingview-webhook' },
     { text: 'Account updates (WebSocket)', link: '/guides/private-streams' },

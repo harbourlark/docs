@@ -124,3 +124,4 @@ The scanner prints the failed exchange to standard error, continues with the oth
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+- [Build a Hyperliquid arbitrage bot](/guides/hyperliquid-arbitrage-bot)
