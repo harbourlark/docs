@@ -221,3 +221,7 @@ Hyperliquid returns only the most recent 5,000 candles for a market and interval
 ### How do I download Hyperliquid market data to CSV?
 
 Run the export command in this guide to save market catalogues, candles and funding history as CSV and JSON files, or download CSV files from the local dashboard.
+
+## More Hyperliquid market data {#hyperliquid-chart-api}
+
+See the [Hyperliquid chart API guide](/guides/hyperliquid-chart-api).
