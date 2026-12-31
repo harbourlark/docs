@@ -115,3 +115,7 @@ Use --out to save HTML, CSV or JSON, or download HTML or CSV from the running ch
 ## Hyperliquid Technical Indicators API guide {#hyperliquid-technical-indicators-api}
 
 See the [Hyperliquid Technical Indicators API guide](/guides/hyperliquid-technical-indicators-api).
+
+## Hyperliquid Candlestick Patterns API guide {#hyperliquid-candlestick-patterns-api}
+
+To detect candlestick patterns and find support and resistance levels, see the [Hyperliquid Candlestick Patterns API guide](/guides/hyperliquid-candlestick-patterns-api).

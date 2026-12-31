@@ -283,6 +283,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Screen crypto markets for gainers, losers, volume and spreads across 10 exchanges](/guides/crypto-market-screener-api).
 - [Read current, historical and live Hyperliquid prices](/guides/hyperliquid-price-api).
 - [Calculate live Hyperliquid RSI, MACD and other technical indicators](/guides/hyperliquid-technical-indicators-api).
+- [Detect Hyperliquid candlestick patterns, support and resistance](/guides/hyperliquid-candlestick-patterns-api).
 - [Record Hyperliquid trades and find the wallets behind them](/guides/hyperliquid-trades-api).
 - [Map Hyperliquid liquidation prices and read liquidation history](/guides/hyperliquid-liquidations-api).
 - [Calculate crypto correlations and Bitcoin beta across 10 exchanges](/guides/crypto-correlation-api).
