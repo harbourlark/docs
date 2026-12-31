@@ -132,3 +132,7 @@ To compare oracle, mark and mid prices and stream their differences, see the [Hy
 ## Hyperliquid Status API guide {#hyperliquid-status-api}
 
 To check API availability, measure latency and monitor market data freshness, see the [Hyperliquid Status API guide](/guides/hyperliquid-status-api).
+
+## Hyperliquid Price Alerts API guide {#hyperliquid-price-alerts-api}
+
+To monitor Hyperliquid prices and receive alerts, see the [Hyperliquid Price Alerts API guide](/guides/hyperliquid-price-alerts-api).

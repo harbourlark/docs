@@ -222,6 +222,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Read crypto futures and open interest](/guides/crypto-futures-api) | Perpetual contract specifications, mark prices and index prices |
 | [Hyperliquid chart API](/guides/hyperliquid-chart-api) | Live candlestick charts with volume and technical indicators |
 | [Hyperliquid Trade History API](/guides/hyperliquid-trade-history-api) | Export account fills, group them by order, calculate average execution prices and keep a local archive |
+| [Hyperliquid Price Alerts API](/guides/hyperliquid-price-alerts-api) | Monitor price thresholds and percentage movements, save alerts and send webhooks |
 | [Hyperliquid Close Position API](/guides/hyperliquid-close-position-api) | Preview and submit full or partial closes with reduce-only market and limit orders |
 | [Hyperliquid Multisig API](/guides/hyperliquid-multisig-api) | Multisig signers, approval thresholds, API wallet audits and change monitoring |
 | [Hyperliquid Status API](/guides/hyperliquid-status-api) | API availability, latency, clock offset, market data freshness and Prometheus metrics |

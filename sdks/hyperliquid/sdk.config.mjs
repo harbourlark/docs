@@ -36,6 +36,7 @@ export default {
     { text: 'Crypto exchange API comparison', link: '/guides/crypto-exchange-api-comparison' },
     { text: 'Crypto market screener API', link: '/guides/crypto-market-screener-api' },
     { text: 'Hyperliquid Price API', link: '/guides/hyperliquid-price-api' },
+    { text: 'Hyperliquid Price Alerts API', link: '/guides/hyperliquid-price-alerts-api' },
     { text: 'Hyperliquid Status API', link: '/guides/hyperliquid-status-api' },
     { text: 'Hyperliquid Oracle API', link: '/guides/hyperliquid-oracle-api' },
     { text: 'Hyperliquid chart API', link: '/guides/hyperliquid-chart-api' },
