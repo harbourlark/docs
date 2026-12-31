@@ -122,3 +122,7 @@ Indicator values depend on the starting data, smoothing method and whether the c
 ## Bybit Candlestick Patterns API guide {#bybit-candlestick-patterns-api}
 
 To detect candlestick patterns and find support and resistance levels, see the [Bybit Candlestick Patterns API guide](/guides/bybit-candlestick-patterns-api).
+
+## Bybit Chart API guide {#bybit-chart-api}
+
+To create a Bybit candlestick chart and save it as HTML, SVG, CSV or JSON, see the [Bybit Chart API guide](/guides/bybit-chart-api).
