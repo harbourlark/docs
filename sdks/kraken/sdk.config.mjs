@@ -169,6 +169,10 @@ export default {
       "link": "/guides/kraken-margin-api"
     },
     {
+      text: 'Kraken trading bot',
+      link: '/guides/kraken-trading-bot',
+    },
+    {
       text: 'Kraken Spot API',
       link: '/guides/kraken-spot-api',
     },
