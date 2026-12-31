@@ -124,3 +124,7 @@ Add \`--demo\` to any command and supply keys created in OKX Demo Trading. The p
 - [OKX SDK overview](https://siebly.com/)
 - [OKX documentation home](https://docs.siebly.com/okx/)
 - [Siebly SDKs](https://siebly.io/)
+
+## OKX Price API guide {#okx-price-api}
+
+To read current and historical prices, convert assets and set price alerts, see the [OKX Price API guide](/guides/okx-price-api).
