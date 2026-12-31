@@ -114,3 +114,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 - [Gate.io authentication](/guides/authentication)
 - [Compare crypto positions across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-positions-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.io/)
+
+## Gate.io Trade History API guide {#gateio-trade-history-api}
+
+To download and export your Gate.io account fills, see the [Gate.io Trade History API guide](/guides/gateio-trade-history-api).
