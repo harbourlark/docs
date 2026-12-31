@@ -169,3 +169,7 @@ Yes. Futures candle requests accept a type of MARKET, MARK or INDEX. The complet
 Yes. Run it with the demo option, or construct BitgetMarketData with true, to use the SDK's demo trading setting.
 
 [Siebly SDKs](https://siebly.io/) · [Siebly documentation and SDKs](https://siebly.com/) · [Bitget Node.js guide](https://docs.siebly.com/bitget/guides/bitget-api-nodejs.html)
+
+## Bitget Order Book API guide {#bitget-order-book-api}
+
+See the [Bitget Order Book API guide](/guides/bitget-order-book-api).
