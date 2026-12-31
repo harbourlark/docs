@@ -138,3 +138,7 @@ It uses USDT. In the conversion command, you can also express one asset in terms
 ## HTX Volume API guide {#htx-volume-api}
 
 To rank markets by trading volume and detect volume spikes, see the [HTX Volume API guide](/guides/htx-volume-api).
+
+## HTX Trading Pairs API guide {#htx-trading-pairs-api}
+
+To list Spot trading pairs, check their order rules and detect listing changes, see the [HTX Trading Pairs API guide](/guides/htx-trading-pairs-api).
