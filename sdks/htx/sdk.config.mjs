@@ -51,6 +51,7 @@ export default {
     { text: 'HTX account balance API', link: '/guides/htx-account-balance-api' },
     { text: 'Spot order management', link: '/guides/orders' },
     { text: 'HTX Spot API', link: '/guides/htx-spot-api' },
+    { text: 'HTX Price API', link: '/guides/htx-price-api' },
     { text: 'HTX historical data API', link: '/guides/htx-historical-data-api' },
     { text: 'HTX Order Book API', link: '/guides/htx-order-book-api' },
     { text: 'HTX Technical Indicators API', link: '/guides/htx-technical-indicators-api' },
