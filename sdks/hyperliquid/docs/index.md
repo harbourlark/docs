@@ -218,6 +218,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Convert between cryptocurrencies](/guides/crypto-converter-api) | Current and historical cryptocurrency conversion across 10 exchanges |
 | [Monitor crypto price alerts](/guides/crypto-price-alerts-api) | Threshold, percentage movement and cross-exchange alerts with webhooks |
 | [Build an embeddable crypto price widget](/guides/crypto-price-widget-api) | Live website iframes, SVG images and JSON price data across 10 exchanges |
+| [Export crypto prices to Google Sheets and Excel](/guides/crypto-google-sheets-excel) | Current and historical prices, holding values and automatic spreadsheet updates across 10 exchanges |
 | [Build a crypto market heatmap](/guides/crypto-heatmap-api) | Market treemap sized by trading volume and coloured by price change across 10 exchanges |
 | [Measure crypto market sentiment](/guides/crypto-market-sentiment-api) | Sentiment scores across 10 exchanges and Hyperliquid funding |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |

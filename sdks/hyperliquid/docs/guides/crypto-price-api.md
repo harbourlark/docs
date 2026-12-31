@@ -190,3 +190,7 @@ To convert between two cryptocurrencies at current or historical prices, or conv
 ## Crypto price widget API {#crypto-price-widget-api}
 
 To embed live prices from Hyperliquid and nine other exchanges in a website, see the [crypto price widget API guide](/guides/crypto-price-widget-api).
+
+## Google Sheets and Excel crypto API {#crypto-google-sheets-excel}
+
+To export current and historical prices from Hyperliquid and nine other exchanges to a spreadsheet, see the [Google Sheets and Excel crypto API guide](/guides/crypto-google-sheets-excel).
