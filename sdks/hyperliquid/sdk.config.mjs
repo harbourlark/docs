@@ -39,6 +39,7 @@ export default {
     { text: 'Hyperliquid Historical Data API', link: '/guides/hyperliquid-historical-data-api' },
     { text: 'Hyperliquid SDK migration', link: '/guides/hyperliquid-sdk-migration' },
     { text: 'Hyperliquid Telegram bot', link: '/guides/hyperliquid-telegram-bot' },
+    { text: 'Crypto Discord bot', link: '/guides/crypto-discord-bot' },
     { text: 'Crypto Arbitrage API', link: '/guides/crypto-arbitrage-api' },
     { text: 'Crypto index API', link: '/guides/crypto-index-api' },
     { text: 'Hyperliquid Order Book API', link: '/guides/hyperliquid-order-book-api' },

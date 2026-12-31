@@ -164,6 +164,7 @@ Polling a REST API is sufficient for a price list that changes every few seconds
 - [Read crypto order books and market depth](/guides/crypto-order-book-api).
 - [Calculate crypto portfolio value](/guides/crypto-portfolio-api).
 - [Siebly exchange SDKs](https://siebly.com/).
+- [Build a crypto Discord bot for 10 exchanges](/guides/crypto-discord-bot)
 
 ## SDK documentation for each exchange
 

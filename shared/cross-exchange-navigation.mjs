@@ -28,6 +28,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'tradingview-webhook', text: 'TradingView webhooks', link: 'Connect TradingView webhooks to crypto exchanges', detail: 'authenticated alerts converted to exchange orders' },
       { sdk: 'hyperliquid', slug: 'ai-crypto-trading-bot', text: 'AI crypto trading bot', link: 'Build an AI crypto trading bot', detail: 'language model tools with order limits' },
       { sdk: 'hyperliquid', slug: 'mcp-server', text: 'Crypto MCP servers and AI agents', link: 'Use crypto exchange data in an MCP server', detail: 'read-only market data tools for AI agents' },
+      { sdk: 'hyperliquid', slug: 'crypto-discord-bot', text: 'Crypto Discord bot', link: 'Build a crypto Discord bot', detail: 'price slash commands, digests and alerts from 10 exchanges' },
     ],
   },
 ];

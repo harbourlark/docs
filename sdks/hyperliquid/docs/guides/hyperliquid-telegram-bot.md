@@ -123,6 +123,7 @@ Any host that runs Node.js 24 or later, can make outbound HTTPS and WebSocket co
 
 ## Related Hyperliquid bot guides {#next-steps}
 
+- [Build a crypto Discord bot for 10 exchanges](/guides/crypto-discord-bot)
 - [Read Hyperliquid prices](/guides/hyperliquid-price-api)
 - [Read a Hyperliquid wallet](/guides/hyperliquid-wallet-api)
 - [Build a Hyperliquid trading bot](/guides/trading-bot)
