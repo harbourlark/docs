@@ -124,6 +124,7 @@ Add `--testnet` to a command that connects to Hyperliquid.
 
 ## Related Hyperliquid market data guides {#next-steps}
 
+- [Hyperliquid scalping bot](/guides/hyperliquid-scalping-bot)
 - [Compare order books across 10 exchanges](/guides/crypto-order-book-api)
 - [Stream Hyperliquid market data](/guides/websockets)
 - [Read Hyperliquid Spot markets](/guides/hyperliquid-spot-api)
