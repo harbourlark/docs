@@ -109,6 +109,7 @@ export default {
     { text: 'KuCoin historical data API', link: '/guides/kucoin-historical-data-api' },
     { text: 'KuCoin Order Book API', link: '/guides/kucoin-order-book-api' },
     { text: 'KuCoin Technical Indicators API', link: '/guides/kucoin-technical-indicators-api' },
+    { text: 'KuCoin Chart API', link: '/guides/kucoin-chart-api' },
     { text: 'KuCoin Futures API', link: '/guides/kucoin-futures-api' },
     { text: 'KuCoin Positions API', link: '/guides/kucoin-positions-api' },
     { text: 'KuCoin Funding Rate API', link: '/guides/kucoin-funding-rate-api' },
