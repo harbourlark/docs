@@ -114,3 +114,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 - [Bitget authentication](/guides/authentication)
 - [Compare crypto positions across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-positions-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.io/)
+
+## Bitget Trade History API guide {#bitget-trade-history-api}
+
+To download and export your Bitget account fills, see the [Bitget Trade History API guide](/guides/bitget-trade-history-api).
