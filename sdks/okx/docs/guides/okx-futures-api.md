@@ -156,3 +156,7 @@ Yes. See the [OKX market data guide](/guides/market-data). Find the other Siebly
 - [Bybit Futures API](https://docs.siebly.com/bybit/guides/bybit-futures-api.html)
 - [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
 - [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)
+
+## OKX Funding Rate API guide {#okx-funding-rate-api}
+
+To read current and historical OKX funding rates and estimate funding payments, see the [OKX Funding Rate API guide](/guides/okx-funding-rate-api).
