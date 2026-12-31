@@ -92,6 +92,7 @@ export default {
     { text: 'OKX Futures API', link: '/guides/okx-futures-api' },
     { text: 'OKX historical data API', link: '/guides/okx-historical-data-api' },
     { text: 'OKX Order Book API', link: '/guides/okx-order-book-api' },
+    { text: 'OKX Technical Indicators API', link: '/guides/okx-technical-indicators-api' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'OKX trading bot', link: '/guides/okx-trading-bot' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },

@@ -146,3 +146,7 @@ See the [OKX historical data API guide](/guides/okx-historical-data-api).
 ## OKX Order Book API guide {#okx-order-book-api}
 
 See the [OKX Order Book API guide](/guides/okx-order-book-api).
+
+## OKX Technical Indicators API guide {#okx-technical-indicators-api}
+
+To calculate RSI, MACD, moving averages and other indicators, see the [OKX Technical Indicators API guide](/guides/okx-technical-indicators-api).
