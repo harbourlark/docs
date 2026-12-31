@@ -198,3 +198,7 @@ To export current and historical prices from Hyperliquid and nine other exchange
 ## Crypto GraphQL API {#crypto-graphql-api}
 
 To query prices and candles from Hyperliquid and nine other exchanges through a single GraphQL endpoint, see the [crypto GraphQL API guide](/guides/crypto-graphql-api).
+
+## Crypto market data API {#crypto-market-data-api}
+
+To serve prices, order books and candlestick statistics from Hyperliquid and nine other exchanges through a self-hosted REST API, see the [crypto market data API guide](/guides/crypto-market-data-api).
