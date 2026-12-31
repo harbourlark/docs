@@ -132,6 +132,7 @@ Yes, for perpetual and HIP-3 markets. Use `--no-funding` to exclude them. Spot m
 ## Related Hyperliquid backtesting guides {#next-steps}
 
 - [Build a Hyperliquid trading bot](/guides/trading-bot)
+- [Hyperliquid algorithmic trading API](/guides/hyperliquid-algorithmic-trading)
 - [Download Hyperliquid historical data](/guides/hyperliquid-historical-data-api)
 - [Hyperliquid funding rate API](/guides/hyperliquid-funding-rate-api)
 - [HTX trading bot](https://docs.siebly.com/htx/guides/htx-trading-bot.html)

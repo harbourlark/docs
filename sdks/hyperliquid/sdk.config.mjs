@@ -62,6 +62,7 @@ export default {
     { text: 'Hyperliquid DCA bot', link: '/guides/hyperliquid-dca-bot' },
     { text: 'Hyperliquid market making bot', link: '/guides/hyperliquid-market-making-bot' },
     { text: 'Hyperliquid Spot rebalancing bot', link: '/guides/hyperliquid-rebalancing-bot' },
+    { text: 'Hyperliquid algorithmic trading API', link: '/guides/hyperliquid-algorithmic-trading' },
     { text: 'Hyperliquid backtesting API', link: '/guides/hyperliquid-backtesting-api' },
     { text: 'TradingView webhooks', link: '/guides/tradingview-webhook' },
     { text: 'Account updates (WebSocket)', link: '/guides/private-streams' },
