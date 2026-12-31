@@ -258,3 +258,7 @@ Yes. Pass mark_ or index_ before the contract name to getFuturesCandles(), or se
 ### How do I read Gate.io funding rates and open interest?
 
 Use getFuturesContract(), getFuturesTickers() and getFundingRates(). The funding command combines the current data with historical funding rates.
+
+## More Gate.io market data guides {#gateio-historical-data-api}
+
+See the [Gate.io historical data API guide](/guides/gateio-historical-data-api).
