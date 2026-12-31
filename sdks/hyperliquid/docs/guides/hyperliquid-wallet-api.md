@@ -106,3 +106,7 @@ The snapshot keeps the data that was returned and lists the failed request in `e
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)
+
+## More Hyperliquid wallet guides {#hyperliquid-portfolio-api}
+
+See the [Hyperliquid Portfolio API guide](/guides/hyperliquid-portfolio-api).

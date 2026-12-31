@@ -38,6 +38,7 @@ export default {
     { text: 'Hyperliquid Liquidations API', link: '/guides/hyperliquid-liquidations-api' },
     { text: 'Crypto correlation API', link: '/guides/crypto-correlation-api' },
     { text: 'Hyperliquid Wallet API', link: '/guides/hyperliquid-wallet-api' },
+    { text: 'Hyperliquid Portfolio API', link: '/guides/hyperliquid-portfolio-api' },
     { text: 'Hyperliquid Historical Data API', link: '/guides/hyperliquid-historical-data-api' },
     { text: 'Hyperliquid SDK migration', link: '/guides/hyperliquid-sdk-migration' },
     { text: 'Hyperliquid Webhooks API', link: '/guides/hyperliquid-webhooks' },
