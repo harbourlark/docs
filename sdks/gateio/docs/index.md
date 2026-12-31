@@ -77,6 +77,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read Gate.io perpetual and delivery futures and manage futures orders](/guides/gateio-futures-api).
 - [Read account balances](/guides/authentication) and [subscribe to private updates](/guides/private-streams).
 - [Place, amend and cancel Spot orders](/guides/orders).
+- [Build a Gate.io trading bot](/guides/gateio-trading-bot).
 - [Send WebSocket API requests](/guides/websocket-api).
 - [Configure your clients](/guides/configuration), [prepare for production](/guides/production) or [browse the reference](/reference).
 - [Read the Gate.io SDK FAQ](/faq/) or visit the [Gate.io SDK overview on Siebly.com](https://siebly.com/sdk/gateio/).

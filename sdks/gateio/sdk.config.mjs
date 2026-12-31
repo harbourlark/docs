@@ -74,6 +74,7 @@ export default {
     { text: 'Gate.io Spot API', link: '/guides/gateio-spot-api' },
     { text: 'Gate.io Futures API', link: '/guides/gateio-futures-api' },
     { text: 'Spot order management', link: '/guides/orders' },
+    { text: 'Gate.io trading bot', link: '/guides/gateio-trading-bot' },
     {
       text: 'Private account updates (WebSocket)',
       link: '/guides/private-streams',
