@@ -159,3 +159,7 @@ Spot candle requests and responses use Unix seconds. Futures candle requests and
 Yes. Use SpotClient and FuturesClient from kucoin-api. The contract specifications from FuturesClient identify whether a contract is inverse and provide its multiplier.
 
 [Siebly SDKs](https://siebly.io/) · [Siebly documentation and SDKs](https://siebly.com/) · [KuCoin Node.js guide](https://docs.siebly.com/kucoin/guides/kucoin-api-nodejs.html)
+
+## More KuCoin market data guides {#kucoin-historical-data-api}
+
+See the [KuCoin historical data API guide](/guides/kucoin-historical-data-api).
