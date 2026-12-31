@@ -149,3 +149,7 @@ The Kraken Spot ticker reports the opening price at the start of the current UTC
 - [Hyperliquid chart API](/guides/hyperliquid-chart-api): draw live candlestick charts.
 - [Crypto market screener API](/guides/crypto-market-screener-api): filter markets by volume, price and spread.
 - [Siebly exchange SDKs](https://siebly.io/): explore all ten TypeScript SDKs.
+
+## Crypto market sentiment API {#crypto-market-sentiment-api}
+
+To calculate a sentiment score for each asset and compare it across exchanges, see the [crypto market sentiment API guide](/guides/crypto-market-sentiment-api).
