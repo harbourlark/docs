@@ -396,6 +396,7 @@ Run this module with `runtime = 'nodejs'`. It uses Node.js modules for authentic
 ## Related Hyperliquid guides {#next-steps}
 
 - [Next.js server quickstart](/environments/next)
+- [Hyperliquid browser trading app with a connected wallet](/guides/hyperliquid-browser-trading)
 - [Hyperliquid HIP-3 API](/guides/hyperliquid-hip3-api)
 - [Hyperliquid WebSocket API](/guides/websockets)
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)

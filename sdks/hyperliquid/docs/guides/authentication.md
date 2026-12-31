@@ -63,3 +63,5 @@ Pass `signer` instead of `privateKey` to supply a [`HyperliquidSigner`](/api/int
 To collect Hyperliquid balances together with balances from other exchanges, see [the crypto portfolio API guide](/guides/crypto-portfolio-api).
 
 Use the [API wallet manager](/guides/api-key#manage-api-wallets) to generate, approve and rotate Hyperliquid API wallets in TypeScript.
+
+For a frontend that signs with each user's own wallet, see [Hyperliquid browser trading app](/guides/hyperliquid-browser-trading).

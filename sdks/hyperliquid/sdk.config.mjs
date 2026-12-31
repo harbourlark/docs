@@ -42,6 +42,7 @@ export default {
     { text: 'Hyperliquid Webhooks API', link: '/guides/hyperliquid-webhooks' },
     { text: 'Hyperliquid Telegram bot', link: '/guides/hyperliquid-telegram-bot' },
     { text: 'Hyperliquid API in Next.js and React', link: '/guides/hyperliquid-nextjs' },
+    { text: 'Hyperliquid browser trading app', link: '/guides/hyperliquid-browser-trading' },
     { text: 'Crypto Discord bot', link: '/guides/crypto-discord-bot' },
     { text: 'Crypto Arbitrage API', link: '/guides/crypto-arbitrage-api' },
     { text: 'Crypto index API', link: '/guides/crypto-index-api' },
