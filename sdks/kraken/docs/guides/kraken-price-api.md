@@ -138,3 +138,7 @@ It uses USD. In the conversion command, you can also express one asset in terms 
 ## Kraken Volume API guide {#kraken-volume-api}
 
 To rank markets by trading volume and detect volume spikes, see the [Kraken Volume API guide](/guides/kraken-volume-api).
+
+## Kraken Trading Pairs API guide {#kraken-trading-pairs-api}
+
+To list Spot trading pairs, check their order rules and detect listing changes, see the [Kraken Trading Pairs API guide](/guides/kraken-trading-pairs-api).

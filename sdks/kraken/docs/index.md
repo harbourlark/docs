@@ -54,6 +54,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html) | Candles for a date range, exported to CSV, JSON or SQLite |
 | [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html) | Perpetual contract specifications, mark prices and index prices |
 | [Kraken Price API](/guides/kraken-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
+| [Kraken Trading Pairs API](/guides/kraken-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Kraken Volume API](/guides/kraken-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [Kraken Funding Rate API](/guides/kraken-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |

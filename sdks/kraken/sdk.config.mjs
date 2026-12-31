@@ -183,6 +183,7 @@ export default {
       link: '/guides/kraken-spot-api',
     },
     { text: 'Kraken Price API', link: '/guides/kraken-price-api' },
+    { text: 'Kraken Trading Pairs API', link: '/guides/kraken-trading-pairs-api' },
     { text: 'Kraken Volume API', link: '/guides/kraken-volume-api' },
     {
       text: 'Kraken Futures API',
