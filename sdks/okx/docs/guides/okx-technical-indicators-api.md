@@ -122,3 +122,7 @@ Indicator values depend on the starting data, smoothing method and whether the c
 ## OKX Candlestick Patterns API guide {#okx-candlestick-patterns-api}
 
 To detect candlestick patterns and find support and resistance levels, see the [OKX Candlestick Patterns API guide](/guides/okx-candlestick-patterns-api).
+
+## OKX Chart API guide {#okx-chart-api}
+
+To create a OKX candlestick chart and save it as HTML, SVG, CSV or JSON, see the [OKX Chart API guide](/guides/okx-chart-api).
