@@ -125,3 +125,7 @@ Add \`--testnet\` and use credentials created on Bybit Testnet. Without this opt
 - [Bybit documentation home](https://docs.siebly.com/bybit/)
 - [Siebly SDKs](https://siebly.io/)
 - [Place Bybit Spot market orders in USDT and manage orders by client ID](/guides/orders#bybit-order-manager)
+
+## Bybit Price API guide {#bybit-price-api}
+
+To read current and historical prices, convert assets and set price alerts, see the [Bybit Price API guide](/guides/bybit-price-api).

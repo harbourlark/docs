@@ -305,6 +305,7 @@ export default {
       "text": "Bybit Spot API",
       "link": "/guides/bybit-spot-api"
     },
+    { text: 'Bybit Price API', link: '/guides/bybit-price-api' },
     {
       "text": "Bybit Futures API",
       "link": "/guides/bybit-futures-api"
