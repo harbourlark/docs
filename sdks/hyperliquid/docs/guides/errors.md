@@ -90,3 +90,5 @@ if (result.status === 'ok') {
 ```
 
 Hyperliquid's [error responses](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/error-responses) page lists every order and cancel error.
+
+For HTTP 429 retries and request budgeting, use the [Hyperliquid rate limiter program](/guides/rate-limits#rate-limiter-program).
