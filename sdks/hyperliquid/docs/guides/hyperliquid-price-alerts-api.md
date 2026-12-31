@@ -124,3 +124,7 @@ Yes. Set `ALERT_WEBHOOK_URL` to send each alert as a JSON HTTP POST request to y
 - [Hyperliquid WebSocket API](/guides/websocket-api): subscribe to more market data streams.
 - [Hyperliquid webhooks](/guides/hyperliquid-webhooks): connect Hyperliquid to other services.
 - [Siebly exchange SDKs](https://siebly.io/): work with Hyperliquid and nine other exchanges.
+
+## Crypto price alerts across 10 exchanges {#crypto-price-alerts-api}
+
+To monitor median prices and price differences across Hyperliquid and nine other exchanges, see the [crypto price alerts API guide](/guides/crypto-price-alerts-api).
