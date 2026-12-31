@@ -138,3 +138,7 @@ It uses USDT. In the conversion command, you can also express one asset in terms
 ## Bitget Volume API guide {#bitget-volume-api}
 
 To rank markets by trading volume and detect volume spikes, see the [Bitget Volume API guide](/guides/bitget-volume-api).
+
+## Bitget Trading Pairs API guide {#bitget-trading-pairs-api}
+
+To list Spot trading pairs, check their order rules and detect listing changes, see the [Bitget Trading Pairs API guide](/guides/bitget-trading-pairs-api).
