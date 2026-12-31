@@ -140,3 +140,7 @@ Multiply the number of contracts by the contract_size value returned by FuturesC
 Yes. Run the candles command with --format csv. Spot supports the latest candles up to the requested limit, and perpetual swaps also support a specified date range.
 
 [Siebly SDKs](https://siebly.io/) · [Siebly documentation and SDKs](https://siebly.com/) · [HTX Node.js guide](https://docs.siebly.com/htx/guides/htx-api-nodejs.html)
+
+## More HTX market data guides {#htx-historical-data-api}
+
+See the [HTX historical data API guide](/guides/htx-historical-data-api).
