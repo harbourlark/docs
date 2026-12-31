@@ -56,6 +56,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Kraken Price API](/guides/kraken-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
 | [Kraken Trading Pairs API](/guides/kraken-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Kraken Volume API](/guides/kraken-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
+| [Kraken Chart API](/guides/kraken-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [Kraken Funding Rate API](/guides/kraken-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [Kraken Positions API](/guides/kraken-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
