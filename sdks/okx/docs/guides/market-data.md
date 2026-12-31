@@ -142,3 +142,7 @@ See the [OKX Futures API guide](/guides/okx-futures-api) for contract rules, exp
 ## More OKX market data {#okx-historical-data-api}
 
 See the [OKX historical data API guide](/guides/okx-historical-data-api).
+
+## OKX Order Book API guide {#okx-order-book-api}
+
+See the [OKX Order Book API guide](/guides/okx-order-book-api).
