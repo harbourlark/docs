@@ -136,3 +136,7 @@ Add `--testnet` to a command. Some markets listed on Mainnet are unavailable on 
 ## Hyperliquid Whale Tracker API guide {#hyperliquid-whale-tracker-api}
 
 To discover wallets behind large trades and read their positions, see the [Hyperliquid Whale Tracker API guide](/guides/hyperliquid-whale-tracker-api).
+
+## Hyperliquid Volume API guide {#hyperliquid-volume-api}
+
+To compare trading volume and find volume spikes, see the [Hyperliquid Volume API guide](/guides/hyperliquid-volume-api).

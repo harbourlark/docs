@@ -221,6 +221,8 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Download historical crypto data](/guides/historical-crypto-data-api) | Candles for a date range, exported to CSV, JSON or SQLite |
 | [Read crypto futures and open interest](/guides/crypto-futures-api) | Perpetual contract specifications, mark prices and index prices |
 | [Hyperliquid chart API](/guides/hyperliquid-chart-api) | Live candlestick charts with volume and technical indicators |
+| [Hyperliquid Volatility API](/guides/hyperliquid-volatility-api) | Historical volatility, ATR, drawdowns and price spikes |
+| [Hyperliquid Volume API](/guides/hyperliquid-volume-api) | Trading volume across perpetual, Spot and HIP-3 markets, volume profiles and spikes |
 | [Hyperliquid Stocks API](/guides/hyperliquid-stocks-api) | Stock, commodity, index and forex perpetuals across HIP-3 DEXs |
 | [Hyperliquid Whale Tracker API](/guides/hyperliquid-whale-tracker-api) | Large trades, active wallets, whale positions and live trade recordings |
 | [Compare crypto funding rates](/guides/crypto-funding-rate-api) | Current and historical perpetual funding rates |
