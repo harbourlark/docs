@@ -53,6 +53,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Bitget Trading Pairs API](/guides/bitget-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Bitget Volume API](/guides/bitget-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [Bitget Funding Rate API](/guides/bitget-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [Bitget Positions API](/guides/bitget-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Download Bitget historical data](/guides/bitget-historical-data-api) | Spot and Futures candles, funding rates and open interest in SQLite, CSV and JSON |
 | [Bitget Order Book API](/guides/bitget-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
 | [Bitget Technical Indicators API](/guides/bitget-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |

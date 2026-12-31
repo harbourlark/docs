@@ -133,3 +133,7 @@ Use the same SDK for [Kraken Spot market data](/guides/market-data). Find SDKs f
 ## Kraken Funding Rate API guide {#kraken-funding-rate-api}
 
 To read current and historical Kraken funding rates and estimate funding payments, see the [Kraken Funding Rate API guide](/guides/kraken-funding-rate-api).
+
+## Kraken Positions API guide {#kraken-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [Kraken Positions API guide](/guides/kraken-positions-api).

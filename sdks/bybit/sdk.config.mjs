@@ -312,6 +312,7 @@ export default {
       "text": "Bybit Futures API",
       "link": "/guides/bybit-futures-api"
     },
+    { text: 'Bybit Positions API', link: '/guides/bybit-positions-api' },
     { text: 'Bybit Funding Rate API', link: '/guides/bybit-funding-rate-api' },
     {
       text: 'Bybit historical data API',

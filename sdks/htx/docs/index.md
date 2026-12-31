@@ -56,6 +56,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [HTX Trading Pairs API](/guides/htx-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [HTX Volume API](/guides/htx-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [HTX Funding Rate API](/guides/htx-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [HTX Positions API](/guides/htx-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
 

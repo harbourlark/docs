@@ -160,3 +160,7 @@ Yes. See the [OKX market data guide](/guides/market-data). Find the other Siebly
 ## OKX Funding Rate API guide {#okx-funding-rate-api}
 
 To read current and historical OKX funding rates and estimate funding payments, see the [OKX Funding Rate API guide](/guides/okx-funding-rate-api).
+
+## OKX Positions API guide {#okx-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [OKX Positions API guide](/guides/okx-positions-api).

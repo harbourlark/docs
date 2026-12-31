@@ -55,6 +55,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Coinbase Trading Pairs API](/guides/coinbase-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Coinbase Volume API](/guides/coinbase-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [Coinbase Funding Rate API](/guides/coinbase-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [Coinbase Positions API](/guides/coinbase-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Coinbase historical data API](/guides/coinbase-historical-data-api) | Advanced Trade and Exchange candles in SQLite, CSV and JSON |
 | [Coinbase Order Book API](/guides/coinbase-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
 | [Coinbase Technical Indicators API](/guides/coinbase-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |

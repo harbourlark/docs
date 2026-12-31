@@ -269,6 +269,7 @@ export default {
     { text: 'Coinbase Technical Indicators API', link: '/guides/coinbase-technical-indicators-api' },
     { text: 'Coinbase Candlestick Patterns API', link: '/guides/coinbase-candlestick-patterns-api' },
     { text: 'Coinbase Futures API', link: '/guides/coinbase-futures-api' },
+    { text: 'Coinbase Positions API', link: '/guides/coinbase-positions-api' },
     { text: 'Coinbase Funding Rate API', link: '/guides/coinbase-funding-rate-api' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'Coinbase trading bot', link: '/guides/coinbase-trading-bot' },

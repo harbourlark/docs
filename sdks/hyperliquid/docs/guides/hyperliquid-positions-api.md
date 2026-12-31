@@ -157,3 +157,7 @@ Yes. `@siebly/hyperliquid-api` works in Node.js with JavaScript or TypeScript an
 ## Hyperliquid deposits, withdrawals and transfers
 
 See the [Hyperliquid transfers API guide](/guides/hyperliquid-transfers-api) to reconcile deposits and withdrawals, stream ledger entries and preview transfers between Spot, perpetual accounts and subaccounts.
+
+## Hyperliquid Close Position API guide {#hyperliquid-close-position-api}
+
+To preview a position close, close all or part of a position and clean up remaining orders, see the [Hyperliquid Close Position API guide](/guides/hyperliquid-close-position-api).

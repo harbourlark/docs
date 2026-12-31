@@ -147,3 +147,7 @@ Yes. The [Bybit market data guide](/guides/market-data) covers Spot, linear, inv
 ## Bybit Funding Rate API guide {#bybit-funding-rate-api}
 
 To read current and historical Bybit funding rates and estimate funding payments, see the [Bybit Funding Rate API guide](/guides/bybit-funding-rate-api).
+
+## Bybit Positions API guide {#bybit-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [Bybit Positions API guide](/guides/bybit-positions-api).

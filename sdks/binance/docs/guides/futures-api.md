@@ -261,3 +261,7 @@ Yes. Set `demoTrading` to `true` and `testnet` to `false` on both REST and WebSo
 - [Get started with the Binance TypeScript SDK](/faq/is-there-a-binance-sdk-for-typescript-and-nodejs)
 
 Stream USD-M and COIN-M prices, funding and order books with the [Binance live market data service](/guides/websockets#live-service).
+
+## Binance Positions API guide {#binance-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [Binance Positions API guide](/guides/binance-positions-api).

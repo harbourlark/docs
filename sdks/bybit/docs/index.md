@@ -55,6 +55,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Bybit Trading Pairs API](/guides/bybit-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Bybit Volume API](/guides/bybit-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [Bybit Funding Rate API](/guides/bybit-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [Bybit Positions API](/guides/bybit-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Download Bybit historical data](/guides/bybit-historical-data-api) | Spot and Futures candles, funding rates and open interest in SQLite, CSV and JSON |
 | [Bybit Order Book API](/guides/bybit-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
 | [Bybit Technical Indicators API](/guides/bybit-technical-indicators-api) | RSI, MACD, moving averages, Bollinger Bands and ATR across timeframes |

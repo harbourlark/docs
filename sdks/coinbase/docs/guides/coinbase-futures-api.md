@@ -122,3 +122,7 @@ It uses futures available through the Coinbase Advanced Trade API. Product avail
 ## Coinbase Funding Rate API guide {#coinbase-funding-rate-api}
 
 To read current and historical Coinbase funding rates and estimate funding payments, see the [Coinbase Funding Rate API guide](/guides/coinbase-funding-rate-api).
+
+## Coinbase Positions API guide {#coinbase-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [Coinbase Positions API guide](/guides/coinbase-positions-api).

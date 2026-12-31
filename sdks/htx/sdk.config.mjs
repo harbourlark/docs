@@ -58,6 +58,7 @@ export default {
     { text: 'HTX Order Book API', link: '/guides/htx-order-book-api' },
     { text: 'HTX Technical Indicators API', link: '/guides/htx-technical-indicators-api' },
     { text: 'HTX Futures API', link: '/guides/htx-futures-api' },
+    { text: 'HTX Positions API', link: '/guides/htx-positions-api' },
     { text: 'HTX Funding Rate API', link: '/guides/htx-funding-rate-api' },
     { text: 'HTX trading bot', link: '/guides/htx-trading-bot' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },

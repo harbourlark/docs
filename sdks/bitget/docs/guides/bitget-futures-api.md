@@ -133,3 +133,7 @@ It uses `RestClientV3` and `WebsocketClientV3` for the Unified Trading Account. 
 ## Bitget Funding Rate API guide {#bitget-funding-rate-api}
 
 To read current and historical Bitget funding rates and estimate funding payments, see the [Bitget Funding Rate API guide](/guides/bitget-funding-rate-api).
+
+## Bitget Positions API guide {#bitget-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [Bitget Positions API guide](/guides/bitget-positions-api).

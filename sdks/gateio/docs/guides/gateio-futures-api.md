@@ -123,3 +123,7 @@ Yes. Add `--testnet` to use [Gate.io TestNet](/guides/testing-environments). Som
 ## Gate.io Funding Rate API guide {#gateio-funding-rate-api}
 
 To read current and historical Gate.io funding rates and estimate funding payments, see the [Gate.io Funding Rate API guide](/guides/gateio-funding-rate-api).
+
+## Gate.io Positions API guide {#gateio-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [Gate.io Positions API guide](/guides/gateio-positions-api).

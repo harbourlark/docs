@@ -189,6 +189,7 @@ export default {
       text: 'Kraken Futures API',
       link: '/guides/kraken-futures-api',
     },
+    { text: 'Kraken Positions API', link: '/guides/kraken-positions-api' },
     { text: 'Kraken Funding Rate API', link: '/guides/kraken-funding-rate-api' },
     {
       text: 'Order management',

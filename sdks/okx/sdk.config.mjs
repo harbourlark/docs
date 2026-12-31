@@ -93,6 +93,7 @@ export default {
     { text: 'OKX Trading Pairs API', link: '/guides/okx-trading-pairs-api' },
     { text: 'OKX Volume API', link: '/guides/okx-volume-api' },
     { text: 'OKX Futures API', link: '/guides/okx-futures-api' },
+    { text: 'OKX Positions API', link: '/guides/okx-positions-api' },
     { text: 'OKX Funding Rate API', link: '/guides/okx-funding-rate-api' },
     { text: 'OKX historical data API', link: '/guides/okx-historical-data-api' },
     { text: 'OKX Order Book API', link: '/guides/okx-order-book-api' },

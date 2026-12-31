@@ -376,6 +376,7 @@ export default {
       "text": "Futures API",
       "link": "/guides/futures-api"
     },
+    { text: 'Binance Positions API', link: '/guides/binance-positions-api' },
     {
       "text": "USD-M futures order management",
       "link": "/guides/usdm-orders"

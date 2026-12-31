@@ -236,3 +236,7 @@ Call `getFundingRates()` with the symbol and millisecond `from` and `to` values,
 ## KuCoin Funding Rate API guide {#kucoin-funding-rate-api}
 
 To read current and historical KuCoin funding rates and estimate funding payments, see the [KuCoin Funding Rate API guide](/guides/kucoin-funding-rate-api).
+
+## KuCoin Positions API guide {#kucoin-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [KuCoin Positions API guide](/guides/kucoin-positions-api).

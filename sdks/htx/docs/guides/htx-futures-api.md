@@ -241,3 +241,7 @@ Upgraded HTX accounts require V5 for private USDT-margined requests. Update the 
 ## HTX Funding Rate API guide {#htx-funding-rate-api}
 
 To read current and historical HTX funding rates and estimate funding payments, see the [HTX Funding Rate API guide](/guides/htx-funding-rate-api).
+
+## HTX Positions API guide {#htx-positions-api}
+
+To read open futures positions, check liquidation distances and monitor position changes, see the [HTX Positions API guide](/guides/htx-positions-api).

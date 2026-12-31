@@ -62,6 +62,7 @@ export default {
     { text: 'Hyperliquid Order Book API', link: '/guides/hyperliquid-order-book-api' },
     { text: 'Hyperliquid Spot API', link: '/guides/hyperliquid-spot-api' },
     { text: 'Hyperliquid positions and account API', link: '/guides/hyperliquid-positions-api' },
+    { text: 'Hyperliquid Close Position API', link: '/guides/hyperliquid-close-position-api' },
     { text: 'Hyperliquid HIP-3 API', link: '/guides/hyperliquid-hip3-api' },
     { text: 'Hyperliquid Stocks API', link: '/guides/hyperliquid-stocks-api' },
     { text: 'Hyperliquid staking API', link: '/guides/hyperliquid-staking-api' },
