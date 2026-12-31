@@ -106,6 +106,7 @@ Reading candles and streaming updates needs no credentials. Placing or cancellin
 
 - [Hyperliquid API SDK quickstart](/getting-started)
 - [Place and cancel Hyperliquid orders](/guides/orders)
+- [Generate and rotate Hyperliquid API wallets](/guides/api-key#rotate-api-wallet)
 - [WebSocket streams](/guides/websockets)
 - [Is there a Hyperliquid TypeScript SDK?](/faq/is-there-a-hyperliquid-typescript-sdk)
 - [How do I use the Hyperliquid API in Node.js?](/faq/how-do-i-use-the-hyperliquid-api-in-nodejs)
