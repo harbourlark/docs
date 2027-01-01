@@ -27,6 +27,7 @@ export default {
     { text: 'Crypto Deposits and Withdrawals API', link: '/guides/crypto-deposits-withdrawals-api' },
     { text: 'Crypto Transaction History API', link: '/guides/crypto-transaction-history-api' },
     { text: 'Hyperliquid Subaccounts API', link: '/guides/hyperliquid-subaccounts-api' },
+    { text: 'Crypto Subaccounts API', link: '/guides/crypto-subaccounts-api' },
     { text: 'Crypto Liquidations API', link: '/guides/crypto-liquidations-api' },
     { text: 'Hyperliquid Margin and Leverage API', link: '/guides/hyperliquid-margin-api' },
     { text: 'Hyperliquid Trailing Stop API', link: '/guides/hyperliquid-trailing-stop-api' },

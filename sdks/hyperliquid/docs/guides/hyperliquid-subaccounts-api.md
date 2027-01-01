@@ -138,4 +138,5 @@ No. Subaccount balances, positions, orders and trade history are available from 
 - [Read Hyperliquid positions](/guides/hyperliquid-positions-api)
 - [Track Hyperliquid deposits, withdrawals and transfers](/guides/hyperliquid-transfers-api)
 - [Read portfolios across exchanges](/guides/crypto-portfolio-api)
+- [List and compare crypto subaccounts across 10 exchanges](/guides/crypto-subaccounts-api)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
