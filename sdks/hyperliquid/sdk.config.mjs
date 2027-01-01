@@ -50,6 +50,7 @@ export default {
     { text: 'Hyperliquid Volatility API', link: '/guides/hyperliquid-volatility-api' },
     { text: 'Hyperliquid Candlestick Patterns API', link: '/guides/hyperliquid-candlestick-patterns-api' },
     { text: 'Hyperliquid Trades API', link: '/guides/hyperliquid-trades-api' },
+    { text: 'Hyperliquid Order Flow API', link: '/guides/hyperliquid-order-flow-api' },
     { text: 'Hyperliquid Volume API', link: '/guides/hyperliquid-volume-api' },
     { text: 'Hyperliquid Whale Tracker API', link: '/guides/hyperliquid-whale-tracker-api' },
     { text: 'Hyperliquid Liquidations API', link: '/guides/hyperliquid-liquidations-api' },

@@ -266,6 +266,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Hyperliquid Oracle API](/guides/hyperliquid-oracle-api) | Oracle, mark and mid prices, deviations, premium history and live WebSocket updates |
 | [Hyperliquid Volatility API](/guides/hyperliquid-volatility-api) | Historical volatility, ATR, drawdowns and price spikes |
 | [Hyperliquid Volume API](/guides/hyperliquid-volume-api) | Trading volume across perpetual, Spot and HIP-3 markets, volume profiles and spikes |
+| [Hyperliquid Order Flow API](/guides/hyperliquid-order-flow-api) | Cumulative volume delta, footprint charts, VWAP and live trade analysis |
 | [Hyperliquid Stocks API](/guides/hyperliquid-stocks-api) | Stock, commodity, index and forex perpetuals across HIP-3 DEXs |
 | [Hyperliquid Whale Tracker API](/guides/hyperliquid-whale-tracker-api) | Large trades, active wallets, whale positions and live trade recordings |
 | [Compare crypto funding rates](/guides/crypto-funding-rate-api) | Current and historical perpetual funding rates |
@@ -334,6 +335,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Calculate live Hyperliquid RSI, MACD and other technical indicators](/guides/hyperliquid-technical-indicators-api).
 - [Detect Hyperliquid candlestick patterns, support and resistance](/guides/hyperliquid-candlestick-patterns-api).
 - [Record Hyperliquid trades and find the wallets behind them](/guides/hyperliquid-trades-api).
+- [Calculate Hyperliquid cumulative volume delta and build footprint charts](/guides/hyperliquid-order-flow-api).
 - [Map Hyperliquid liquidation prices and read liquidation history](/guides/hyperliquid-liquidations-api).
 - [Calculate crypto returns and drawdowns across 10 exchanges](/guides/crypto-performance-api).
 - [Calculate crypto correlations and Bitcoin beta across 10 exchanges](/guides/crypto-correlation-api).

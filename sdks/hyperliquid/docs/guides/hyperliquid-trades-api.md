@@ -140,3 +140,7 @@ To discover wallets behind large trades and read their positions, see the [Hyper
 ## Hyperliquid Volume API guide {#hyperliquid-volume-api}
 
 To compare trading volume and find volume spikes, see the [Hyperliquid Volume API guide](/guides/hyperliquid-volume-api).
+
+## Hyperliquid Order Flow API guide {#hyperliquid-order-flow-api}
+
+To calculate cumulative volume delta and build footprint charts, see the [Hyperliquid Order Flow API guide](/guides/hyperliquid-order-flow-api).
