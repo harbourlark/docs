@@ -152,4 +152,6 @@ Check that the API wallet is approved for the main account on Testnet, the accou
 
 No. The networks have separate balances and can have different markets, asset identifiers and liquidity. Load metadata from the network you are using.
 
+See [Hyperliquid API testing and mocking](/guides/hyperliquid-api-testing) to run repeatable offline unit tests before testing against Hyperliquid Testnet.
+
 [Siebly SDKs](https://siebly.io/) · [Siebly documentation and SDKs](https://siebly.com/) · [Hyperliquid Node.js guide](https://docs.siebly.com/hyperliquid/guides/hyperliquid-api-nodejs.html)

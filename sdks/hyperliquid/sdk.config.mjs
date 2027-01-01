@@ -69,6 +69,7 @@ export default {
     { text: 'Hyperliquid Prometheus and Grafana', link: '/guides/hyperliquid-prometheus-grafana' },
     { text: 'Hyperliquid Account Balance API', link: '/guides/hyperliquid-account-balance-api' },
     { text: 'Hyperliquid API with Docker', link: '/guides/hyperliquid-docker' },
+    { text: 'Hyperliquid API Testing and Mocking', link: '/guides/hyperliquid-api-testing' },
     { text: 'Hyperliquid browser trading app', link: '/guides/hyperliquid-browser-trading' },
     { text: 'Crypto Discord bot', link: '/guides/crypto-discord-bot' },
     { text: 'Crypto Arbitrage API', link: '/guides/crypto-arbitrage-api' },

@@ -260,6 +260,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Hyperliquid Prometheus and Grafana](/guides/hyperliquid-prometheus-grafana) | Export perpetual, HIP-3, Spot and order book metrics and create monitoring dashboards |
 | [Hyperliquid Account Balance API](/guides/hyperliquid-account-balance-api) | Read Spot, perpetual, HIP-3 and subaccount balances, value tokens, export CSV and compare snapshots |
 | [Hyperliquid API with Docker](/guides/hyperliquid-docker) | Run a persistent market data collector with Docker and Docker Compose, query stored prices and candles, and back up SQLite |
+| [Hyperliquid API Testing and Mocking](/guides/hyperliquid-api-testing) | Write offline unit tests for market data, errors, timeouts and orders, and run them in GitHub Actions |
 | [Check crypto exchange API status](/guides/crypto-exchange-status-api) | Availability, maintenance, latency and server time across 10 exchanges |
 | [Hyperliquid Trading Pairs API](/guides/hyperliquid-pairs-api) | Search trading pairs, resolve asset IDs, round prices and sizes, and detect listings and delistings |
 | [Hyperliquid Oracle API](/guides/hyperliquid-oracle-api) | Oracle, mark and mid prices, deviations, premium history and live WebSocket updates |
