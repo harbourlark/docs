@@ -169,6 +169,7 @@ Use WebsocketClient to subscribe to market streams. It reconnects after unexpect
 - [Binance API reference](/reference)
 - [Migrate from binance-api-node and node-binance-api](/guides/binance-sdk-migration)
 - [Binance SDK overview on Siebly.com](https://siebly.com/sdk/binance/)
+- [Create, secure and check a Binance API key](/guides/api-key)
 - [Binance JavaScript tutorial on Siebly.io](https://siebly.io/sdk/binance/javascript/tutorial)
 - [Hyperliquid API in Node.js and TypeScript](https://docs.siebly.com/hyperliquid/guides/hyperliquid-api-nodejs.html)
 - [Use crypto exchange APIs in TypeScript across 10 exchanges](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html)

@@ -9,7 +9,7 @@ Public market data needs no credentials. Account queries and trading require an 
 
 ## Create an API key
 
-Create the key in Binance API Management, set permissions and IP restrictions, then store the key and secret as environment variables. The [API key setup guide](/guides/api-key) walks through that process for production, Testnet and demo keys. Creating the client does not by itself prove that the key works; use the check below.
+Create the key in Binance API Management, set permissions and IP restrictions, then store the key and secret as environment variables. The [API key setup guide](/guides/api-key) walks through that process for production, Testnet and demo keys, and includes a program that audits the key's IP whitelist and permissions. Restrict every key with a strict IP whitelist and grant only the minimum permissions required. Creating the client does not by itself prove that the key works; use the check below.
 
 
 ## Configure credentials
