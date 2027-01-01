@@ -113,6 +113,8 @@ If placing an order can take close to three seconds, respond to TradingView as s
 
 To trade on Mainnet, set `HYPERLIQUID_TESTNET=false`, use a Mainnet account and API wallet, and keep `MAX_ORDER_SIZE` small until the alert flow is proven. Mainnet orders use real funds.
 
+For a dedicated Binance receiver with persistent alert storage, position closing and Spot and USD-M Futures support, see [connect TradingView to the Binance API](https://docs.siebly.com/binance/guides/binance-tradingview-webhook.html).
+
 ## Route TradingView alerts to other exchanges
 
 To trade on more than one exchange, add an exchange field to the alert message and call one order function per exchange after the same validation. Each function below places a market order with a client order ID, so a repeated alert can be traced. They use exported SDK types only.

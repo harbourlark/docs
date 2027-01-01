@@ -410,6 +410,10 @@ export default {
       "link": "/guides/binance-futures-trading-bot"
     },
     {
+      "text": "TradingView Binance API",
+      "link": "/guides/binance-tradingview-webhook"
+    },
+    {
       "text": "Crypto trading bot in TypeScript",
       "link": "/guides/crypto-trading-bot-typescript"
     }

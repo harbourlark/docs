@@ -154,6 +154,7 @@ No. It trades USD-M perpetual contracts quoted and settled in USDT. The Binance 
 
 ## Related Binance Futures guides {#related}
 
+- [Connect TradingView to the Binance API](/guides/binance-tradingview-webhook)
 - [Binance Futures API](/guides/futures-api)
 - [Binance Futures USD-M orders](/guides/usdm-orders)
 - [Binance funding rate API](/guides/binance-funding-rate-api)

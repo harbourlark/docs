@@ -154,6 +154,7 @@ Restart with the same settings and state file. The bot first resolves any saved 
 
 - [Binance Spot API](/guides/binance-spot-api)
 - [Binance Spot orders](/guides/orders)
+- [Connect TradingView to the Binance API](/guides/binance-tradingview-webhook)
 - [Binance Futures API](/guides/futures-api)
 - [Crypto trading bot for 10 exchanges](/guides/crypto-trading-bot-typescript)
 - [Hyperliquid trading bot](https://docs.siebly.com/hyperliquid/guides/trading-bot.html)
