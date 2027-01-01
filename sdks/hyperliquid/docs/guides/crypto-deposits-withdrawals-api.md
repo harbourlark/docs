@@ -136,6 +136,7 @@ Download the history from both exchanges and match the transaction ID. The sendi
 
 - [Read crypto portfolio balances across 10 exchanges](/guides/crypto-portfolio-api)
 - [Export crypto transaction history and account ledgers](/guides/crypto-transaction-history-api)
+- [Crypto networks and deposit addresses API](/guides/crypto-networks-api): check supported blockchain networks before transferring.
 - [Manage Hyperliquid subaccounts](/guides/hyperliquid-subaccounts-api)
 - [Read HTX account balances, deposits and withdrawals](https://docs.siebly.com/htx/guides/htx-account-balance-api.html)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)

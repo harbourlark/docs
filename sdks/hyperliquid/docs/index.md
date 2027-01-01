@@ -324,6 +324,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Get crypto futures positions across 10 exchanges](/guides/crypto-positions-api).
 - [Export crypto trade history and calculate average execution prices across 10 exchanges](/guides/crypto-trade-history-api).
 - [Export and match crypto deposits and withdrawals across 10 exchanges](/guides/crypto-deposits-withdrawals-api).
+- [Check crypto blockchain networks and deposit addresses across 10 exchanges](/guides/crypto-networks-api).
 - [Export and summarise crypto transaction history from 10 exchanges](/guides/crypto-transaction-history-api).
 - [Manage Hyperliquid subaccounts, balances, positions, transfers and orders](/guides/hyperliquid-subaccounts-api).
 - [List and compare subaccounts across 10 crypto exchanges](/guides/crypto-subaccounts-api).
