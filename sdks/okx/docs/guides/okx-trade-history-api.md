@@ -114,6 +114,8 @@ Use a read-only API key with strict IP whitelisting. Exporting trade history doe
 
 An order can be executed in several fills. Trade history lists each fill, and the summary command can group those fills by order ID.
 
+The [OKX Order History API guide](/guides/okx-order-history-api) covers open, filled and cancelled orders, including orders that never executed.
+
 ### Can I export OKX trades to CSV?
 
 Yes. Run the history command with `--out` and a filename ending in `.csv`.

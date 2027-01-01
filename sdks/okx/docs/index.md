@@ -54,6 +54,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [OKX Trading Pairs API](/guides/okx-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [OKX Volume API](/guides/okx-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [OKX Trade History API](/guides/okx-trade-history-api) | Export account fills to CSV and JSON, calculate average execution prices and maintain an archive |
+| [OKX Order History API](/guides/okx-order-history-api) | Read open, filled and cancelled orders, check order status and export to CSV or JSON |
 | [OKX Chart API](/guides/okx-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [OKX React API](/guides/okx-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [OKX API in Next.js and React](/guides/okx-nextjs) | Build App Router routes, live React prices and protected account access |

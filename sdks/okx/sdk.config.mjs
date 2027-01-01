@@ -96,6 +96,7 @@ export default {
     { text: 'OKX Account Balance API', link: '/guides/okx-account-balance-api' },
     { text: 'OKX Positions API', link: '/guides/okx-positions-api' },
     { text: 'OKX Trade History API', link: '/guides/okx-trade-history-api' },
+    { text: 'OKX Order History API', link: '/guides/okx-order-history-api' },
     { text: 'OKX Funding Rate API', link: '/guides/okx-funding-rate-api' },
     { text: 'OKX Open Interest API', link: '/guides/okx-open-interest-api' },
     { text: 'OKX historical data API', link: '/guides/okx-historical-data-api' },
