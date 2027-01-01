@@ -280,6 +280,7 @@ export default {
     { text: 'Coinbase Trade History API', link: '/guides/coinbase-trade-history-api' },
     { text: 'Coinbase Funding Rate API', link: '/guides/coinbase-funding-rate-api' },
     { text: 'Order management', link: '/guides/orders' },
+    { text: 'TradingView Coinbase Webhook', link: '/guides/coinbase-tradingview-webhook' },
     { text: 'Coinbase trading bot', link: '/guides/coinbase-trading-bot' },
     { text: 'Private account updates', link: '/guides/private-streams' },
   ],
