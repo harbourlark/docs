@@ -268,3 +268,4 @@ The open-source [crypto-exchange-mcp-server](https://github.com/harbourlark/cryp
 - [AI crypto trading bot](/guides/ai-crypto-trading-bot)
 - [Binance MCP server](https://docs.siebly.com/binance/guides/binance-mcp-server.html)
 - [OKX MCP server](https://docs.siebly.com/okx/guides/okx-mcp-server.html)
+- [Bybit MCP server](https://docs.siebly.com/bybit/guides/bybit-mcp-server.html)
