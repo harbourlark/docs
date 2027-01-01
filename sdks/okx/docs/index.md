@@ -92,6 +92,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Use the OKX Spot API for market data, balances and orders](/guides/okx-spot-api).
 - [Explore OKX futures and perpetual contracts](/guides/okx-futures-api).
 - [Read account balances](/guides/authentication) and [subscribe to private account changes](/guides/private-streams).
+- [Create, secure and check an OKX API key](/guides/api-key).
 - [Place, amend and cancel orders](/guides/orders).
 - [Send WebSocket API requests](/guides/websocket-api).
 - [Configure regional services](/guides/configuration), [prepare for production](/guides/production) or [browse the reference](/reference).

@@ -175,6 +175,7 @@ Check the sCode of each order result as well as catching request errors. An sCod
 ## Where to go next
 
 - [OKX API reference](/reference)
+- [Create, secure and check an OKX API key](/guides/api-key)
 - [OKX SDK overview on Siebly.com](https://siebly.com/sdk/okx/)
 - [OKX JavaScript tutorial on Siebly.io](https://siebly.io/sdk/okx/javascript/tutorial)
 - [Bybit API in Node.js and TypeScript](https://docs.siebly.com/bybit/guides/bybit-api-nodejs.html)

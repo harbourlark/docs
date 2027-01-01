@@ -53,3 +53,5 @@ Load account state at startup, then use the [private account stream](/guides/pri
 [getBalance reference](/api/classes/RestClient#getbalance) · [Order management](/guides/orders)
 
 To collect OKX balances together with balances from other exchanges, see [the crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html).
+
+To create a key and audit its IP whitelist and permissions, follow the [OKX API key guide](/guides/api-key). Restrict every key with a strict IP whitelist and grant only the minimum permissions required.

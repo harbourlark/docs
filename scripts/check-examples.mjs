@@ -44,7 +44,7 @@ if (siblings.length) {
 // SDK's existing configuration.
 const modernFiles = files.filter(
   (file) => (process.env.SDK_ID === 'binance' && ['binance-mcp-server.ts', 'binance-api-key.ts'].includes(path.basename(file))) ||
-    (process.env.SDK_ID === 'okx' && path.basename(file) === 'okx-mcp-server.ts') ||
+    (process.env.SDK_ID === 'okx' && ['okx-mcp-server.ts', 'okx-api-key.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'bybit' && ['bybit-mcp-server.ts', 'bybit-api-key.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'coinbase' && path.basename(file) === 'coinbase-mcp-server.ts') ||
     (process.env.SDK_ID === 'bitget' && path.basename(file) === 'bitget-mcp-server.ts') ||
