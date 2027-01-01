@@ -48,7 +48,7 @@ const modernFiles = files.filter(
     (process.env.SDK_ID === 'bybit' && ['bybit-deposits-withdrawals-api.ts', 'bybit-open-interest-api.ts', 'bybit-nextjs.ts', 'bybit-mcp-server.ts', 'bybit-api-key.ts', 'bybit-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'coinbase' && ['coinbase-options-api.ts', 'coinbase-nextjs.ts', 'coinbase-mcp-server.ts', 'coinbase-api-key.ts', 'coinbase-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'bitget' && ['bitget-mcp-server.ts', 'bitget-api-key.ts', 'bitget-account-balance-api.ts'].includes(path.basename(file))) ||
-    (process.env.SDK_ID === 'kucoin' && ['kucoin-mcp-server.ts', 'kucoin-api-key.ts', 'kucoin-account-balance-api.ts'].includes(path.basename(file))) ||
+    (process.env.SDK_ID === 'kucoin' && ['kucoin-order-history-api.ts', 'kucoin-mcp-server.ts', 'kucoin-api-key.ts', 'kucoin-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'gateio' && ['gateio-mcp-server.ts', 'gateio-api-key.ts', 'gateio-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'kraken' && ['kraken-staking-api.ts', 'kraken-mcp-server.ts', 'kraken-api-key.ts', 'kraken-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'htx' && ['htx-open-interest-api.ts', 'htx-mcp-server.ts', 'htx-api-key.ts'].includes(path.basename(file))),

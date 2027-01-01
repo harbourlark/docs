@@ -117,6 +117,7 @@ export default {
     { text: 'KuCoin Account Balance API', link: '/guides/kucoin-account-balance-api' },
     { text: 'KuCoin Positions API', link: '/guides/kucoin-positions-api' },
     { text: 'KuCoin Trade History API', link: '/guides/kucoin-trade-history-api' },
+    { text: 'KuCoin Order History API', link: '/guides/kucoin-order-history-api' },
     { text: 'KuCoin Funding Rate API', link: '/guides/kucoin-funding-rate-api' },
     { text: 'KuCoin Margin API', link: '/guides/kucoin-margin-api' },
     {
