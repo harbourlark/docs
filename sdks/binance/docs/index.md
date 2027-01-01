@@ -85,6 +85,7 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 | [Binance Volume API](/guides/binance-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [Binance Trade History API](/guides/binance-trade-history-api) | Export account fills to CSV and JSON, calculate average execution prices and maintain an archive |
 | [Binance Chart API](/guides/binance-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
+| [Binance Next.js API](/guides/binance-nextjs) | Serve Spot and USD-M Futures data, stream live React prices and protect account access |
 | [Binance React API](/guides/binance-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [Binance historical data API](/guides/binance-historical-data-api) | Candles and funding rates in SQLite, CSV and JSON |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |

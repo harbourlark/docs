@@ -128,6 +128,7 @@ It refreshes candle snapshots through REST polling every 15 seconds. For event-d
 
 ## Related guides {#related}
 
+- [Binance Next.js API](/guides/binance-nextjs): serve Spot and Futures data through App Router routes.
 - [Binance Chart API](/guides/binance-chart-api): create standalone candlestick charts and export data.
 - [Binance historical data API](/guides/binance-historical-data-api): download and store longer price histories.
 - [Binance WebSocket documentation](/guides/websockets): work with streaming market data.
