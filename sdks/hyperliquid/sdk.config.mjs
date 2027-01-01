@@ -116,6 +116,7 @@ export default {
     { text: 'Historical crypto data API', link: '/guides/historical-crypto-data-api' },
     { text: 'Crypto order book API', link: '/guides/crypto-order-book-api' },
     { text: 'Crypto price API', link: '/guides/crypto-price-api' },
+    { text: 'Bitcoin API for 10 Exchanges', link: '/guides/bitcoin-api' },
     { text: 'Crypto converter API', link: '/guides/crypto-converter-api' },
     { text: 'Stablecoin API', link: '/guides/stablecoin-api' },
     { text: 'Crypto price alerts API', link: '/guides/crypto-price-alerts-api' },
