@@ -39,7 +39,7 @@ if (siblings.length) {
   }
 }
 
-// The Binance, OKX, Bybit, Coinbase, Bitget, KuCoin, Gate.io and Kraken MCP servers are Node.js ES modules. Check them with modern
+// The Binance, OKX, Bybit, Coinbase, Bitget, KuCoin, Gate.io, Kraken and HTX MCP servers are Node.js ES modules. Check them with modern
 // module resolution and strict settings, leaving the other examples on the
 // SDK's existing configuration.
 const modernFiles = files.filter(
@@ -50,7 +50,8 @@ const modernFiles = files.filter(
     (process.env.SDK_ID === 'bitget' && path.basename(file) === 'bitget-mcp-server.ts') ||
     (process.env.SDK_ID === 'kucoin' && path.basename(file) === 'kucoin-mcp-server.ts') ||
     (process.env.SDK_ID === 'gateio' && path.basename(file) === 'gateio-mcp-server.ts') ||
-    (process.env.SDK_ID === 'kraken' && path.basename(file) === 'kraken-mcp-server.ts'),
+    (process.env.SDK_ID === 'kraken' && path.basename(file) === 'kraken-mcp-server.ts') ||
+    (process.env.SDK_ID === 'htx' && path.basename(file) === 'htx-mcp-server.ts'),
 );
 const legacyFiles = files.filter((file) => !modernFiles.includes(file));
 const options = {
@@ -82,7 +83,7 @@ if (modernFiles.length) {
     module: ts.ModuleKind.ESNext,
     moduleResolution: ts.ModuleResolutionKind.Bundler,
     // The MCP SDK declarations use DOM types, which some SDK configurations do not load.
-    ...(['coinbase', 'bitget', 'kucoin', 'gateio', 'kraken'].includes(process.env.SDK_ID)
+    ...(['coinbase', 'bitget', 'kucoin', 'gateio', 'kraken', 'htx'].includes(process.env.SDK_ID)
       ? { lib: [...(options.lib || ['lib.esnext.d.ts']), 'lib.dom.d.ts'] }
       : {}),
   });

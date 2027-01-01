@@ -253,6 +253,8 @@ For a Gate.io-only server covering Spot, perpetual and delivery futures, options
 
 For a Kraken-only server covering Spot, perpetual and dated futures, and optional read-only account data, see the [Kraken MCP server guide](https://docs.siebly.com/kraken/guides/kraken-mcp-server.html).
 
+For an HTX-only server covering Spot, USDT-margined perpetual and dated futures, and optional read-only account data, see the [HTX MCP server guide](https://docs.siebly.com/htx/guides/htx-mcp-server.html).
+
 ## API keys, AI agents and safety
 
 Keep the MCP server read-only by default. Public order books and quotes need no API key, so an agent can compare markets without credentials.

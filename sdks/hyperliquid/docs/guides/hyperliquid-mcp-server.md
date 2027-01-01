@@ -274,3 +274,4 @@ The open-source [crypto-exchange-mcp-server](https://github.com/harbourlark/cryp
 - [KuCoin MCP server](https://docs.siebly.com/kucoin/guides/kucoin-mcp-server.html)
 - [Gate.io MCP server](https://docs.siebly.com/gateio/guides/gateio-mcp-server.html)
 - [Kraken MCP server](https://docs.siebly.com/kraken/guides/kraken-mcp-server.html)
+- [HTX MCP server](https://docs.siebly.com/htx/guides/htx-mcp-server.html)
