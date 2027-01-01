@@ -124,6 +124,7 @@ export default {
     { text: 'Bitget Technical Indicators API', link: '/guides/bitget-technical-indicators-api' },
     { text: 'Bitget Chart API', link: '/guides/bitget-chart-api' },
     { text: 'Bitget React API', link: '/guides/bitget-react' },
+    { text: 'Bitget API key', link: '/guides/api-key' },
     { text: 'Bitget MCP server', link: '/guides/bitget-mcp-server' },
     { text: 'Bitget trading bot', link: '/guides/bitget-trading-bot' },
     { text: 'UTA order management', link: '/guides/orders' },

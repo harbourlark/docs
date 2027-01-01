@@ -49,3 +49,5 @@ For the other private examples, replace `account-state.ts` in the compile comman
 Load account state at startup, then use the [private account stream](/guides/private-streams) to keep it current. Use REST again for explicit lookups or recovery after a gap. Keep account data out of public logs.
 
 To collect Bitget balances together with balances from other exchanges, see [the crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html).
+
+To create a key and audit its permissions and IP whitelist, follow the [Bitget API key guide](/guides/api-key). Restrict every key with a strict IP whitelist and grant only the minimum permissions required.

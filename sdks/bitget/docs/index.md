@@ -89,6 +89,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Use the Bitget Spot API for market data, balances and orders](/guides/bitget-spot-api).
 - [Read and trade Bitget futures, leverage tiers and funding](/guides/bitget-futures-api).
 - [Read UTA or Classic account balances](/guides/authentication) and [subscribe to private updates](/guides/private-streams).
+- [Create, secure and check a Bitget API key](/guides/api-key).
 - [Place, amend and cancel a UTA Spot order](/guides/orders).
 - [Send UTA WebSocket API commands](/guides/websocket-api).
 - Choose a [runtime setup](/compatibility), including [Cloudflare Workers](/environments/cloudflare-workers), or browse the [API reference](/reference).

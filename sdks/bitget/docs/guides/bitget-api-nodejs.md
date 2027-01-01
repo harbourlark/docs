@@ -180,6 +180,7 @@ A returned order ID means Bitget accepted the order. Query getOrderInfo() or fol
 ## Where to go next
 
 - [Bitget API reference](/reference)
+- [Create, secure and check a Bitget API key](/guides/api-key)
 - [Bitget SDK overview on Siebly.com](https://siebly.com/sdk/bitget/)
 - [Bitget JavaScript tutorial on Siebly.io](https://siebly.io/sdk/bitget/javascript/tutorial)
 - [Coinbase API in Node.js and TypeScript](https://docs.siebly.com/coinbase/guides/coinbase-api-nodejs.html)

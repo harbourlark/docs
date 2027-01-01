@@ -47,7 +47,7 @@ const modernFiles = files.filter(
     (process.env.SDK_ID === 'okx' && ['okx-mcp-server.ts', 'okx-api-key.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'bybit' && ['bybit-mcp-server.ts', 'bybit-api-key.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'coinbase' && ['coinbase-mcp-server.ts', 'coinbase-api-key.ts'].includes(path.basename(file))) ||
-    (process.env.SDK_ID === 'bitget' && path.basename(file) === 'bitget-mcp-server.ts') ||
+    (process.env.SDK_ID === 'bitget' && ['bitget-mcp-server.ts', 'bitget-api-key.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'kucoin' && path.basename(file) === 'kucoin-mcp-server.ts') ||
     (process.env.SDK_ID === 'gateio' && path.basename(file) === 'gateio-mcp-server.ts') ||
     (process.env.SDK_ID === 'kraken' && path.basename(file) === 'kraken-mcp-server.ts') ||
