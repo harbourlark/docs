@@ -51,3 +51,5 @@ For other private examples, replace `account-state.ts` in the compile command wi
 Load initial account state through REST, then use [private updates](/guides/private-streams) to keep it current. Keep balances and raw authenticated errors out of shared logs.
 
 To collect Gate.io balances together with balances from other exchanges, see [the crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html).
+
+To create a key and audit its permissions and IP whitelist, follow the [Gate.io API key guide](/guides/api-key). Restrict every key with a strict IP whitelist and grant only the minimum permissions required.

@@ -179,6 +179,7 @@ An order response does not by itself mean the order filled. Read the order with 
 ## Where to go next
 
 - [Gate.io API reference](/reference)
+- [Create, secure and check a Gate.io API key](/guides/api-key)
 - [Gate.io SDK overview on Siebly.com](https://siebly.com/sdk/gateio/)
 - [Gate.io JavaScript tutorial on Siebly.io](https://siebly.io/sdk/gate/javascript/tutorial)
 - [KuCoin API in Node.js and TypeScript](https://docs.siebly.com/kucoin/guides/kucoin-api-nodejs.html)
