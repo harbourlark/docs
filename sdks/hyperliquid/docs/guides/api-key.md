@@ -225,3 +225,4 @@ Verify a Testnet API wallet approval and run an optional test order with the [Hy
 - [Place and cancel Hyperliquid orders](https://docs.siebly.com/hyperliquid/guides/orders.html)
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [All 10 Siebly exchange SDKs](https://siebly.io/)
+- [Hyperliquid Account Permissions API](/guides/hyperliquid-account-permissions-api): audit API wallets, signers and approved builders without a private key.
