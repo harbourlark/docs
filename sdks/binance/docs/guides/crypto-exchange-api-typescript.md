@@ -298,6 +298,7 @@ Configure the test environment on every REST and WebSocket client you create. A 
 | [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html) | Authenticated alerts converted to exchange orders |
 | [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html) | Language model tools with order limits |
 | [Use crypto exchange data in an MCP server](https://docs.siebly.com/hyperliquid/guides/mcp-server.html) | Read-only market data tools for AI agents |
+| [Connect AI agents with a Hyperliquid MCP server](https://docs.siebly.com/hyperliquid/guides/hyperliquid-mcp-server.html) | Set up Claude, Cursor or Codex, or build a custom Hyperliquid MCP server |
 
 ## Frequently asked questions
 

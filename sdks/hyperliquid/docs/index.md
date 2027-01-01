@@ -288,6 +288,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Connect TradingView webhooks to crypto exchanges](/guides/tradingview-webhook) | Authenticated alerts converted to exchange orders |
 | [Build an AI crypto trading bot](/guides/ai-crypto-trading-bot) | Language model tools with order limits |
 | [Use crypto exchange data in an MCP server](/guides/mcp-server) | Read-only market data tools for AI agents |
+| [Connect AI agents with a Hyperliquid MCP server](/guides/hyperliquid-mcp-server) | Set up Claude, Cursor or Codex, or build a custom Hyperliquid MCP server |
 
 ## Next steps
 

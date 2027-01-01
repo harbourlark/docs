@@ -29,7 +29,7 @@ npx -y crypto-exchange-mcp-server
 
 It reads public market data from the 10 exchanges through the Siebly SDKs. Its tools include `list_exchanges`, `get_cross_exchange_quotes`, `compare_orderbook_depth`, `get_hyperliquid_perps`, `get_orderbook`, `get_klines`, `get_funding_rates`, `get_open_interest` and an opt-in dry run, `preview_testnet_order`.
 
-For a Hyperliquid-only server, see [hyperliquid-api-mcp](https://github.com/harbourlark/hyperliquid-api-mcp).
+For a Hyperliquid-only server, see [hyperliquid-api-mcp](https://github.com/harbourlark/hyperliquid-api-mcp) and the [Hyperliquid MCP server guide](/guides/hyperliquid-mcp-server).
 
 Claude Desktop configuration (`claude_desktop_config.json`):
 

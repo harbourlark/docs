@@ -129,6 +129,7 @@ export default {
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
     { text: 'AI crypto trading bot', link: '/guides/ai-crypto-trading-bot' },
     { text: 'MCP servers and AI agents', link: '/guides/mcp-server' },
+    { text: 'Hyperliquid MCP server', link: '/guides/hyperliquid-mcp-server' },
   ],
   website: 'https://siebly.io/sdk/hyperliquid/javascript',
   tutorial: 'https://siebly.io/sdk/hyperliquid/javascript/tutorial',
