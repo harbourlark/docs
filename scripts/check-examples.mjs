@@ -1,6 +1,6 @@
 import ts from 'typescript';
 import path from 'node:path';
-import { accessSync, readdirSync, readFileSync } from 'node:fs';
+import { accessSync, readdirSync, readFileSync, realpathSync } from 'node:fs';
 import { catalogue, context, root } from './context.mjs';
 import { publishedPackage } from './releases.mjs';
 import { compilerConfig } from './compiler.mjs';
@@ -60,17 +60,33 @@ const options = {
   typeRoots: [path.join(sdkRoot, 'node_modules/@types')],
 };
 const diagnostics = [];
-if (legacyFiles.length) {
-  diagnostics.push(...ts.getPreEmitDiagnostics(ts.createProgram(legacyFiles, options)));
+if (legacyFiles.length || modernFiles.length) {
+  // Check the SDK itself with its original compiler settings.
+  const roots = modernFiles.length
+    ? [...legacyFiles, path.join(sdkRoot, sdk.entryPoint)]
+    : legacyFiles;
+  diagnostics.push(...ts.getPreEmitDiagnostics(ts.createProgram(roots, options)));
 }
 if (modernFiles.length) {
-  diagnostics.push(...ts.getPreEmitDiagnostics(ts.createProgram(modernFiles, {
+  const modernProgram = ts.createProgram(modernFiles, {
     ...options,
     strict: true,
     target: ts.ScriptTarget.ES2022,
     module: ts.ModuleKind.ESNext,
     moduleResolution: ts.ModuleResolutionKind.Bundler,
-  })));
+  });
+  // The Binance SDK does not use strict property initialisation or strict
+  // catch types internally. Its public types still apply to the strict example.
+  const sourceRoot = realpathSync(sdkRoot);
+  const withinSdk = (file) => {
+    const relative = path.relative(sourceRoot, realpathSync(file));
+    return relative !== '' && relative !== '..' && !relative.startsWith('..' + path.sep) && !path.isAbsolute(relative);
+  };
+  diagnostics.push(...ts.getPreEmitDiagnostics(modernProgram).filter((diagnostic) => {
+    if (!diagnostic.file) return true;
+    const file = diagnostic.file.fileName;
+    return !withinSdk(file) || file.split(path.sep).includes('node_modules');
+  }));
 }
 if (diagnostics.length) {
   throw new Error(ts.formatDiagnosticsWithColorAndContext(diagnostics, {
