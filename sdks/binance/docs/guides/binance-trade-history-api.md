@@ -121,3 +121,4 @@ Yes. Run the history command with `--out` and a filename ending in `.csv`.
 - [Binance historical data API](/guides/binance-historical-data-api): download public market history.
 - [Crypto trade history API for 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-trade-history-api.html): combine account fills from several exchanges.
 - [Hyperliquid trade history API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-trade-history-api.html): read public Hyperliquid account fills.
+- [Binance Deposits and Withdrawals API](/guides/binance-deposits-withdrawals-api): get deposit addresses and track transfers into and out of Binance.

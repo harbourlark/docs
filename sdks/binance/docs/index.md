@@ -84,6 +84,7 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 | [Binance Trading Pairs API](/guides/binance-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Binance Volume API](/guides/binance-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [Binance Trade History API](/guides/binance-trade-history-api) | Export account fills to CSV and JSON, calculate average execution prices and maintain an archive |
+| [Binance Deposits and Withdrawals API](/guides/binance-deposits-withdrawals-api) | Check networks and deposit addresses, export transfer history and monitor pending transfers |
 | [Binance Chart API](/guides/binance-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [Binance Next.js API](/guides/binance-nextjs) | Serve Spot and USD-M Futures data, stream live React prices and protect account access |
 | [Binance React API](/guides/binance-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
