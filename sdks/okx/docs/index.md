@@ -56,6 +56,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [OKX Trade History API](/guides/okx-trade-history-api) | Export account fills to CSV and JSON, calculate average execution prices and maintain an archive |
 | [OKX Chart API](/guides/okx-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [OKX React API](/guides/okx-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
+| [OKX API in Next.js and React](/guides/okx-nextjs) | Build App Router routes, live React prices and protected account access |
 | [OKX Funding Rate API](/guides/okx-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [OKX Account Balance API](/guides/okx-account-balance-api) | Read and value account balances, export CSV and compare snapshots |
 | [OKX Positions API](/guides/okx-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |

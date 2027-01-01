@@ -102,6 +102,7 @@ export default {
     { text: 'OKX Technical Indicators API', link: '/guides/okx-technical-indicators-api' },
     { text: 'OKX Chart API', link: '/guides/okx-chart-api' },
     { text: 'OKX React API', link: '/guides/okx-react' },
+    { text: 'OKX API in Next.js and React', link: '/guides/okx-nextjs' },
     { text: 'OKX API key', link: '/guides/api-key' },
     { text: 'OKX MCP server', link: '/guides/okx-mcp-server' },
     { text: 'OKX Candlestick Patterns API', link: '/guides/okx-candlestick-patterns-api' },
