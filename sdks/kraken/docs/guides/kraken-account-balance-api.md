@@ -137,6 +137,10 @@ The calculated total multiplies cash balances by the last Kraken USD Spot price.
 
 <<< @/../examples/kraken-account-balance-api.ts
 
+## Kraken staking and Earn {#kraken-staking-api}
+
+To read staking allocations, unbonding amounts and rewards, see the [Kraken Staking API guide](/guides/kraken-staking-api).
+
 ## Related guides {#related}
 
 - [Kraken Positions API](/guides/kraken-positions-api)

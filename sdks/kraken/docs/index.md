@@ -62,6 +62,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Kraken React API](/guides/kraken-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [Kraken Funding Rate API](/guides/kraken-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
 | [Kraken Account Balance API](/guides/kraken-account-balance-api) | Read Spot, staked and Futures balances, value assets in USD and compare snapshots |
+| [Kraken Staking API](/guides/kraken-staking-api) | Read Earn strategies, staking allocations and rewards, and preview staking and unstaking |
 | [Kraken Positions API](/guides/kraken-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
