@@ -193,3 +193,7 @@ Yes. The API groups exchanges by quote currency and returns the median midpoint,
 - [Hyperliquid API market data](https://docs.siebly.com/hyperliquid/guides/market-data.html): read Hyperliquid data directly with its SDK.
 - [Siebly crypto exchange SDKs](https://siebly.com/): find the SDK for each exchange.
 - [Siebly Hyperliquid SDK](https://siebly.io/sdk/hyperliquid/javascript): get started with the Hyperliquid JavaScript SDK.
+
+## Crypto basis for 10 exchanges {#crypto-basis-api}
+
+To compare Spot and perpetual futures prices on Hyperliquid and nine other exchanges, see the [crypto basis API guide](/guides/crypto-basis-api).

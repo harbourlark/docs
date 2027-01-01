@@ -205,3 +205,7 @@ Browse [all cross-exchange guides by task](https://docs.siebly.com/binance/guide
 | Coinbase | [Coinbase TypeScript SDK](https://docs.siebly.com/coinbase/) | [Coinbase API in Node.js](https://docs.siebly.com/coinbase/guides/coinbase-api-nodejs.html) |
 | Kraken | [Kraken TypeScript SDK](https://docs.siebly.com/kraken/) | [Kraken API in Node.js](https://docs.siebly.com/kraken/guides/kraken-api-nodejs.html) |
 | HTX | [HTX TypeScript SDK](https://docs.siebly.com/htx/) | [HTX API in Node.js](https://docs.siebly.com/htx/guides/htx-api-nodejs.html) |
+
+## Crypto basis for 10 exchanges {#crypto-basis-api}
+
+To compare Spot and perpetual futures prices on Hyperliquid and nine other exchanges, see the [crypto basis API guide](/guides/crypto-basis-api).
