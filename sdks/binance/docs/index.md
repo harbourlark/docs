@@ -95,6 +95,7 @@ The [crypto exchange API guide in TypeScript](/guides/crypto-exchange-api-typesc
 | Guide | What the examples cover |
 | --- | --- |
 | [Read crypto portfolio balances](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html) | Account balances and portfolio value |
+| [Binance Account Balance API](/guides/binance-account-balance-api) | Read and value Spot, Funding, Margin and Futures balances, export CSV and compare snapshots |
 | [Binance Positions API](/guides/binance-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Place, check and cancel crypto orders](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html) | Limit, post-only and market orders with exchange-specific rounding |
 

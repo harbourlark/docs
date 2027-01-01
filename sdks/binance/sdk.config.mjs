@@ -379,6 +379,7 @@ export default {
       "text": "Futures API",
       "link": "/guides/futures-api"
     },
+    { text: 'Binance Account Balance API', link: '/guides/binance-account-balance-api' },
     { text: 'Binance Positions API', link: '/guides/binance-positions-api' },
     { text: 'Binance Trade History API', link: '/guides/binance-trade-history-api' },
     {

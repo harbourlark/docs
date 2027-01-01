@@ -109,6 +109,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 
 ## Related guides {#related}
 
+- [Binance Account Balance API](/guides/binance-account-balance-api)
 - [Binance Futures API](/guides/futures-api)
 - [Binance Funding Rate API](/guides/binance-funding-rate-api)
 - [Binance authentication](/guides/authentication)
