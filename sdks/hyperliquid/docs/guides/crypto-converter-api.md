@@ -167,6 +167,7 @@ It supports USD, USDT and USDC, each treated as a reference value of 1. It does 
 ## Related guides {#related}
 
 - [Crypto price API](/guides/crypto-price-api): get current prices from ten exchanges.
+- [Stablecoin API](/guides/stablecoin-api): read stablecoin prices in USD and monitor deviations from the dollar peg.
 - [Historical crypto data API](/guides/historical-crypto-data-api): download candles for a date range.
 - [Crypto trading pairs API](/guides/crypto-trading-pairs-api): find the symbols used by each exchange.
 - [Crypto arbitrage API](/guides/crypto-arbitrage-api): estimate execution prices from order book depth.

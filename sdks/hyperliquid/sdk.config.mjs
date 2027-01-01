@@ -110,6 +110,7 @@ export default {
     { text: 'Crypto order book API', link: '/guides/crypto-order-book-api' },
     { text: 'Crypto price API', link: '/guides/crypto-price-api' },
     { text: 'Crypto converter API', link: '/guides/crypto-converter-api' },
+    { text: 'Stablecoin API', link: '/guides/stablecoin-api' },
     { text: 'Crypto price alerts API', link: '/guides/crypto-price-alerts-api' },
     { text: 'Crypto price widget API', link: '/guides/crypto-price-widget-api' },
     { text: 'Google Sheets and Excel crypto API', link: '/guides/crypto-google-sheets-excel' },

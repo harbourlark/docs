@@ -216,6 +216,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [List crypto trading pairs and map symbols](/guides/crypto-trading-pairs-api) | Find listed markets, read tick sizes and detect listings and delistings |
 | [Get Bitcoin and crypto prices](/guides/crypto-price-api) | Current prices, 24-hour changes and trading volume |
 | [Convert between cryptocurrencies](/guides/crypto-converter-api) | Current and historical cryptocurrency conversion across 10 exchanges |
+| [Monitor stablecoin prices](/guides/stablecoin-api) | USD prices and depeg alerts for stablecoins across 10 exchanges |
 | [Monitor crypto price alerts](/guides/crypto-price-alerts-api) | Threshold, percentage movement and cross-exchange alerts with webhooks |
 | [Build an embeddable crypto price widget](/guides/crypto-price-widget-api) | Live website iframes, SVG images and JSON price data across 10 exchanges |
 | [Export crypto prices to Google Sheets and Excel](/guides/crypto-google-sheets-excel) | Current and historical prices, holding values and automatic spreadsheet updates across 10 exchanges |
