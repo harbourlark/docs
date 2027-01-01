@@ -236,6 +236,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Crypto whale tracker API](/guides/crypto-whale-tracker-api) | Detect large trades and order book walls across 10 exchanges and identify Hyperliquid taker wallets |
 | [Crypto database API](/guides/crypto-database-api) | Store prices and volume from 10 exchanges in SQLite, query saved snapshots and serve a crypto database API |
 | [Crypto watchlist API](/guides/crypto-watchlist-api) | Save multiple crypto watchlists, track changes across 10 exchanges and monitor price targets |
+| [Crypto ticker API](/guides/crypto-ticker-api) | Get normalised prices, bid and ask spreads and 24-hour volume across 10 exchanges through REST and live streams |
 | [Build a crypto market heatmap](/guides/crypto-heatmap-api) | Market treemap sized by trading volume and coloured by price change across 10 exchanges |
 | [Measure crypto market sentiment](/guides/crypto-market-sentiment-api) | Sentiment scores across 10 exchanges and Hyperliquid funding |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |
