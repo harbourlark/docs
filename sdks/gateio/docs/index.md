@@ -60,6 +60,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Gate.io Chart API](/guides/gateio-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [Gate.io React API](/guides/gateio-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [Gate.io Funding Rate API](/guides/gateio-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [Gate.io Account Balance API](/guides/gateio-account-balance-api) | Read Spot, margin, Futures and unified balances, value assets in USDT and compare snapshots |
 | [Gate.io Positions API](/guides/gateio-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |

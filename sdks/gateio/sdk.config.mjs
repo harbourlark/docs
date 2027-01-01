@@ -83,6 +83,7 @@ export default {
     { text: 'Gate.io API key', link: '/guides/api-key' },
     { text: 'Gate.io MCP server', link: '/guides/gateio-mcp-server' },
     { text: 'Gate.io Futures API', link: '/guides/gateio-futures-api' },
+    { text: 'Gate.io Account Balance API', link: '/guides/gateio-account-balance-api' },
     { text: 'Gate.io Positions API', link: '/guides/gateio-positions-api' },
     { text: 'Gate.io Trade History API', link: '/guides/gateio-trade-history-api' },
     { text: 'Gate.io Funding Rate API', link: '/guides/gateio-funding-rate-api' },

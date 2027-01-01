@@ -109,6 +109,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 
 ## Related guides {#related}
 
+- [Gate.io Account Balance API](/guides/gateio-account-balance-api)
 - [Gate.io Futures API](/guides/gateio-futures-api)
 - [Gate.io Funding Rate API](/guides/gateio-funding-rate-api)
 - [Gate.io authentication](/guides/authentication)
