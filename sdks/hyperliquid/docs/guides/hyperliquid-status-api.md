@@ -123,3 +123,5 @@ The result is down when every request fails. It is degraded when at least one re
 - [Hyperliquid troubleshooting](/guides/troubleshooting)
 - [Siebly crypto exchange SDKs](https://siebly.com/)
 - [Crypto exchange status API](/guides/crypto-exchange-status-api): monitor Hyperliquid and nine other exchanges together.
+
+See [Hyperliquid API with Prometheus and Grafana](/guides/hyperliquid-prometheus-grafana) to chart market prices, funding rates, open interest and order book spreads.
