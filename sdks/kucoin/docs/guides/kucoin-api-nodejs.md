@@ -186,6 +186,7 @@ A returned order ID means KuCoin accepted the order. Query getHFOrderDetailsByCl
 ## Where to go next
 
 - [KuCoin API reference](/reference)
+- [Create, secure and check a KuCoin API key](/guides/api-key)
 - [KuCoin SDK overview on Siebly.com](https://siebly.com/sdk/kucoin/)
 - [KuCoin JavaScript tutorial on Siebly.io](https://siebly.io/sdk/kucoin/javascript/tutorial)
 - [Coinbase API in Node.js and TypeScript](https://docs.siebly.com/coinbase/guides/coinbase-api-nodejs.html)

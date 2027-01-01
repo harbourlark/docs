@@ -87,6 +87,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read market data](/guides/market-data) or [stream tickers](/guides/websockets).
 - [Discover KuCoin trading pairs, currency networks and new listings](/guides/kucoin-trading-pairs-api).
 - [Read account balances](/guides/authentication) and [subscribe to private updates](/guides/private-streams).
+- [Create, secure and check a KuCoin API key](/guides/api-key).
 - [Place, amend and cancel Spot orders](/guides/orders).
 - [Use the KuCoin Spot API for market data, balances and orders](/guides/kucoin-spot-api).
 - [Read KuCoin futures contracts and manage futures orders and positions](/guides/kucoin-futures-api).
