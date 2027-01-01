@@ -324,6 +324,7 @@ export default {
     { text: 'Bybit Technical Indicators API', link: '/guides/bybit-technical-indicators-api' },
     { text: 'Bybit Chart API', link: '/guides/bybit-chart-api' },
     { text: 'Bybit React API', link: '/guides/bybit-react' },
+    { text: 'Bybit API in Next.js and React', link: '/guides/bybit-nextjs' },
     { text: 'Bybit API key', link: '/guides/api-key' },
     { text: 'Bybit MCP server', link: '/guides/bybit-mcp-server' },
     { text: 'Bybit Candlestick Patterns API', link: '/guides/bybit-candlestick-patterns-api' },

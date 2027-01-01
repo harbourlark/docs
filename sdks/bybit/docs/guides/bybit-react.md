@@ -133,3 +133,4 @@ It refreshes candle snapshots through REST polling every 15 seconds. For event-d
 - [Bybit WebSocket documentation](/guides/websockets): work with streaming market data.
 - [Siebly documentation](https://docs.siebly.com/): browse guides for all supported exchanges.
 - [Siebly exchange SDKs](https://siebly.com/): use TypeScript SDKs for ten crypto exchanges.
+- [Bybit API in Next.js and React](/guides/bybit-nextjs): add server routes and live prices to a Next.js application.

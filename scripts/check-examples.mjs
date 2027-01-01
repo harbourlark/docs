@@ -45,7 +45,7 @@ if (siblings.length) {
 const modernFiles = files.filter(
   (file) => (process.env.SDK_ID === 'binance' && ['binance-mcp-server.ts', 'binance-api-key.ts', 'binance-tradingview-webhook.ts', 'binance-account-balance-api.ts', 'binance-nextjs.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'okx' && ['okx-mcp-server.ts', 'okx-api-key.ts', 'okx-account-balance-api.ts'].includes(path.basename(file))) ||
-    (process.env.SDK_ID === 'bybit' && ['bybit-mcp-server.ts', 'bybit-api-key.ts', 'bybit-account-balance-api.ts'].includes(path.basename(file))) ||
+    (process.env.SDK_ID === 'bybit' && ['bybit-nextjs.ts', 'bybit-mcp-server.ts', 'bybit-api-key.ts', 'bybit-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'coinbase' && ['coinbase-mcp-server.ts', 'coinbase-api-key.ts', 'coinbase-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'bitget' && ['bitget-mcp-server.ts', 'bitget-api-key.ts', 'bitget-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'kucoin' && ['kucoin-mcp-server.ts', 'kucoin-api-key.ts', 'kucoin-account-balance-api.ts'].includes(path.basename(file))) ||
