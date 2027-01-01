@@ -39,7 +39,14 @@ if (siblings.length) {
   }
 }
 
-const program = ts.createProgram(files, {
+// The Binance MCP server is a Node.js ES module. Check it with modern module
+// resolution and strict settings, leaving the other Binance examples on the
+// SDK's existing configuration.
+const modernFiles = files.filter(
+  (file) => process.env.SDK_ID === 'binance' && path.basename(file) === 'binance-mcp-server.ts',
+);
+const legacyFiles = files.filter((file) => !modernFiles.includes(file));
+const options = {
   ...parsed.options,
   ignoreDeprecations: '6.0',
   ...(examples.some((file) => file.endsWith('.mjs')) ? { allowJs: true } : {}),
@@ -51,8 +58,20 @@ const program = ts.createProgram(files, {
       [name, [path.join(sdkRoot, 'node_modules', name)]])),
   },
   typeRoots: [path.join(sdkRoot, 'node_modules/@types')],
-});
-const diagnostics = ts.getPreEmitDiagnostics(program);
+};
+const diagnostics = [];
+if (legacyFiles.length) {
+  diagnostics.push(...ts.getPreEmitDiagnostics(ts.createProgram(legacyFiles, options)));
+}
+if (modernFiles.length) {
+  diagnostics.push(...ts.getPreEmitDiagnostics(ts.createProgram(modernFiles, {
+    ...options,
+    strict: true,
+    target: ts.ScriptTarget.ES2022,
+    module: ts.ModuleKind.ESNext,
+    moduleResolution: ts.ModuleResolutionKind.Bundler,
+  })));
+}
 if (diagnostics.length) {
   throw new Error(ts.formatDiagnosticsWithColorAndContext(diagnostics, {
     getCurrentDirectory: () => content, getCanonicalFileName: (file) => file, getNewLine: () => '\n',

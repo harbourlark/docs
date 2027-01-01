@@ -184,4 +184,5 @@ Use WebsocketClient to subscribe to market streams. It reconnects after unexpect
 - [Build a crypto trading bot for 10 exchanges](/guides/crypto-trading-bot-typescript)
 - [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html)
 - [Use crypto exchange data in an MCP server](https://docs.siebly.com/hyperliquid/guides/mcp-server.html)
+- [Build a Binance MCP server](/guides/binance-mcp-server)
 - [Build a crypto Discord bot for 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-discord-bot.html)

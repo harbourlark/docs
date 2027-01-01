@@ -266,3 +266,4 @@ The open-source [crypto-exchange-mcp-server](https://github.com/harbourlark/cryp
 - [Hyperliquid funding rate API](/guides/hyperliquid-funding-rate-api)
 - [Claude Code crypto trading bot](/guides/claude-code-crypto-trading-bot)
 - [AI crypto trading bot](/guides/ai-crypto-trading-bot)
+- [Binance MCP server](https://docs.siebly.com/binance/guides/binance-mcp-server.html)
