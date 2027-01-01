@@ -328,6 +328,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [List and compare subaccounts across 10 crypto exchanges](/guides/crypto-subaccounts-api).
 - [Stream, summarise and export crypto liquidations across exchanges](/guides/crypto-liquidations-api).
 - [Calculate Hyperliquid margin and set cross or isolated leverage](/guides/hyperliquid-margin-api).
+- [Read and change crypto leverage and margin across 10 exchanges](/guides/crypto-margin-api).
 - [Place, cancel and track Hyperliquid TWAP orders](/guides/hyperliquid-twap-api).
 - [Read Hyperliquid lending reserves, interest rates and wallet borrowing data](/guides/hyperliquid-lending-api).
 - [Use the Hyperliquid perpetuals API for futures markets, funding and positions](/guides/hyperliquid-perpetuals-api).

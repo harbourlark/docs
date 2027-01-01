@@ -30,6 +30,7 @@ export default {
     { text: 'Crypto Subaccounts API', link: '/guides/crypto-subaccounts-api' },
     { text: 'Crypto Liquidations API', link: '/guides/crypto-liquidations-api' },
     { text: 'Hyperliquid Margin and Leverage API', link: '/guides/hyperliquid-margin-api' },
+    { text: 'Crypto Leverage and Margin API', link: '/guides/crypto-margin-api' },
     { text: 'Hyperliquid Trailing Stop API', link: '/guides/hyperliquid-trailing-stop-api' },
     { text: 'Hyperliquid TWAP API', link: '/guides/hyperliquid-twap-api' },
     { text: 'Hyperliquid lending API', link: '/guides/hyperliquid-lending-api' },
