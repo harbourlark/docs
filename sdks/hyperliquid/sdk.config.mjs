@@ -44,6 +44,7 @@ export default {
     { text: 'Hyperliquid chart API', link: '/guides/hyperliquid-chart-api' },
     { text: 'Hyperliquid React API', link: '/guides/hyperliquid-react' },
     { text: 'Hyperliquid Vue API', link: '/guides/hyperliquid-vue' },
+    { text: 'Hyperliquid Svelte API', link: '/guides/hyperliquid-svelte' },
     { text: 'Hyperliquid Technical Indicators API', link: '/guides/hyperliquid-technical-indicators-api' },
     { text: 'Hyperliquid Volatility API', link: '/guides/hyperliquid-volatility-api' },
     { text: 'Hyperliquid Candlestick Patterns API', link: '/guides/hyperliquid-candlestick-patterns-api' },

@@ -248,6 +248,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Hyperliquid chart API](/guides/hyperliquid-chart-api) | Live candlestick charts with volume and technical indicators |
 | [Hyperliquid React API](/guides/hyperliquid-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [Hyperliquid Vue API](/guides/hyperliquid-vue) | Build a Vue 3 dashboard with live prices from 10 exchanges |
+| [Hyperliquid Svelte API](/guides/hyperliquid-svelte) | Build a Svelte 5 app for crypto market movers and market breadth |
 | [Hyperliquid Trade History API](/guides/hyperliquid-trade-history-api) | Export account fills, group them by order, calculate average execution prices and keep a local archive |
 | [Hyperliquid Price Alerts API](/guides/hyperliquid-price-alerts-api) | Monitor price thresholds and percentage movements, save alerts and send webhooks |
 | [Hyperliquid Close Position API](/guides/hyperliquid-close-position-api) | Preview and submit full or partial closes with reduce-only market and limit orders |

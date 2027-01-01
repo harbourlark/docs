@@ -157,6 +157,7 @@ The dashboard calculates differences only between prices quoted in the same curr
 - [Hyperliquid API quickstart](/getting-started)
 - [Hyperliquid WebSocket API](/guides/websockets)
 - [Crypto price API](/guides/crypto-price-api)
+- [Hyperliquid Svelte API](/guides/hyperliquid-svelte)
 - [Hyperliquid React API](/guides/hyperliquid-react)
 - [Hyperliquid Next.js API](/guides/hyperliquid-nextjs)
 - [Hyperliquid JavaScript SDK on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript)
