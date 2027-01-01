@@ -258,6 +258,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Hyperliquid Multisig API](/guides/hyperliquid-multisig-api) | Multisig signers, approval thresholds, API wallet audits and change monitoring |
 | [Hyperliquid Status API](/guides/hyperliquid-status-api) | API availability, latency, clock offset, market data freshness and Prometheus metrics |
 | [Hyperliquid Prometheus and Grafana](/guides/hyperliquid-prometheus-grafana) | Export perpetual, HIP-3, Spot and order book metrics and create monitoring dashboards |
+| [Hyperliquid Account Balance API](/guides/hyperliquid-account-balance-api) | Read Spot, perpetual, HIP-3 and subaccount balances, value tokens, export CSV and compare snapshots |
 | [Check crypto exchange API status](/guides/crypto-exchange-status-api) | Availability, maintenance, latency and server time across 10 exchanges |
 | [Hyperliquid Trading Pairs API](/guides/hyperliquid-pairs-api) | Search trading pairs, resolve asset IDs, round prices and sizes, and detect listings and delistings |
 | [Hyperliquid Oracle API](/guides/hyperliquid-oracle-api) | Oracle, mark and mid prices, deviations, premium history and live WebSocket updates |

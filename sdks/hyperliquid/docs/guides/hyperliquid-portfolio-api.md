@@ -92,6 +92,7 @@ Yes. Add `--testnet` and use an account address on Testnet. Mainnet and Testnet 
 
 ## Related Hyperliquid portfolio guides {#related}
 
+- [Hyperliquid Account Balance API](/guides/hyperliquid-account-balance-api)
 - [Hyperliquid wallet API](/guides/hyperliquid-wallet-api)
 - [Hyperliquid positions API](/guides/hyperliquid-positions-api)
 - [Hyperliquid subaccounts API](/guides/hyperliquid-subaccounts-api)
