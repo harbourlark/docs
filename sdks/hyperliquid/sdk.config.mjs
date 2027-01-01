@@ -99,6 +99,7 @@ export default {
     { text: 'Hyperliquid market making bot', link: '/guides/hyperliquid-market-making-bot' },
     { text: 'Hyperliquid Spot rebalancing bot', link: '/guides/hyperliquid-rebalancing-bot' },
     { text: 'Hyperliquid algorithmic trading API', link: '/guides/hyperliquid-algorithmic-trading' },
+    { text: 'Crypto Algorithmic Trading for 10 Exchanges', link: '/guides/crypto-algorithmic-trading' },
     { text: 'Hyperliquid scalping bot', link: '/guides/hyperliquid-scalping-bot' },
     { text: 'Hyperliquid arbitrage bot', link: '/guides/hyperliquid-arbitrage-bot' },
     { text: 'Hyperliquid backtesting API', link: '/guides/hyperliquid-backtesting-api' },

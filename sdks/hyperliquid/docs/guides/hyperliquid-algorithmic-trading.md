@@ -138,6 +138,7 @@ Yes. The program opens short perpetual positions when a rule produces a short si
 
 ## Related Hyperliquid trading guides {#related}
 
+- [Crypto algorithmic trading for 10 exchanges](/guides/crypto-algorithmic-trading)
 - [Hyperliquid trading bot](/guides/trading-bot)
 - [Crypto technical indicators API](https://docs.siebly.com/hyperliquid/guides/crypto-technical-indicators-api.html)
 - [Hyperliquid backtesting API](/guides/hyperliquid-backtesting-api)
