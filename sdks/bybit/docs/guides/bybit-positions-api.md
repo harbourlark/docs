@@ -109,6 +109,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 
 ## Related guides {#related}
 
+- [Bybit Account Balance API](/guides/bybit-account-balance-api)
 - [Bybit Futures API](/guides/bybit-futures-api)
 - [Bybit Funding Rate API](/guides/bybit-funding-rate-api)
 - [Bybit authentication](/guides/authentication)
