@@ -184,6 +184,7 @@ A returned transaction ID means Kraken accepted the order. Follow private execut
 ## Where to go next
 
 - [Kraken API reference](/reference)
+- [Create, secure and check a Kraken API key](/guides/api-key)
 - [Kraken SDK overview on Siebly.com](https://siebly.com/sdk/kraken/)
 - [Kraken JavaScript tutorial on Siebly.io](https://siebly.io/sdk/kraken/javascript/tutorial)
 - [Coinbase API in Node.js and TypeScript](https://docs.siebly.com/coinbase/guides/coinbase-api-nodejs.html)

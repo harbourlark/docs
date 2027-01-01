@@ -95,6 +95,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Explore Kraken Futures contracts, funding and positions](/guides/kraken-futures-api).
 - [Subscribe to ticker updates](/guides/websockets).
 - [Configure account access](/guides/authentication).
+- [Create, secure and check a Kraken API key](/guides/api-key).
 - [Validate an order request](/guides/orders).
 - [Receive private account updates](/guides/private-streams).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
