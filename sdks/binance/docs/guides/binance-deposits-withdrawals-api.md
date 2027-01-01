@@ -139,5 +139,5 @@ No. It reads account data and refuses to run if the API key has trading, transfe
 - [Binance API key](/guides/api-key): create and secure a Binance API key.
 - [Binance account balance API](/guides/binance-account-balance-api): read balances across Binance wallets.
 - [Binance trade history API](/guides/binance-trade-history-api): export executed trades.
-- [Crypto deposits and withdrawals API](https://docs.siebly.com/hyperliquid/guides/crypto-deposits-withdrawals-api): download transfers from 10 exchanges.
+- [Crypto deposits and withdrawals API](https://docs.siebly.com/hyperliquid/guides/crypto-deposits-withdrawals-api.html): download transfers from 10 exchanges.
 - [Siebly exchange SDKs](https://siebly.com/): use TypeScript SDKs for ten crypto exchanges.
