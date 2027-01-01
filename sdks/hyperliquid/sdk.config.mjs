@@ -85,6 +85,7 @@ export default {
     { text: 'Hyperliquid positions and account API', link: '/guides/hyperliquid-positions-api' },
     { text: 'Hyperliquid Close Position API', link: '/guides/hyperliquid-close-position-api' },
     { text: 'Hyperliquid HIP-3 API', link: '/guides/hyperliquid-hip3-api' },
+    { text: 'DEX API for Hyperliquid and 9 Centralised Exchanges', link: '/guides/dex-api' },
     { text: 'Hyperliquid Stocks API', link: '/guides/hyperliquid-stocks-api' },
     { text: 'Hyperliquid staking API', link: '/guides/hyperliquid-staking-api' },
     { text: 'Hyperliquid deposits, withdrawals and transfers API', link: '/guides/hyperliquid-transfers-api' },

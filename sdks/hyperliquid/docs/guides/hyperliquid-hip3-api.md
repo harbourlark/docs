@@ -146,6 +146,7 @@ Yes. `@siebly/hyperliquid-api` supports all three in JavaScript and TypeScript. 
 
 ## Where to go next {#next-steps}
 
+- [DEX API with Hyperliquid and 9 centralised exchanges](/guides/dex-api)
 - [Read Hyperliquid market data](/guides/market-data)
 - [Place, modify and cancel Hyperliquid orders](/guides/orders)
 - [Compare perpetual futures across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html)
