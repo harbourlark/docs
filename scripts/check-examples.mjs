@@ -39,14 +39,15 @@ if (siblings.length) {
   }
 }
 
-// The Binance, OKX, Bybit and Coinbase MCP servers are Node.js ES modules. Check them with modern
+// The Binance, OKX, Bybit, Coinbase and Bitget MCP servers are Node.js ES modules. Check them with modern
 // module resolution and strict settings, leaving the other examples on the
 // SDK's existing configuration.
 const modernFiles = files.filter(
   (file) => (process.env.SDK_ID === 'binance' && path.basename(file) === 'binance-mcp-server.ts') ||
     (process.env.SDK_ID === 'okx' && path.basename(file) === 'okx-mcp-server.ts') ||
     (process.env.SDK_ID === 'bybit' && path.basename(file) === 'bybit-mcp-server.ts') ||
-    (process.env.SDK_ID === 'coinbase' && path.basename(file) === 'coinbase-mcp-server.ts'),
+    (process.env.SDK_ID === 'coinbase' && path.basename(file) === 'coinbase-mcp-server.ts') ||
+    (process.env.SDK_ID === 'bitget' && path.basename(file) === 'bitget-mcp-server.ts'),
 );
 const legacyFiles = files.filter((file) => !modernFiles.includes(file));
 const options = {
@@ -77,8 +78,8 @@ if (modernFiles.length) {
     target: ts.ScriptTarget.ES2022,
     module: ts.ModuleKind.ESNext,
     moduleResolution: ts.ModuleResolutionKind.Bundler,
-    // The MCP SDK declarations use DOM types, which the Coinbase SDK does not load.
-    ...(process.env.SDK_ID === 'coinbase'
+    // The MCP SDK declarations use DOM types, which some SDK configurations do not load.
+    ...(['coinbase', 'bitget'].includes(process.env.SDK_ID)
       ? { lib: [...(options.lib || ['lib.esnext.d.ts']), 'lib.dom.d.ts'] }
       : {}),
   });
