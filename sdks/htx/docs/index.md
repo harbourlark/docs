@@ -60,6 +60,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [HTX Chart API](/guides/htx-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [HTX React API](/guides/htx-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [HTX Funding Rate API](/guides/htx-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [HTX Open Interest API](/guides/htx-open-interest-api) | Current and historical open interest for USDT-margined and coin-margined perpetuals and futures, with monitoring and CSV exports |
 | [HTX Positions API](/guides/htx-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |

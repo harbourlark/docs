@@ -62,6 +62,7 @@ export default {
     { text: 'HTX API key', link: '/guides/api-key' },
     { text: 'HTX MCP server', link: '/guides/htx-mcp-server' },
     { text: 'HTX Futures API', link: '/guides/htx-futures-api' },
+    { text: 'HTX Open Interest API', link: '/guides/htx-open-interest-api' },
     { text: 'HTX Positions API', link: '/guides/htx-positions-api' },
     { text: 'HTX Trade History API', link: '/guides/htx-trade-history-api' },
     { text: 'HTX Funding Rate API', link: '/guides/htx-funding-rate-api' },
