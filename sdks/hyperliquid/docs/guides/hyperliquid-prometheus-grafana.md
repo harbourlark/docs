@@ -227,3 +227,5 @@ Yes. Select HIP-3 DEXs with `--hip3` and Spot pairs with `--spot`. Each market m
 - [Hyperliquid Open Interest API](/guides/hyperliquid-open-interest-api): track perpetual open interest.
 - [Hyperliquid Order Book API](/guides/hyperliquid-order-book-api): read market depth.
 - [Siebly exchange SDKs](https://siebly.com/): use TypeScript SDKs for ten crypto exchanges.
+
+See [Hyperliquid API with Docker](/guides/hyperliquid-docker) to run a persistent Hyperliquid market data collector with Docker Compose.
