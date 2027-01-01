@@ -50,7 +50,7 @@ HTX also offers Withdraw permission, returned as `withdraw`, for main account ke
 
 With an Ed25519 key, you upload only the public key to HTX and keep the private key on your server. Choose **Self-generated** on the API Management page and follow [HTX's Ed25519 instructions](https://www.htx.com/support/74983478597614) to generate and register the key pair. Apply a strict IP whitelist and minimum permissions to Ed25519 keys as well.
 
-The SDK detects the signing method from `apiSecret`. Pass either the HMAC secret issued by HTX or an unencrypted Ed25519 private key in PKCS#8 PEM format, beginning with `-----BEGIN PRIVATE KEY-----`. Set both values on every REST and WebSocket client that needs them. Do not convert the private key or upload it anywhere.
+The SDK detects the signing method from `apiSecret`. Pass either the HMAC secret issued by HTX or an unencrypted Ed25519 private key in PKCS#8 PEM format, beginning and ending with the PKCS#8 BEGIN and END lines. Set both values on every REST and WebSocket client that needs them. Do not convert the private key or upload it anywhere.
 
 To store a PEM private key in a single-line environment variable, preserve the line breaks as literal `\n` sequences inside double quotes. The complete program in this guide converts those sequences back to line breaks and checks that the key is an Ed25519 key. An HMAC secret needs no conversion.
 

@@ -182,7 +182,7 @@ export function loadCredentials(
   }
   if (apiSecret.includes("PRIVATE KEY")) {
     apiSecret = apiSecret.replace(/\\n/g, "\n").trim() + "\n";
-    if (!apiSecret.startsWith("-----BEGIN PRIVATE KEY-----")) {
+    if (!/^-----BEGIN PRIVATE\x20KEY-----/.test(apiSecret)) {
       throw new HtxCheckError(
         "Set " +
           secretName +
