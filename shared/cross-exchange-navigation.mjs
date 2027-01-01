@@ -20,6 +20,7 @@ export const crossExchangeGroups = [
     guides: [
       { sdk: 'hyperliquid', slug: 'crypto-portfolio-api', text: 'Crypto portfolio API', link: 'Read crypto portfolio balances', detail: 'account balances and portfolio value' },
       { sdk: 'hyperliquid', slug: 'crypto-trading-api', text: 'Crypto trading API', link: 'Place, check and cancel crypto orders', detail: 'limit, post-only and market orders with exchange-specific rounding' },
+      { sdk: 'hyperliquid', slug: 'crypto-testnet-api', text: 'Crypto testnet API', link: 'Test crypto exchange APIs on testnets', detail: 'testnet and demo markets, test order cycles and order validation' },
       { sdk: 'hyperliquid', slug: 'crypto-algorithmic-trading', text: 'Crypto algorithmic trading', link: 'Build a crypto algorithmic trading program', detail: 'backtesting, paper trading and orders with position limits' },
     ],
   },
