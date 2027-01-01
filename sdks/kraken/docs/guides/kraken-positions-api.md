@@ -109,6 +109,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 
 ## Related guides {#related}
 
+- [Kraken Account Balance API](/guides/kraken-account-balance-api)
 - [Kraken Futures API](/guides/kraken-futures-api)
 - [Kraken Funding Rate API](/guides/kraken-funding-rate-api)
 - [Kraken authentication](/guides/authentication)
