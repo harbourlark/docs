@@ -247,6 +247,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Read crypto futures and open interest](/guides/crypto-futures-api) | Perpetual contract specifications, mark prices and index prices |
 | [Hyperliquid chart API](/guides/hyperliquid-chart-api) | Live candlestick charts with volume and technical indicators |
 | [Hyperliquid React API](/guides/hyperliquid-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
+| [Hyperliquid API with Bun and Deno](/guides/hyperliquid-bun-deno) | Serve Hyperliquid markets, candles and live WebSocket data from Bun or Deno |
 | [Hyperliquid Vue API](/guides/hyperliquid-vue) | Build a Vue 3 dashboard with live prices from 10 exchanges |
 | [Hyperliquid Angular API](/guides/hyperliquid-angular) | Build an Angular app for perpetual markets, order books, positions and Spot balances |
 | [Hyperliquid Svelte API](/guides/hyperliquid-svelte) | Build a Svelte 5 app for crypto market movers and market breadth |

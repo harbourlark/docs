@@ -135,4 +135,5 @@ It refreshes candle snapshots through REST polling every 15 seconds. For event-d
 - [Hyperliquid WebSocket documentation](/guides/websockets): work with streaming market data.
 - [Hyperliquid Vue API](/guides/hyperliquid-vue): build a Vue 3 dashboard with live prices from 10 exchanges.
 - [Hyperliquid Next.js API](/guides/hyperliquid-nextjs): build a server-rendered application with Next.js.
+- [Hyperliquid API with Bun and Deno](/guides/hyperliquid-bun-deno): run the same market data server on Bun and Deno.
 - [Siebly exchange SDKs](https://siebly.com/): use TypeScript SDKs for ten crypto exchanges.
