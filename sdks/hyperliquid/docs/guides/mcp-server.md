@@ -249,6 +249,8 @@ For a Bitget-only server covering Spot, futures and UTA or Classic accounts, see
 
 For a KuCoin-only server covering Spot, linear and inverse futures, and regional accounts, see the [KuCoin MCP server guide](https://docs.siebly.com/kucoin/guides/kucoin-mcp-server.html).
 
+For a Gate.io-only server covering Spot, perpetual and delivery futures, options and TestNet, see the [Gate.io MCP server guide](https://docs.siebly.com/gateio/guides/gateio-mcp-server.html).
+
 ## API keys, AI agents and safety
 
 Keep the MCP server read-only by default. Public order books and quotes need no API key, so an agent can compare markets without credentials.

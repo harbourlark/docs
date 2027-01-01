@@ -80,6 +80,7 @@ export default {
     { text: 'Gate.io Technical Indicators API', link: '/guides/gateio-technical-indicators-api' },
     { text: 'Gate.io Chart API', link: '/guides/gateio-chart-api' },
     { text: 'Gate.io React API', link: '/guides/gateio-react' },
+    { text: 'Gate.io MCP server', link: '/guides/gateio-mcp-server' },
     { text: 'Gate.io Futures API', link: '/guides/gateio-futures-api' },
     { text: 'Gate.io Positions API', link: '/guides/gateio-positions-api' },
     { text: 'Gate.io Trade History API', link: '/guides/gateio-trade-history-api' },
