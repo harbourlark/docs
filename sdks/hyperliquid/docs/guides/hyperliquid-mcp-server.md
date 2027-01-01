@@ -269,3 +269,4 @@ The open-source [crypto-exchange-mcp-server](https://github.com/harbourlark/cryp
 - [Binance MCP server](https://docs.siebly.com/binance/guides/binance-mcp-server.html)
 - [OKX MCP server](https://docs.siebly.com/okx/guides/okx-mcp-server.html)
 - [Bybit MCP server](https://docs.siebly.com/bybit/guides/bybit-mcp-server.html)
+- [Coinbase MCP server](https://docs.siebly.com/coinbase/guides/coinbase-mcp-server.html)

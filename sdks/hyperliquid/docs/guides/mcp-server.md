@@ -243,6 +243,8 @@ For an OKX-only server covering Spot, perpetual swaps, futures and options, see 
 
 For a Bybit-only server covering Spot, linear and inverse contracts and options, see the [Bybit MCP server guide](https://docs.siebly.com/bybit/guides/bybit-mcp-server.html).
 
+For a Coinbase-only server covering Spot, futures and currency conversions, see the [Coinbase MCP server guide](https://docs.siebly.com/coinbase/guides/coinbase-mcp-server.html).
+
 ## API keys, AI agents and safety
 
 Keep the MCP server read-only by default. Public order books and quotes need no API key, so an agent can compare markets without credentials.
