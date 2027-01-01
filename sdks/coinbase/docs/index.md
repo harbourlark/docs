@@ -59,6 +59,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Coinbase Chart API](/guides/coinbase-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [Coinbase React API](/guides/coinbase-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [Coinbase Funding Rate API](/guides/coinbase-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [Coinbase Account Balance API](/guides/coinbase-account-balance-api) | Read available and held funds across portfolios, value assets in USD and compare snapshots |
 | [Coinbase Positions API](/guides/coinbase-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Coinbase historical data API](/guides/coinbase-historical-data-api) | Advanced Trade and Exchange candles in SQLite, CSV and JSON |
 | [Coinbase Order Book API](/guides/coinbase-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |

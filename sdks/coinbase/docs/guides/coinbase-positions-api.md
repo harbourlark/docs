@@ -109,6 +109,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 
 ## Related guides {#related}
 
+- [Coinbase Account Balance API](/guides/coinbase-account-balance-api)
 - [Coinbase Futures API](/guides/coinbase-futures-api)
 - [Coinbase Funding Rate API](/guides/coinbase-funding-rate-api)
 - [Coinbase authentication](/guides/authentication)

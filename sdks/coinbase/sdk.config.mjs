@@ -273,6 +273,7 @@ export default {
     { text: 'Coinbase MCP server', link: '/guides/coinbase-mcp-server' },
     { text: 'Coinbase Candlestick Patterns API', link: '/guides/coinbase-candlestick-patterns-api' },
     { text: 'Coinbase Futures API', link: '/guides/coinbase-futures-api' },
+    { text: 'Coinbase Account Balance API', link: '/guides/coinbase-account-balance-api' },
     { text: 'Coinbase Positions API', link: '/guides/coinbase-positions-api' },
     { text: 'Coinbase Trade History API', link: '/guides/coinbase-trade-history-api' },
     { text: 'Coinbase Funding Rate API', link: '/guides/coinbase-funding-rate-api' },
