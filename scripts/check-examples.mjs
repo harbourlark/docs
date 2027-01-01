@@ -45,7 +45,7 @@ if (siblings.length) {
 const modernFiles = files.filter(
   (file) => (process.env.SDK_ID === 'binance' && ['binance-order-history-api.ts', 'binance-deposits-withdrawals-api.ts', 'binance-mcp-server.ts', 'binance-api-key.ts', 'binance-tradingview-webhook.ts', 'binance-account-balance-api.ts', 'binance-nextjs.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'okx' && ['okx-order-history-api.ts', 'okx-tradingview-webhook.ts', 'okx-open-interest-api.ts', 'okx-nextjs.ts', 'okx-mcp-server.ts', 'okx-api-key.ts', 'okx-account-balance-api.ts'].includes(path.basename(file))) ||
-    (process.env.SDK_ID === 'bybit' && ['bybit-deposits-withdrawals-api.ts', 'bybit-open-interest-api.ts', 'bybit-nextjs.ts', 'bybit-mcp-server.ts', 'bybit-api-key.ts', 'bybit-account-balance-api.ts'].includes(path.basename(file))) ||
+    (process.env.SDK_ID === 'bybit' && ['bybit-tradingview-webhook.ts', 'bybit-deposits-withdrawals-api.ts', 'bybit-open-interest-api.ts', 'bybit-nextjs.ts', 'bybit-mcp-server.ts', 'bybit-api-key.ts', 'bybit-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'coinbase' && ['coinbase-options-api.ts', 'coinbase-nextjs.ts', 'coinbase-mcp-server.ts', 'coinbase-api-key.ts', 'coinbase-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'bitget' && ['bitget-mcp-server.ts', 'bitget-api-key.ts', 'bitget-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'kucoin' && ['kucoin-order-history-api.ts', 'kucoin-mcp-server.ts', 'kucoin-api-key.ts', 'kucoin-account-balance-api.ts'].includes(path.basename(file))) ||

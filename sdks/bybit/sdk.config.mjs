@@ -315,6 +315,7 @@ export default {
     { text: 'Bybit Account Balance API', link: '/guides/bybit-account-balance-api' },
     { text: 'Bybit Deposits and Withdrawals API', link: '/guides/bybit-deposits-withdrawals-api' },
     { text: 'Bybit Positions API', link: '/guides/bybit-positions-api' },
+    { text: 'TradingView Bybit webhook', link: '/guides/bybit-tradingview-webhook' },
     { text: 'Bybit Trade History API', link: '/guides/bybit-trade-history-api' },
     { text: 'Bybit Funding Rate API', link: '/guides/bybit-funding-rate-api' },
     { text: 'Bybit Open Interest API', link: '/guides/bybit-open-interest-api' },

@@ -85,6 +85,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Build a Bybit trading bot](/guides/bybit-trading-bot) | Spot and perpetual futures, backtesting, paper trading and WebSocket updates |
 | [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html) | Closed candles and orders across several exchanges |
 | [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html) | Authenticated alerts converted to exchange orders |
+| [Connect TradingView to Bybit](/guides/bybit-tradingview-webhook) | TradingView webhooks for Spot and linear perpetuals, position closes and order cancellations |
 | [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html) | Language model tools with order limits |
 | [Use crypto exchange data in an MCP server](https://docs.siebly.com/hyperliquid/guides/mcp-server.html) | Read-only market data tools for AI agents |
 | [Connect AI agents with a Bybit MCP server](/guides/bybit-mcp-server) | Connect Claude, Cursor or Codex to Bybit Spot, futures, options and optional read-only account data |
