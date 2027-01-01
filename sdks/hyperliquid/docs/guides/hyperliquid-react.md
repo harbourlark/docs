@@ -133,5 +133,6 @@ It refreshes candle snapshots through REST polling every 15 seconds. For event-d
 - [Hyperliquid Chart API](/guides/hyperliquid-chart-api): create standalone candlestick charts and export data.
 - [Hyperliquid historical data API](/guides/hyperliquid-historical-data-api): download and store longer price histories.
 - [Hyperliquid WebSocket documentation](/guides/websockets): work with streaming market data.
+- [Hyperliquid Vue API](/guides/hyperliquid-vue): build a Vue 3 dashboard with live prices from 10 exchanges.
 - [Hyperliquid Next.js API](/guides/hyperliquid-nextjs): build a server-rendered application with Next.js.
 - [Siebly exchange SDKs](https://siebly.com/): use TypeScript SDKs for ten crypto exchanges.
