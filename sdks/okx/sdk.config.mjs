@@ -109,6 +109,7 @@ export default {
     { text: 'OKX Candlestick Patterns API', link: '/guides/okx-candlestick-patterns-api' },
     { text: 'Order management', link: '/guides/orders' },
     { text: 'OKX trading bot', link: '/guides/okx-trading-bot' },
+    { text: 'TradingView OKX webhook', link: '/guides/okx-tradingview-webhook' },
     { text: 'Private account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
   ],

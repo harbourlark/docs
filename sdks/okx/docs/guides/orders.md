@@ -79,3 +79,7 @@ Closing a process or WebSocket does not cancel open orders.
 - [Build a crypto trading bot for 10 exchanges](https://docs.siebly.com/binance/guides/crypto-trading-bot-typescript.html)
 - [Connect TradingView webhooks to crypto exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html)
 - [Build an AI crypto trading bot](https://docs.siebly.com/hyperliquid/guides/ai-crypto-trading-bot.html)
+
+## TradingView OKX webhook guide {#okx-tradingview-webhook}
+
+To convert TradingView alerts into OKX Spot and perpetual swap orders, see the [TradingView OKX webhook guide](/guides/okx-tradingview-webhook).
