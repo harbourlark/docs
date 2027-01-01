@@ -116,6 +116,7 @@ export default {
     { text: 'Bitget Trading Pairs API', link: '/guides/bitget-trading-pairs-api' },
     { text: 'Bitget Volume API', link: '/guides/bitget-volume-api' },
     { text: 'Bitget Futures API', link: '/guides/bitget-futures-api' },
+    { text: 'Bitget Account Balance API', link: '/guides/bitget-account-balance-api' },
     { text: 'Bitget Positions API', link: '/guides/bitget-positions-api' },
     { text: 'Bitget Trade History API', link: '/guides/bitget-trade-history-api' },
     { text: 'Bitget Funding Rate API', link: '/guides/bitget-funding-rate-api' },

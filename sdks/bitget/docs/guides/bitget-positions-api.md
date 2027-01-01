@@ -109,6 +109,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 
 ## Related guides {#related}
 
+- [Bitget Account Balance API](/guides/bitget-account-balance-api)
 - [Bitget Futures API](/guides/bitget-futures-api)
 - [Bitget Funding Rate API](/guides/bitget-funding-rate-api)
 - [Bitget authentication](/guides/authentication)

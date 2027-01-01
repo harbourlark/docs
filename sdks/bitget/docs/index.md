@@ -57,6 +57,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Bitget Chart API](/guides/bitget-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [Bitget React API](/guides/bitget-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [Bitget Funding Rate API](/guides/bitget-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [Bitget Account Balance API](/guides/bitget-account-balance-api) | Read unified, Classic Spot, funding and Futures balances, value assets in USDT and compare snapshots |
 | [Bitget Positions API](/guides/bitget-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Download Bitget historical data](/guides/bitget-historical-data-api) | Spot and Futures candles, funding rates and open interest in SQLite, CSV and JSON |
 | [Bitget Order Book API](/guides/bitget-order-book-api) | Bids, asks, spreads, market depth and estimated execution prices |
