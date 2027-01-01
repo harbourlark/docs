@@ -199,6 +199,7 @@ The resolver caches metadata. Call `refreshAssetMetadata` after a new listing or
 - [List crypto trading pairs and map symbols](/guides/crypto-trading-pairs-api)
 - [Get Bitcoin and crypto prices](/guides/crypto-price-api)
 - [Bitcoin API](/guides/bitcoin-api)
+- [Ethereum API](/guides/ethereum-api)
 - [Read crypto futures and open interest](/guides/crypto-futures-api)
 
 ## Frequently asked questions
