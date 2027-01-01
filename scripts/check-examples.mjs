@@ -45,7 +45,7 @@ if (siblings.length) {
 const modernFiles = files.filter(
   (file) => (process.env.SDK_ID === 'binance' && path.basename(file) === 'binance-mcp-server.ts') ||
     (process.env.SDK_ID === 'okx' && path.basename(file) === 'okx-mcp-server.ts') ||
-    (process.env.SDK_ID === 'bybit' && path.basename(file) === 'bybit-mcp-server.ts') ||
+    (process.env.SDK_ID === 'bybit' && ['bybit-mcp-server.ts', 'bybit-api-key.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'coinbase' && path.basename(file) === 'coinbase-mcp-server.ts') ||
     (process.env.SDK_ID === 'bitget' && path.basename(file) === 'bitget-mcp-server.ts') ||
     (process.env.SDK_ID === 'kucoin' && path.basename(file) === 'kucoin-mcp-server.ts') ||

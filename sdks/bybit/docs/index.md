@@ -97,6 +97,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Explore Bybit futures and perpetual contracts](/guides/bybit-futures-api).
 - [Subscribe to live market updates](/guides/websockets).
 - [Configure authentication](/guides/authentication).
+- [Create, secure and check a Bybit API key](/guides/api-key).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).
 - [Browse the complete API reference](/reference).
 - [Read the Bybit SDK FAQ](/faq/) or visit the [Bybit SDK overview on Siebly.com](https://siebly.com/sdk/bybit/).

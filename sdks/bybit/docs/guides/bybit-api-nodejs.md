@@ -168,6 +168,7 @@ Use WebsocketClient and subscribeV5() for WebSocket streams. The client reconnec
 
 ## Where to go next
 
+- [Create, secure and check a Bybit API key](/guides/api-key)
 - [Bybit API reference](/reference)
 - [Bybit SDK overview on Siebly.com](https://siebly.com/sdk/bybit/)
 - [Bybit JavaScript tutorial on Siebly.io](https://siebly.io/sdk/bybit/javascript/tutorial)
