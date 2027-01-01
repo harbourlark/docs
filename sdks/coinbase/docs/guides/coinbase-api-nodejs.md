@@ -175,6 +175,7 @@ Yes. The order preview returns an estimate and any validation errors without pla
 ## Where to go next
 
 - [Coinbase API reference](/reference)
+- [Create, secure and check a Coinbase API key](/guides/api-key)
 - [Coinbase SDK overview on Siebly.com](https://siebly.com/sdk/coinbase/)
 - [Coinbase JavaScript tutorial on Siebly.io](https://siebly.io/sdk/coinbase/javascript/tutorial)
 - [Bybit API in Node.js and TypeScript](https://docs.siebly.com/bybit/guides/bybit-api-nodejs.html)

@@ -92,6 +92,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Use the Coinbase Spot API for market data, balances and orders](/guides/coinbase-spot-api).
 - [Read Coinbase futures, compare the futures curve and manage futures orders](/guides/coinbase-futures-api).
 - [Configure credentials](/guides/authentication) and [manage orders](/guides/orders).
+- [Create, secure and check a Coinbase API key](/guides/api-key).
 - [Observe private account updates](/guides/private-streams).
 - [Use the Coinbase Exchange API](/products/exchange#exchange-program) or [choose another Coinbase API](/products).
 - [Prepare for production](/guides/production) or [browse the reference](/reference).

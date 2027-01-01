@@ -269,6 +269,7 @@ export default {
     { text: 'Coinbase Technical Indicators API', link: '/guides/coinbase-technical-indicators-api' },
     { text: 'Coinbase Chart API', link: '/guides/coinbase-chart-api' },
     { text: 'Coinbase React API', link: '/guides/coinbase-react' },
+    { text: 'Coinbase API key', link: '/guides/api-key' },
     { text: 'Coinbase MCP server', link: '/guides/coinbase-mcp-server' },
     { text: 'Coinbase Candlestick Patterns API', link: '/guides/coinbase-candlestick-patterns-api' },
     { text: 'Coinbase Futures API', link: '/guides/coinbase-futures-api' },
