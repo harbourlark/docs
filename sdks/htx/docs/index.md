@@ -87,6 +87,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Read market data](/guides/market-data) or [subscribe to prices](/guides/websockets).
 - [Read and value HTX account balances and export account history](/guides/htx-account-balance-api).
 - [Read Spot balances](/guides/authentication) and [receive private updates](/guides/private-streams).
+- [Create, secure and check an HTX API key](/guides/api-key).
 - [Manage Spot orders](/guides/orders) or [send WebSocket trading requests](/guides/websocket-api).
 - [Use the HTX Spot API for market data, balances and orders](/guides/htx-spot-api).
 - [Build an HTX trading bot with backtesting and paper trading](/guides/htx-trading-bot).

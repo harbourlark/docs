@@ -59,6 +59,7 @@ export default {
     { text: 'HTX Technical Indicators API', link: '/guides/htx-technical-indicators-api' },
     { text: 'HTX Chart API', link: '/guides/htx-chart-api' },
     { text: 'HTX React API', link: '/guides/htx-react' },
+    { text: 'HTX API key', link: '/guides/api-key' },
     { text: 'HTX MCP server', link: '/guides/htx-mcp-server' },
     { text: 'HTX Futures API', link: '/guides/htx-futures-api' },
     { text: 'HTX Positions API', link: '/guides/htx-positions-api' },

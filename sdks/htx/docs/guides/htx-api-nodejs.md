@@ -177,6 +177,7 @@ A returned order ID means HTX accepted the order. Query getOrderByClientId() or 
 ## Where to go next
 
 - [HTX API reference](/reference)
+- [Create, secure and check an HTX API key](/guides/api-key)
 - [HTX SDK overview on Siebly.com](https://siebly.com/sdk/htx/)
 - [HTX JavaScript tutorial on Siebly.io](https://siebly.io/sdk/htx/javascript/tutorial)
 - [Gate.io API in Node.js and TypeScript](https://docs.siebly.com/gateio/guides/gateio-api-nodejs.html)

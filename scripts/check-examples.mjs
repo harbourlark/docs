@@ -51,7 +51,7 @@ const modernFiles = files.filter(
     (process.env.SDK_ID === 'kucoin' && path.basename(file) === 'kucoin-mcp-server.ts') ||
     (process.env.SDK_ID === 'gateio' && path.basename(file) === 'gateio-mcp-server.ts') ||
     (process.env.SDK_ID === 'kraken' && path.basename(file) === 'kraken-mcp-server.ts') ||
-    (process.env.SDK_ID === 'htx' && path.basename(file) === 'htx-mcp-server.ts'),
+    (process.env.SDK_ID === 'htx' && ['htx-mcp-server.ts', 'htx-api-key.ts'].includes(path.basename(file))),
 );
 const legacyFiles = files.filter((file) => !modernFiles.includes(file));
 const options = {
