@@ -13,7 +13,7 @@ Use [binance](https://www.npmjs.com/package/binance) from [Siebly](https://siebl
 Use Node.js 24 or later.
 
 ```sh
-npx create-next-app`latest binance-web --ts --app --eslint --no-src-dir --no-tailwind --use-npm --import-alias '`/*'
+npx create-next-app@latest binance-web --ts --app --eslint --no-src-dir --no-tailwind --use-npm --import-alias '@/*'
 cd binance-web
 npm install binance
 mkdir -p lib 'app/api/binance/[...path]'
