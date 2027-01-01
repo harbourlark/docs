@@ -107,6 +107,7 @@ export default {
     { text: 'TradingView webhooks', link: '/guides/tradingview-webhook' },
     { text: 'Account updates (WebSocket)', link: '/guides/private-streams' },
     { text: 'Crypto account updates API', link: '/guides/crypto-account-updates-api' },
+    { text: 'Crypto exchange API authentication', link: '/guides/crypto-exchange-api-authentication' },
     { text: 'Crypto portfolio API', link: '/guides/crypto-portfolio-api' },
     { text: 'Crypto WebSocket API', link: '/guides/crypto-websocket-api' },
     { text: 'Historical crypto data API', link: '/guides/historical-crypto-data-api' },

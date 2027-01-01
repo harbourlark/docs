@@ -326,6 +326,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Export and match crypto deposits and withdrawals across 10 exchanges](/guides/crypto-deposits-withdrawals-api).
 - [Check crypto blockchain networks and deposit addresses across 10 exchanges](/guides/crypto-networks-api).
 - [Stream crypto account orders, fills and balances across 10 exchanges](/guides/crypto-account-updates-api).
+- [Check crypto exchange API authentication and key permissions across 10 exchanges](/guides/crypto-exchange-api-authentication).
 - [Connect TradingView alerts and Pine Script strategies to Hyperliquid](/guides/hyperliquid-tradingview-webhook).
 - [Export and summarise crypto transaction history from 10 exchanges](/guides/crypto-transaction-history-api).
 - [Manage Hyperliquid subaccounts, balances, positions, transfers and orders](/guides/hyperliquid-subaccounts-api).

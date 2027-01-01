@@ -65,3 +65,5 @@ To collect Hyperliquid balances together with balances from other exchanges, see
 Use the [API wallet manager](/guides/api-key#manage-api-wallets) to generate, approve and rotate Hyperliquid API wallets in TypeScript.
 
 For a frontend that signs with each user's own wallet, see [Hyperliquid browser trading app](/guides/hyperliquid-browser-trading).
+
+To check Hyperliquid API wallets alongside API keys on nine other exchanges, see [crypto exchange API authentication for 10 exchanges](/guides/crypto-exchange-api-authentication).
