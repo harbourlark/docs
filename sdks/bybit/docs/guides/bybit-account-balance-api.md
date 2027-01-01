@@ -151,6 +151,10 @@ The program values cash balances at Spot prices in USDT and excludes assets with
 
 <<< @/../examples/bybit-account-balance-api.ts
 
+## Bybit deposits and withdrawals {#bybit-deposits-withdrawals-api}
+
+To get deposit addresses, check networks and export incoming and outgoing transfers, see the [Bybit Deposits and Withdrawals API guide](/guides/bybit-deposits-withdrawals-api).
+
 ## Related guides {#related}
 
 - [Bybit Positions API](/guides/bybit-positions-api)
