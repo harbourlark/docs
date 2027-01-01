@@ -164,6 +164,7 @@ Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and 
 
 - [Hyperliquid API in Node.js and TypeScript](/guides/hyperliquid-api-nodejs)
 - [Build a Hyperliquid trading bot with fixed rules](/guides/trading-bot)
+- [ChatGPT crypto trading bot](/guides/chatgpt-crypto-trading-bot)
 - [Crypto MCP server for AI agents](/guides/mcp-server)
 - [Hyperliquid SDK on Siebly.com](https://siebly.com/sdk/hyperliquid/)
 

@@ -127,6 +127,7 @@ export default {
     { text: 'Crypto Candlestick Patterns API', link: '/guides/crypto-candlestick-patterns-api' },
     { text: 'Crypto Risk API', link: '/guides/crypto-risk-api' },
     { text: 'Claude Code Crypto Trading Bot', link: '/guides/claude-code-crypto-trading-bot' },
+    { text: 'ChatGPT Crypto Trading Bot', link: '/guides/chatgpt-crypto-trading-bot' },
     { text: 'Crypto DCA Bot', link: '/guides/crypto-dca-bot' },
     { text: 'Crypto n8n Integration', link: '/guides/crypto-n8n' },
     { text: 'Crypto Grid Trading Bot', link: '/guides/crypto-grid-bot' },

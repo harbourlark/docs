@@ -229,6 +229,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Detect crypto candlestick patterns](/guides/crypto-candlestick-patterns-api) | Find candlestick patterns, support and resistance across 10 exchanges |
 | [Calculate crypto portfolio risk](/guides/crypto-risk-api) | Calculate value at risk, expected shortfall and stress scenarios across 10 exchanges |
 | [Build a Claude Code crypto trading bot](/guides/claude-code-crypto-trading-bot) | Build a paper trading bot with Claude Code across 10 exchanges |
+| [Build a ChatGPT crypto trading bot](/guides/chatgpt-crypto-trading-bot) | Connect ChatGPT to live prices and paper trading on 10 exchanges |
 | [Build a crypto DCA bot](/guides/crypto-dca-bot) | Schedule and simulate recurring crypto purchases across 10 exchanges |
 | [Connect crypto exchanges to n8n](/guides/crypto-n8n) | Automate crypto market reports and price alerts across 10 exchanges |
 | [Crypto grid trading bot](/guides/crypto-grid-bot) | Backtest and paper trade crypto grids across 10 exchanges |
