@@ -271,3 +271,4 @@ The open-source [crypto-exchange-mcp-server](https://github.com/harbourlark/cryp
 - [Bybit MCP server](https://docs.siebly.com/bybit/guides/bybit-mcp-server.html)
 - [Coinbase MCP server](https://docs.siebly.com/coinbase/guides/coinbase-mcp-server.html)
 - [Bitget MCP server](https://docs.siebly.com/bitget/guides/bitget-mcp-server.html)
+- [KuCoin MCP server](https://docs.siebly.com/kucoin/guides/kucoin-mcp-server.html)

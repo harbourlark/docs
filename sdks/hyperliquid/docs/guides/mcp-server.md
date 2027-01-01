@@ -247,6 +247,8 @@ For a Coinbase-only server covering Spot, futures and currency conversions, see 
 
 For a Bitget-only server covering Spot, futures and UTA or Classic accounts, see the [Bitget MCP server guide](https://docs.siebly.com/bitget/guides/bitget-mcp-server.html).
 
+For a KuCoin-only server covering Spot, linear and inverse futures, and regional accounts, see the [KuCoin MCP server guide](https://docs.siebly.com/kucoin/guides/kucoin-mcp-server.html).
+
 ## API keys, AI agents and safety
 
 Keep the MCP server read-only by default. Public order books and quotes need no API key, so an agent can compare markets without credentials.
