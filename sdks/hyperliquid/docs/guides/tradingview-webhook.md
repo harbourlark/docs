@@ -113,6 +113,8 @@ If placing an order can take close to three seconds, respond to TradingView as s
 
 To trade on Mainnet, set `HYPERLIQUID_TESTNET=false`, use a Mainnet account and API wallet, and keep `MAX_ORDER_SIZE` small until the alert flow is proven. Mainnet orders use real funds.
 
+For a dedicated Hyperliquid receiver that follows Pine Script strategy positions across perpetuals, Spot and HIP-3, see [connect TradingView to the Hyperliquid API](/guides/hyperliquid-tradingview-webhook).
+
 For a dedicated Binance receiver with persistent alert storage, position closing and Spot and USD-M Futures support, see [connect TradingView to the Binance API](https://docs.siebly.com/binance/guides/binance-tradingview-webhook.html).
 
 ## Route TradingView alerts to other exchanges
