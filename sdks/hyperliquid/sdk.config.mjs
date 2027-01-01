@@ -53,6 +53,7 @@ export default {
     { text: 'Hyperliquid Volume API', link: '/guides/hyperliquid-volume-api' },
     { text: 'Hyperliquid Whale Tracker API', link: '/guides/hyperliquid-whale-tracker-api' },
     { text: 'Hyperliquid Liquidations API', link: '/guides/hyperliquid-liquidations-api' },
+    { text: 'Crypto performance API', link: '/guides/crypto-performance-api' },
     { text: 'Crypto correlation API', link: '/guides/crypto-correlation-api' },
     { text: 'Hyperliquid Wallet API', link: '/guides/hyperliquid-wallet-api' },
     { text: 'Hyperliquid Multisig API', link: '/guides/hyperliquid-multisig-api' },

@@ -89,6 +89,7 @@ That asset is reported on standard error and left out for the affected exchange.
 
 ## Related crypto data guides {#next-steps}
 
+- [Calculate crypto returns and performance](/guides/crypto-performance-api)
 - [Calculate crypto volatility](/guides/crypto-volatility-api)
 - [Download historical crypto data](/guides/historical-crypto-data-api)
 - [Calculate crypto technical indicators](/guides/crypto-technical-indicators-api)
