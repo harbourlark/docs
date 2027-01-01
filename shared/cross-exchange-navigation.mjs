@@ -23,6 +23,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'crypto-testnet-api', text: 'Crypto testnet API', link: 'Test crypto exchange APIs on testnets', detail: 'testnet and demo markets, test order cycles and order validation' },
       { sdk: 'hyperliquid', slug: 'bitcoin-api', text: 'Bitcoin API', link: 'Bitcoin API for 10 exchanges', detail: 'live and historical Bitcoin prices, satoshi conversions and live trades' },
       { sdk: 'hyperliquid', slug: 'ethereum-api', text: 'Ethereum API', link: 'Ethereum API for 10 exchanges', detail: 'ETH prices, funding, ETH/BTC ratios and wei conversions' },
+      { sdk: 'hyperliquid', slug: 'solana-api', text: 'Solana API', link: 'Solana API for 10 exchanges', detail: 'SOL prices, ecosystem tokens, SOL/BTC and SOL/ETH ratios and lamports' },
       { sdk: 'hyperliquid', slug: 'crypto-algorithmic-trading', text: 'Crypto algorithmic trading', link: 'Build a crypto algorithmic trading program', detail: 'backtesting, paper trading and orders with position limits' },
     ],
   },
