@@ -383,6 +383,7 @@ export default {
     { text: 'Binance Account Balance API', link: '/guides/binance-account-balance-api' },
     { text: 'Binance Positions API', link: '/guides/binance-positions-api' },
     { text: 'Binance Trade History API', link: '/guides/binance-trade-history-api' },
+    { text: 'Binance Order History API', link: '/guides/binance-order-history-api' },
     { text: 'Binance Deposits and Withdrawals API', link: '/guides/binance-deposits-withdrawals-api' },
     {
       "text": "USD-M futures order management",

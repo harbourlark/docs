@@ -107,6 +107,8 @@ Use a read-only API key with strict IP whitelisting. Exporting trade history doe
 
 An order can be executed in several fills. Trade history lists each fill, and the summary command can group those fills by order ID.
 
+The [Binance Order History API guide](/guides/binance-order-history-api) explains how to download open, filled and cancelled orders from Spot and futures.
+
 ### Can I export Binance trades to CSV?
 
 Yes. Run the history command with `--out` and a filename ending in `.csv`.
