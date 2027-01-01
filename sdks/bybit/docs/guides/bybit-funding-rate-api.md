@@ -138,6 +138,7 @@ The interval varies by contract. The program reads the interval for each contrac
 ## More Bybit API guides {#related}
 
 - [Bybit Futures API](/guides/bybit-futures-api)
+- [Bybit Open Interest API](/guides/bybit-open-interest-api)
 - [Bybit historical data API](/guides/bybit-historical-data-api)
 - [Bybit Order Book API](/guides/bybit-order-book-api)
 - [Compare crypto funding rates across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)

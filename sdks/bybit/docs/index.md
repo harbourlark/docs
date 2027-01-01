@@ -60,6 +60,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Bybit React API](/guides/bybit-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [Bybit API in Next.js and React](/guides/bybit-nextjs) | Build App Router routes, live React prices and protected account access |
 | [Bybit Funding Rate API](/guides/bybit-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [Bybit Open Interest API](/guides/bybit-open-interest-api) | Current and historical open interest, long/short ratios, monitoring and CSV exports |
 | [Bybit Account Balance API](/guides/bybit-account-balance-api) | Read and value account balances, export CSV and compare snapshots |
 | [Bybit Positions API](/guides/bybit-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Download Bybit historical data](/guides/bybit-historical-data-api) | Spot and Futures candles, funding rates and open interest in SQLite, CSV and JSON |
