@@ -109,6 +109,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 
 ## Related guides {#related}
 
+- [OKX Account Balance API](/guides/okx-account-balance-api)
 - [OKX Futures API](/guides/okx-futures-api)
 - [OKX Funding Rate API](/guides/okx-funding-rate-api)
 - [OKX authentication](/guides/authentication)
