@@ -114,6 +114,7 @@ export default {
     { text: 'KuCoin API key', link: '/guides/api-key' },
     { text: 'KuCoin MCP server', link: '/guides/kucoin-mcp-server' },
     { text: 'KuCoin Futures API', link: '/guides/kucoin-futures-api' },
+    { text: 'KuCoin Account Balance API', link: '/guides/kucoin-account-balance-api' },
     { text: 'KuCoin Positions API', link: '/guides/kucoin-positions-api' },
     { text: 'KuCoin Trade History API', link: '/guides/kucoin-trade-history-api' },
     { text: 'KuCoin Funding Rate API', link: '/guides/kucoin-funding-rate-api' },

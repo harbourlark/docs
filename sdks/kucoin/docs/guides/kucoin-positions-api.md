@@ -109,6 +109,7 @@ No. It only reads positions, saves snapshots and displays a local dashboard.
 
 ## Related guides {#related}
 
+- [KuCoin Account Balance API](/guides/kucoin-account-balance-api)
 - [KuCoin Futures API](/guides/kucoin-futures-api)
 - [KuCoin Funding Rate API](/guides/kucoin-funding-rate-api)
 - [KuCoin authentication](/guides/authentication)

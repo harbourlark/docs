@@ -59,6 +59,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [KuCoin Chart API](/guides/kucoin-chart-api) | Candlestick and Heikin Ashi charts with volume, moving averages, Bollinger Bands and RSI |
 | [KuCoin React API](/guides/kucoin-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [KuCoin Funding Rate API](/guides/kucoin-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [KuCoin Account Balance API](/guides/kucoin-account-balance-api) | Read funding, trading, margin and futures balances, value assets in USDT and compare snapshots |
 | [KuCoin Positions API](/guides/kucoin-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [Compare crypto funding rates](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html) | Current and historical perpetual funding rates |
 | [Stream live crypto prices over WebSocket](https://docs.siebly.com/hyperliquid/guides/crypto-websocket-api.html) | Price updates from every exchange in one program |
