@@ -58,6 +58,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [OKX React API](/guides/okx-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [OKX API in Next.js and React](/guides/okx-nextjs) | Build App Router routes, live React prices and protected account access |
 | [OKX Funding Rate API](/guides/okx-funding-rate-api) | Current and historical perpetual funding, payment estimates, alerts and HTTP API |
+| [OKX Open Interest API](/guides/okx-open-interest-api) | Current and historical perpetual, futures and options open interest, long/short ratios, monitoring and CSV exports |
 | [OKX Account Balance API](/guides/okx-account-balance-api) | Read and value account balances, export CSV and compare snapshots |
 | [OKX Positions API](/guides/okx-positions-api) | Open futures positions, liquidation distances, exposure and change monitoring |
 | [OKX historical data API](/guides/okx-historical-data-api) | Candles and funding rates in SQLite, CSV and JSON |

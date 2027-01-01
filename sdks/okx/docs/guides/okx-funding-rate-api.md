@@ -143,3 +143,5 @@ The interval varies by contract. The program reads the interval for each contrac
 - [Compare crypto funding rates across 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-funding-rate-api.html)
 - [Hyperliquid Funding Rate API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-funding-rate-api.html)
 - [Siebly crypto exchange SDKs](https://siebly.io/)
+
+See [OKX Open Interest API](/guides/okx-open-interest-api) to read and export current and historical open interest.
