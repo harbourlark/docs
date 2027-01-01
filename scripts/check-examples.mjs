@@ -39,11 +39,12 @@ if (siblings.length) {
   }
 }
 
-// The Binance MCP server is a Node.js ES module. Check it with modern module
-// resolution and strict settings, leaving the other Binance examples on the
+// The Binance and OKX MCP servers are Node.js ES modules. Check them with modern
+// module resolution and strict settings, leaving the other examples on the
 // SDK's existing configuration.
 const modernFiles = files.filter(
-  (file) => process.env.SDK_ID === 'binance' && path.basename(file) === 'binance-mcp-server.ts',
+  (file) => (process.env.SDK_ID === 'binance' && path.basename(file) === 'binance-mcp-server.ts') ||
+    (process.env.SDK_ID === 'okx' && path.basename(file) === 'okx-mcp-server.ts'),
 );
 const legacyFiles = files.filter((file) => !modernFiles.includes(file));
 const options = {

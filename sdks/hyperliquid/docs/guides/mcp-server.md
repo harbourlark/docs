@@ -239,6 +239,8 @@ npx @modelcontextprotocol/inspector npx tsx src/server.ts
 
 For a Binance-only server with Spot, USD-M Futures and optional account access, see the [Binance MCP server guide](https://docs.siebly.com/binance/guides/binance-mcp-server.html).
 
+For an OKX-only server covering Spot, perpetual swaps, futures and options, see the [OKX MCP server guide](https://docs.siebly.com/okx/guides/okx-mcp-server.html).
+
 ## API keys, AI agents and safety
 
 Keep the MCP server read-only by default. Public order books and quotes need no API key, so an agent can compare markets without credentials.

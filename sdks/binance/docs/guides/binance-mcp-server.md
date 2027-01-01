@@ -223,7 +223,7 @@ Use the full pair, such as BTCUSDT or ETHUSDT. The server also accepts forms suc
 
 ## Use an MCP server with other crypto exchanges {#other-exchanges}
 
-The open-source [crypto-exchange-mcp-server](https://github.com/harbourlark/crypto-exchange-mcp-server) reads data from Hyperliquid and nine other exchanges through the SDKs from [Siebly](https://siebly.com/). For a server dedicated to Hyperliquid, see the [Hyperliquid MCP server guide](https://docs.siebly.com/hyperliquid/guides/hyperliquid-mcp-server.html).
+The open-source [crypto-exchange-mcp-server](https://github.com/harbourlark/crypto-exchange-mcp-server) reads data from Hyperliquid and nine other exchanges through the SDKs from [Siebly](https://siebly.com/). For a server dedicated to OKX, see the [OKX MCP server guide](https://docs.siebly.com/okx/guides/okx-mcp-server.html). For a server dedicated to Hyperliquid, see the [Hyperliquid MCP server guide](https://docs.siebly.com/hyperliquid/guides/hyperliquid-mcp-server.html).
 
 | SDK | Documentation | Siebly.io | GitHub |
 | --- | --- | --- | --- |
