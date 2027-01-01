@@ -253,6 +253,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Hyperliquid Angular API](/guides/hyperliquid-angular) | Build an Angular app for perpetual markets, order books, positions and Spot balances |
 | [Hyperliquid Svelte API](/guides/hyperliquid-svelte) | Build a Svelte 5 app for crypto market movers and market breadth |
 | [Hyperliquid Trade History API](/guides/hyperliquid-trade-history-api) | Export account fills, group them by order, calculate average execution prices and keep a local archive |
+| [Hyperliquid Order History API](/guides/hyperliquid-order-history-api) | Read open, filled, cancelled and rejected orders, check order status, watch updates and archive history |
 | [Hyperliquid Price Alerts API](/guides/hyperliquid-price-alerts-api) | Monitor price thresholds and percentage movements, save alerts and send webhooks |
 | [Hyperliquid Close Position API](/guides/hyperliquid-close-position-api) | Preview and submit full or partial closes with reduce-only market and limit orders |
 | [Hyperliquid Multisig API](/guides/hyperliquid-multisig-api) | Multisig signers, approval thresholds, API wallet audits and change monitoring |

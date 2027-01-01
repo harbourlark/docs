@@ -154,6 +154,8 @@ Yes. `@siebly/hyperliquid-api` works in Node.js with JavaScript or TypeScript an
 - [Use the Hyperliquid Spot API](/guides/hyperliquid-spot-api)
 - [Read Hyperliquid market data](/guides/market-data)
 
+The [Hyperliquid Order History API guide](/guides/hyperliquid-order-history-api) covers cancelled and rejected orders, order status lookups, subaccounts and HIP-3 open orders.
+
 ## Hyperliquid deposits, withdrawals and transfers
 
 See the [Hyperliquid transfers API guide](/guides/hyperliquid-transfers-api) to reconcile deposits and withdrawals, stream ledger entries and preview transfers between Spot, perpetual accounts and subaccounts.

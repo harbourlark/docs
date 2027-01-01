@@ -11,6 +11,7 @@ export default {
     { text: 'Hyperliquid REST API', link: '/guides/hyperliquid-rest-api' },
     { text: 'Hyperliquid PnL API', link: '/guides/hyperliquid-pnl-api' },
     { text: 'Hyperliquid Trade History API', link: '/guides/hyperliquid-trade-history-api' },
+    { text: 'Hyperliquid Order History API', link: '/guides/hyperliquid-order-history-api' },
     { text: 'Crypto Paper Trading API', link: '/guides/crypto-paper-trading-api' },
     { text: 'TradingView Crypto Datafeed', link: '/guides/tradingview-crypto-datafeed' },
     { text: 'Crypto Volatility API', link: '/guides/crypto-volatility-api' },
