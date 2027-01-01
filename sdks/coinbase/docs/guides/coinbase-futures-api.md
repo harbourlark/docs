@@ -126,3 +126,5 @@ To read current and historical Coinbase funding rates and estimate funding payme
 ## Coinbase Positions API guide {#coinbase-positions-api}
 
 To read open futures positions, check liquidation distances and monitor position changes, see the [Coinbase Positions API guide](/guides/coinbase-positions-api).
+
+See [Coinbase Options API](/guides/coinbase-options-api) to read call and put options chains, Greeks and implied volatility from Coinbase Global derivatives.
