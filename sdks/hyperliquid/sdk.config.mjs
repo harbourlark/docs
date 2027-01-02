@@ -159,6 +159,7 @@ export default {
     { text: 'Crypto Basis API', link: '/guides/crypto-basis-api' },
     { text: 'Crypto heatmap API', link: '/guides/crypto-heatmap-api' },
     { text: 'Crypto market sentiment API', link: '/guides/crypto-market-sentiment-api' },
+    { text: 'Crypto news API', link: '/guides/crypto-news-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
     { text: 'Crypto OHLCV API', link: '/guides/crypto-ohlcv-api' },
     { text: 'Crypto futures API', link: '/guides/crypto-futures-api' },

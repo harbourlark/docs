@@ -174,3 +174,4 @@ Positive Hyperliquid funding means long positions pay short positions. Negative 
 - [Crypto volatility API](/guides/crypto-volatility-api): measure price volatility.
 - [Long/short ratio API](https://docs.siebly.com/binance/guides/crypto-long-short-ratio-api.html): read trader positioning data.
 - [Siebly exchange SDKs](https://siebly.com/): explore all ten TypeScript SDKs.
+- [Crypto news API](/guides/crypto-news-api): collect exchange announcements and market events as JSON or RSS.
