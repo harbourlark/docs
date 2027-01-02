@@ -130,6 +130,7 @@ It refreshes candle snapshots through REST polling every 15 seconds. For event-d
 
 ## Related guides {#related}
 
+- [Crypto dashboard for 10 exchanges](/guides/crypto-dashboard): view prices, charts, order books and live Hyperliquid trades.
 - [Hyperliquid Chart API](/guides/hyperliquid-chart-api): create standalone candlestick charts and export data.
 - [Hyperliquid historical data API](/guides/hyperliquid-historical-data-api): download and store longer price histories.
 - [Hyperliquid WebSocket documentation](/guides/websockets): work with streaming market data.

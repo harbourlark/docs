@@ -244,6 +244,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Crypto chart API](/guides/crypto-chart-api) | Create candlestick, line, Heikin Ashi and comparison charts across 10 exchanges |
 | [Crypto whale tracker API](/guides/crypto-whale-tracker-api) | Detect large trades and order book walls across 10 exchanges and identify Hyperliquid taker wallets |
 | [Crypto database API](/guides/crypto-database-api) | Store prices and volume from 10 exchanges in SQLite, query saved snapshots and serve a crypto database API |
+| [Build a crypto dashboard](/guides/crypto-dashboard) | View prices, candlestick charts, order books and live Hyperliquid trades with data from 10 exchanges |
 | [Crypto watchlist API](/guides/crypto-watchlist-api) | Save multiple crypto watchlists, track changes across 10 exchanges and monitor price targets |
 | [Crypto ticker API](/guides/crypto-ticker-api) | Get normalised prices, bid and ask spreads and 24-hour volume across 10 exchanges through REST and live streams |
 | [Crypto basis API](/guides/crypto-basis-api) | Compare Spot and perpetual futures prices across 10 exchanges and get historical Hyperliquid basis and funding |

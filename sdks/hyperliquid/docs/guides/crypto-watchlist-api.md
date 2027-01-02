@@ -202,6 +202,7 @@ No. Targets only mark assets in the output. The program does not place orders or
 
 ## Related crypto watchlist guides {#related}
 
+- [Crypto dashboard for 10 exchanges](/guides/crypto-dashboard): view prices, charts, order books and live Hyperliquid trades.
 - [Crypto price API](/guides/crypto-price-api): get current prices and compare exchanges.
 - [Crypto market screener API](/guides/crypto-market-screener-api): find assets by price movement and volume.
 - [Crypto portfolio API](/guides/crypto-portfolio-api): value the assets held in your accounts.

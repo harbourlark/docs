@@ -149,6 +149,7 @@ No. It only displays completed candles. The local dashboard reloads every 60 sec
 
 ## Related crypto chart guides {#related}
 
+- [Crypto dashboard for 10 exchanges](/guides/crypto-dashboard): view prices, charts, order books and live Hyperliquid trades.
 - [Hyperliquid chart API](/guides/hyperliquid-chart-api): stream live Hyperliquid candlestick charts.
 - [Crypto OHLCV API](/guides/crypto-ohlcv-api): retrieve and aggregate candlestick data.
 - [Crypto heatmap API](/guides/crypto-heatmap-api): visualise volume and price changes across markets.
