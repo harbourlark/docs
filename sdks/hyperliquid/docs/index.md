@@ -259,6 +259,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Crypto MACD API](/guides/crypto-macd-api) | Calculate MACD, signal line crossovers, histograms and divergence for 10 exchanges |
 | [Crypto Support and Resistance API](/guides/crypto-support-resistance-api) | Find support and resistance zones, breakouts, retests and pivot points for 10 exchanges |
 | [Crypto order blocks API](/guides/crypto-order-blocks-api) | Detect bullish and bearish order blocks, retests and breaker blocks for 10 exchanges |
+| [Crypto fair value gap API](/guides/crypto-fair-value-gaps-api) | Detect bullish and bearish fair value gaps, fills and inverse fair value gaps for 10 exchanges |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |
 | [Read and record crypto trades](/guides/crypto-trades-api) | Recent and live public trades, VWAP and buy and sell volume |
 | [Build live crypto candlestick charts](/guides/crypto-ohlcv-api) | OHLCV candles, resampling and chart data |

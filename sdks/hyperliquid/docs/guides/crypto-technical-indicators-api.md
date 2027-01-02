@@ -135,3 +135,4 @@ Yes. Run `node crypto-technical-indicators-api.mts calculate --exchanges hyperli
 - [Calculate crypto MACD and detect MACD divergence](/guides/crypto-macd-api)
 - [Find crypto support and resistance and pivot points](/guides/crypto-support-resistance-api)
 - [Detect crypto order blocks and breaker blocks](/guides/crypto-order-blocks-api)
+- [Detect crypto fair value gaps and inverse fair value gaps](/guides/crypto-fair-value-gaps-api)
