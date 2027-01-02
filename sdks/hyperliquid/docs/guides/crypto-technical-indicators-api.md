@@ -139,3 +139,4 @@ Yes. Run `node crypto-technical-indicators-api.mts calculate --exchanges hyperli
 - [Detect crypto head and shoulders and inverse patterns](/guides/crypto-head-and-shoulders-api)
 - [Draw crypto trend lines and detect breakouts](/guides/crypto-trend-lines-api)
 - [Calculate crypto ADX, +DI and -DI](/guides/crypto-adx-api)
+- [Detect crypto BOS, CHoCH and liquidity sweeps](/guides/crypto-market-structure-api)

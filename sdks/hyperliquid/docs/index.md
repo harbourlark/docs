@@ -265,6 +265,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Crypto head and shoulders pattern API](/guides/crypto-head-and-shoulders-api) | Detect head and shoulders and inverse head and shoulders patterns, necklines and breakouts for 10 exchanges |
 | [Crypto trend lines API](/guides/crypto-trend-lines-api) | Draw rising and falling trend lines and channels and detect breakouts for 10 exchanges |
 | [Crypto ADX API](/guides/crypto-adx-api) | Calculate ADX, +DI and -DI and compare trend strength across 10 exchanges |
+| [Crypto Market Structure API](/guides/crypto-market-structure-api) | Detect BOS, CHoCH and liquidity sweeps across 10 exchanges and timeframes |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |
 | [Crypto depth chart API](/guides/crypto-depth-chart-api) | Draw cumulative market depth charts and record order book liquidity heatmaps for 10 exchanges |
 | [Read and record crypto trades](/guides/crypto-trades-api) | Recent and live public trades, VWAP and buy and sell volume |
