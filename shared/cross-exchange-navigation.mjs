@@ -37,6 +37,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'chatgpt-crypto-trading-bot', text: 'ChatGPT crypto trading bot', link: 'Build a ChatGPT crypto trading bot', detail: 'ChatGPT connection and OpenAI API paper trading' },
       { sdk: 'hyperliquid', slug: 'mcp-server', text: 'Crypto MCP servers and AI agents', link: 'Use crypto exchange data in an MCP server', detail: 'read-only market data tools for AI agents' },
       { sdk: 'hyperliquid', slug: 'crypto-discord-bot', text: 'Crypto Discord bot', link: 'Build a crypto Discord bot', detail: 'price slash commands, digests and alerts from 10 exchanges' },
+      { sdk: 'hyperliquid', slug: 'crypto-telegram-bot', text: 'Crypto Telegram bot', link: 'Build a crypto Telegram bot', detail: 'prices, persistent watchlists, alerts and scheduled Telegram digests from 10 exchanges' },
     ],
   },
 ];

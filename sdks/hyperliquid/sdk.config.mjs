@@ -78,6 +78,7 @@ export default {
     { text: 'Hyperliquid API Testing and Mocking', link: '/guides/hyperliquid-api-testing' },
     { text: 'Hyperliquid browser trading app', link: '/guides/hyperliquid-browser-trading' },
     { text: 'Crypto Discord bot', link: '/guides/crypto-discord-bot' },
+    { text: 'Crypto Telegram bot', link: '/guides/crypto-telegram-bot' },
     { text: 'Crypto Arbitrage API', link: '/guides/crypto-arbitrage-api' },
     { text: 'Crypto index API', link: '/guides/crypto-index-api' },
     { text: 'Hyperliquid Order Book API', link: '/guides/hyperliquid-order-book-api' },

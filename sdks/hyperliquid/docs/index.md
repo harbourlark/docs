@@ -299,6 +299,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Build a Bitcoin API](/guides/bitcoin-api) | Read live and historical Bitcoin prices from 10 exchanges, convert satoshis and stream BTC trades |
 | [Build an Ethereum API](/guides/ethereum-api) | Read ETH prices, funding and ETH/BTC ratios from 10 exchanges and convert wei |
 | [Build a Solana API](/guides/solana-api) | Read SOL prices from 10 exchanges and Solana ecosystem tokens, and convert SOL to lamports |
+| [Build a crypto Telegram bot](/guides/crypto-telegram-bot) | Get prices from 10 exchanges and receive price alerts and watchlist digests in Telegram |
 | [Build a Hyperliquid scalping bot](/guides/hyperliquid-scalping-bot) | WebSocket order book and trade imbalances, recorded data replay, paper trading and live orders |
 | [Build a Hyperliquid arbitrage bot](/guides/hyperliquid-arbitrage-bot) | Spot, perpetual and HIP-3 price differences, funding estimates, paper trading and paired orders |
 | [Backtest Hyperliquid strategies](/guides/hyperliquid-backtesting-api) | Historical candles, funding and comparisons between trading rules |
