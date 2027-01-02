@@ -101,6 +101,8 @@ The dashboard at `http://127.0.0.1:8796` shows live prices and the latest 100 al
 
 Run `current --coins HYPE` for the HYPE perpetual or `current --coins HYPE/USDC` for the HYPE Spot pair.
 
+For HYPE prices from 10 exchanges, HYPE charts and market capitalisation, see the [HYPE price API](/guides/hype-api).
+
 ### Does the Hyperliquid price API need an API key?
 
 No. All commands read public market data.
