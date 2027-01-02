@@ -269,6 +269,7 @@ USD-M Futures use USDMClient and are margined in currencies such as USDT or USDC
 
 ## Where to go next
 
+- [Draw a Binance market depth chart and liquidity heatmap](https://docs.siebly.com/hyperliquid/guides/crypto-depth-chart-api.html)
 - [Binance API reference](/reference)
 - [Migrate from binance-api-node and node-binance-api](/guides/binance-sdk-migration)
 - [Binance SDK overview on Siebly.com](https://siebly.com/sdk/binance/)

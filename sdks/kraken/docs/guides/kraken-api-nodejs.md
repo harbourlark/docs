@@ -183,6 +183,7 @@ A returned transaction ID means Kraken accepted the order. Follow private execut
 
 ## Where to go next
 
+- [Draw a Kraken market depth chart and liquidity heatmap](https://docs.siebly.com/hyperliquid/guides/crypto-depth-chart-api.html)
 - [Kraken xStocks API for tokenised stocks and ETFs](/guides/kraken-xstocks-api)
 - [Kraken API reference](/reference)
 - [Create, secure and check a Kraken API key](/guides/api-key)

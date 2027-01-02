@@ -176,6 +176,7 @@ Check the sCode of each order result as well as catching request errors. An sCod
 
 ## Where to go next
 
+- [Draw a OKX market depth chart and liquidity heatmap](https://docs.siebly.com/hyperliquid/guides/crypto-depth-chart-api.html)
 - [OKX API reference](/reference)
 - [Create, secure and check an OKX API key](/guides/api-key)
 - [OKX SDK overview on Siebly.com](https://siebly.com/sdk/okx/)

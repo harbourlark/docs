@@ -174,6 +174,7 @@ Yes. The order preview returns an estimate and any validation errors without pla
 
 ## Where to go next
 
+- [Draw a Coinbase market depth chart and liquidity heatmap](https://docs.siebly.com/hyperliquid/guides/crypto-depth-chart-api.html)
 - [Coinbase Advanced Trade API and sandbox](/guides/coinbase-advanced-trade-api)
 - [Coinbase API reference](/reference)
 - [Create, secure and check a Coinbase API key](/guides/api-key)

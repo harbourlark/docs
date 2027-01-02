@@ -337,6 +337,7 @@ Use `getUserNonFundingLedgerUpdates()` for deposits, withdrawals and transfers, 
 
 ## Where to go next
 
+- [Draw a Hyperliquid market depth chart and liquidity heatmap](/guides/crypto-depth-chart-api)
 - [Hyperliquid API over WebSocket requests](/guides/websocket-api)
 - [Build a live dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)
 - [Migrate Hyperliquid API code from another npm package](/guides/hyperliquid-sdk-migration)

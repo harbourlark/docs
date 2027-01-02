@@ -170,6 +170,7 @@ Use WebsocketClient and subscribeV5() for WebSocket streams. The client reconnec
 
 ## Where to go next
 
+- [Draw a Bybit market depth chart and liquidity heatmap](https://docs.siebly.com/hyperliquid/guides/crypto-depth-chart-api.html)
 - [Create, secure and check a Bybit API key](/guides/api-key)
 - [Bybit API reference](/reference)
 - [Bybit SDK overview on Siebly.com](https://siebly.com/sdk/bybit/)
