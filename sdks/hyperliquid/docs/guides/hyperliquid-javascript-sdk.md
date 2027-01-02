@@ -96,6 +96,8 @@ The dashboard accepts up to 10 markets. It resolves readable Spot names with `na
 
 Browsers receive only the public market data. The server listens on `127.0.0.1`, so other computers cannot connect to it. To build a frontend that calls Hyperliquid directly, follow the [Vite guide](/environments/vite) or [React guide](/environments/react). Direct browser requests depend on Hyperliquid's CORS policy.
 
+To export earlier account activity, use the [Hyperliquid account statement module](/guides/hyperliquid-api-nodejs#account-statement). It writes fills, funding payments, deposits and transfers to JSON or CSV, using the same public account address as the account report above.
+
 ## Use the SDK from CommonJS {#commonjs}
 
 Existing CommonJS projects can load the same package with `require()`. Save this as `order-book.cjs`:

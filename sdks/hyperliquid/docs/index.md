@@ -150,6 +150,8 @@ Save the program as `testnet-order.mts`. Put `HYPERLIQUID_ACCOUNT_ADDRESS` and `
 
 To list market identifiers across all Hyperliquid DEXs, resolve an API wallet to its main account, or check an order and its fills after a timeout, import [`createHyperliquidInspector()`](/guides/hyperliquid-api-nodejs#hyperliquid-api-discovery) from the module in the Hyperliquid API guide.
 
+To retain history beyond the latest API response, [export Hyperliquid fills, funding payments and transfers](/guides/hyperliquid-api-nodejs#account-statement) to JSON or CSV, or [store closed candles from 10 exchanges in SQLite](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html#historical-candles). The candle synchroniser requests only timestamps missing from your database.
+
 ## Hyperliquid REST and WebSocket clients {#clients}
 
 | Client                                                  | Purpose                                                                  |

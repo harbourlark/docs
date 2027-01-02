@@ -43,7 +43,7 @@ if (siblings.length) {
 // module resolution and strict settings, leaving the other examples on the
 // SDK's existing configuration.
 const modernFiles = files.filter(
-  (file) => (process.env.SDK_ID === 'binance' && ['binance-testnet.ts', 'binance-order-history-api.ts', 'binance-deposits-withdrawals-api.ts', 'binance-mcp-server.ts', 'binance-api-key.ts', 'binance-tradingview-webhook.ts', 'binance-account-balance-api.ts', 'binance-nextjs.ts', 'binance-api-products.ts', 'crypto-exchange-orderbooks.ts'].includes(path.basename(file))) ||
+  (file) => (process.env.SDK_ID === 'binance' && ['binance-testnet.ts', 'binance-order-history-api.ts', 'binance-deposits-withdrawals-api.ts', 'binance-mcp-server.ts', 'binance-api-key.ts', 'binance-tradingview-webhook.ts', 'binance-account-balance-api.ts', 'binance-nextjs.ts', 'binance-api-products.ts', 'crypto-exchange-orderbooks.ts', 'crypto-exchange-candles.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'okx' && ['okx-order-history-api.ts', 'okx-tradingview-webhook.ts', 'okx-open-interest-api.ts', 'okx-nextjs.ts', 'okx-mcp-server.ts', 'okx-api-key.ts', 'okx-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'bybit' && ['bybit-testnet.ts', 'bybit-tradingview-webhook.ts', 'bybit-deposits-withdrawals-api.ts', 'bybit-open-interest-api.ts', 'bybit-nextjs.ts', 'bybit-mcp-server.ts', 'bybit-api-key.ts', 'bybit-account-balance-api.ts'].includes(path.basename(file))) ||
     (process.env.SDK_ID === 'coinbase' && ['coinbase-advanced-trade-api.ts', 'coinbase-tradingview-webhook.ts', 'coinbase-options-api.ts', 'coinbase-nextjs.ts', 'coinbase-mcp-server.ts', 'coinbase-api-key.ts', 'coinbase-account-balance-api.ts'].includes(path.basename(file))) ||

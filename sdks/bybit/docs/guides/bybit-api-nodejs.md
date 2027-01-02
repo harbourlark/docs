@@ -67,6 +67,8 @@ Bybit returns prices and quantities as decimal strings. Keep them as strings whe
 
 The client uses `throwExceptions: true`, so a Bybit response with a nonzero `retCode` rejects the request. Without this option, check `retCode` yourself.
 
+To retain Bybit Spot klines after reading them, [save candles to a SQLite database](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html#historical-candles) with `--exchanges bybit`. The module stores the oldest candles first, checks for missing intervals and exports the database to CSV.
+
 ## Stream live Bybit prices {#live-prices}
 
 Polling REST returns one snapshot at a time. For a continuously updated price, subscribe to WebSocket topics. Save this as `bybit-stream.ts` and run `node bybit-stream.ts`.

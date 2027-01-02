@@ -68,6 +68,8 @@ On success, REST methods return the response's `data` array. OKX represents pric
 
 To compare Spot and perpetual swaps across several assets or export all live markets, use the [OKX market data monitor](https://docs.siebly.com/okx/guides/market-data.html#okx-market-data-api).
 
+The [SQLite candle synchroniser](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html#historical-candles) uses OKX `getHistoricCandles()` to download up to 300 candles per request. Select `--exchanges okx` for OKX only. Daily candles use OKX `1Dutc`, and subsequent runs retrieve only missing intervals.
+
 ## Stream live OKX prices {#live-prices}
 
 For continuously updated prices, subscribe to a WebSocket channel. Save this as `okx-stream.ts` and run `node okx-stream.ts`.

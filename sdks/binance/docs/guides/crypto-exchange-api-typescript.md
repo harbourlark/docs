@@ -3,6 +3,8 @@ title: "Crypto exchange API: REST and WebSocket for 10 exchanges"
 titleTemplate: ":title | Siebly Docs"
 description: "A crypto exchange API lets your application read prices and order books, stream live data, check balances and place orders. Use Siebly SDKs to connect to 10 crypto exchanges in TypeScript or JavaScript."
 faq:
+  - q: "How do I download historical data from crypto exchange APIs?"
+    a: "Request candles from each exchange REST API and paginate through the required time range. The candle synchronisation module stores closed candles from all 10 exchanges in SQLite, downloads only missing candles on later runs and exports the stored data to CSV. These public requests do not need an API key."
   - q: "What is a crypto exchange API?"
     a: "A crypto exchange API is the interface an exchange offers to programs. REST endpoints return market data, balances and order results on request, and WebSocket streams push live prices, order books and account updates. Most exchanges offer public market data without credentials and require signed requests for account and trading calls."
   - q: "How do I use a crypto exchange API in TypeScript?"
@@ -252,6 +254,87 @@ else console.error(result.skipped);
 ::: details Show crypto-exchange-orderbooks.mts
 
 <<< @/../examples/crypto-exchange-orderbooks.ts
+
+:::
+
+## Store historical candles from 10 crypto exchange APIs {#historical-candles}
+
+Historical price data lets your application load a chart or compare markets without downloading the same candles on every request. Save the [candle synchronisation module](#historical-candles-program) as \`crypto-exchange-candles.mts\` after installing all 10 SDKs listed above. Node.js 24 runs the TypeScript file directly and includes the built-in \`node:sqlite\` module.
+
+```sh
+node crypto-exchange-candles.mts sync --asset BTC --interval 1h --count 48 --csv btc-hourly.csv
+node crypto-exchange-candles.mts sync --asset ETH --interval 1d --from 2026-12-01 --to 2027-01-01 --db eth.db
+node crypto-exchange-candles.mts sync --asset BTC --interval 15m --count 96 --exchanges hyperliquid,binance,bybit,okx
+node crypto-exchange-candles.mts export --asset ETH --interval 1d --from 2026-12-01 --to 2027-01-01 --db eth.db --csv eth-daily.csv
+```
+
+Public candle requests need no API key. The default database is \`crypto-candles.db\` in the current directory. With \`--count\`, the module reads the latest closed candles. With \`--from\` and \`--to\`, it reads from midnight UTC on the first date up to, but excluding, midnight UTC on the second date. The \`export\` command reads only the local database.
+
+### Candle markets and response limits {#historical-candles-markets}
+
+| Exchange | SDK candle method | Market for BTC | Candles requested per page |
+| --- | --- | --- | --- |
+| Hyperliquid | \`RestClient.getCandles()\` | BTC perpetual | 1,000 |
+| Binance | \`MainClient.getKlines()\` | BTCUSDT Spot | 1,000 |
+| Bybit | \`RestClientV5.getKline()\` | BTCUSDT Spot | 1,000 |
+| OKX | \`RestClient.getHistoricCandles()\` | BTC-USDT Spot | 300 |
+| Bitget | \`RestClientV2.getSpotCandles()\`, \`RestClientV2.getSpotHistoricCandles()\` | BTCUSDT Spot | 200 |
+| KuCoin | \`SpotClient.getKlines()\` | BTC-USDT Spot | 1,000 |
+| Gate.io | \`RestClient.getSpotCandles()\` | BTC_USDT Spot | 1,000 |
+| Coinbase | \`CBAdvancedTradeClient.getPublicProductCandles()\` | BTC-USD Spot | 300 |
+| Kraken | \`SpotClient.getCandles()\` | BTCUSD Spot | Latest available series in one request |
+| HTX | \`FuturesClient.getLinearSwapKlines()\` | BTC-USDT perpetual | 500 |
+
+Supported intervals are \`1m\`, \`5m\`, \`15m\`, \`1h\`, \`4h\` and \`1d\`. Daily candles start at midnight UTC, including OKX and Bitget, where the module requests the UTC daily series. For four-hour candles, exclude Coinbase with \`--exchanges\` or use one-hour candles, because this module stores only native exchange intervals. Maximum historic coverage depends on the exchange. Kraken returns approximately its most recent 720 OHLC candles. Hyperliquid retains the most recent 5,000 candles for each coin and interval.
+
+Compare prices within the same quote currency: Coinbase and Kraken return USD prices, the other centralised exchanges use USDT, and Hyperliquid perpetuals use USDC margin. The stored volume is in the base asset. Keep Spot and perpetual volumes separate when combining data.
+
+### Download only missing candles {#historical-candles-sync}
+
+The database uses the exchange, asset, interval and candle opening time as its primary key. When you run \`sync\` again, the module finds timestamps that are absent and groups consecutive gaps into requests. It saves each successful response in a separate transaction. If an exchange fails after two attempts, its earlier pages remain saved and the other exchanges continue. Each request times out after 20 seconds, and up to five exchanges are queried at once.
+
+The command prints the number of requests, written candles, stored candles and missing candles for each exchange. It exits with code 2 if any candle is missing or any request fails. A gap can mean that the exchange did not publish a candle, that the market was not yet listed, or that the requested period is outside the exchange's available history. The next synchronisation tries to fill those gaps again. Each run accepts up to 5,000 candles per exchange; split longer periods into several date ranges.
+
+### Read stored candles in your application {#historical-candles-import}
+
+```typescript
+import { openCandleDatabase } from './crypto-exchange-candles.mts';
+
+const store = openCandleDatabase('crypto-candles.db');
+try {
+  const hour = 60 * 60 * 1000;
+  const endTime = Math.floor(Date.now() / hour) * hour;
+  const startTime = endTime - 24 * hour;
+  const results = await store.sync({
+    asset: 'BTC',
+    interval: '1h',
+    startTime,
+    endTime,
+    exchanges: ['hyperliquid', 'binance'],
+  });
+  for (const result of results) {
+    if (result.error || result.missing.length) {
+      console.error(result.exchange, result.error ?? 'Missing candles', result.missing.length);
+    }
+  }
+  const candles = store.read(
+    { exchange: 'hyperliquid', asset: 'BTC', interval: '1h' },
+    startTime,
+    endTime,
+  );
+  console.log(candles.at(-1));
+} finally {
+  store.close();
+}
+```
+
+Scheduling the \`sync\` command with cron or another job scheduler keeps the database current. If you run it hourly with \`--count 48\`, the overlap covers a previous run that failed or did not start. For live updates to the candle that is still open, see the [crypto OHLCV chart guide](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html).
+
+### Crypto exchange candle synchronisation module {#historical-candles-program}
+
+::: details Show crypto-exchange-candles.mts
+
+<<< @/../examples/crypto-exchange-candles.ts
 
 :::
 

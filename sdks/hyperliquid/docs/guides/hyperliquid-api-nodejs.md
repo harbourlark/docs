@@ -3,6 +3,8 @@ title: "Hyperliquid API: market data, accounts and trading in TypeScript"
 titleTemplate: ":title | Siebly Docs"
 description: "The Hyperliquid API provides market data, public account information, WebSocket streams and signed trading. Use @siebly/hyperliquid-api to find markets, inspect API wallets and check orders."
 faq:
+  - q: "How do I download Hyperliquid deposits, withdrawals and funding history?"
+    a: "Use getUserNonFundingLedgerUpdates() for deposits, withdrawals and transfers, and getUserFundingHistory() for funding payments. Both take a public account address and a time range. Combine them with getUserFillsByTime() to export a single account statement."
   - q: "How do I use the Hyperliquid API in Node.js?"
     a: "Install @siebly/hyperliquid-api and create a RestClient. Use it to read market data and account state, and WebsocketClient to stream live updates."
   - q: "Does the Hyperliquid API need an API key?"
@@ -220,6 +222,69 @@ console.log(markets.map(({ name, coin, assetId }) => ({ name, coin, assetId })))
 
 :::
 
+## Export Hyperliquid account history to JSON or CSV {#account-statement}
+
+Use the [statement module](#account-statement-program) to combine an account's fills, funding payments, deposits, withdrawals and transfers into one timeline. It also reads the account value and PnL history returned by \`getPortfolio()\`. Only the public address of the main account, subaccount or vault is needed. Save the module as \`hyperliquid-account-statement.mts\` in the project you installed earlier.
+
+```sh
+node hyperliquid-account-statement.mts 0x1111111111111111111111111111111111111111 --days 7
+node hyperliquid-account-statement.mts 0x1111111111111111111111111111111111111111 --from 2026-12-01 --to 2027-01-01 --output december.csv
+node hyperliquid-account-statement.mts 0x1111111111111111111111111111111111111111 --days 30 --subaccounts --output all-accounts.json
+```
+
+The \`--from\` and \`--to\` dates are midnight UTC. The first date is included and the second is excluded. With \`--subaccounts\`, the program writes a separate statement for each subaccount of the master account. Add \`--testnet\` to read Testnet. If the address belongs to an API wallet, first [find its main account](#inspect-account).
+
+| Data | SDK method | Rows per response |
+| --- | --- | --- |
+| Fills | \`getUserFillsByTime()\` | Up to 2,000 |
+| Funding payments | \`getUserFundingHistory()\` | Up to 500 |
+| Deposits, withdrawals and transfers | \`getUserNonFundingLedgerUpdates()\` | Up to 2,000 |
+| Account value and PnL history | \`getPortfolio()\` | Sampled series for each portfolio period |
+
+### Read each page of account history {#account-statement-pagination}
+
+When a response is full, the module requests the next page starting at the last timestamp received. That timestamp is inclusive, so records already collected at the boundary are skipped on the next page. Each source reads up to 10 pages. If it reaches that limit, \`collection\` marks the source as incomplete, the command saves the available records and exits with code 2. Run it again with a shorter date range to collect the rest.
+
+<<< @/../examples/hyperliquid-account-statement.ts#pagination
+
+Hyperliquid makes only the most recent 10,000 fills available through the API. Save statements regularly if you need to retain older fills.
+
+### Understand the statement totals {#account-statement-fields}
+
+In the CSV file, \`amount\` is the executed price multiplied by the executed size for a fill. For this converted value, \`currency\` is empty, because Spot markets can use different quote tokens; the original price, size and other fields remain in \`details\`. Funding amounts are in USDC. Ledger entries retain their original \`delta.type\`, and the JSON export preserves every ledger field.
+
+\`fundingReceived\` is the signed sum of funding payments. Deposits and withdrawals in the summary count only ledger entries of type \`deposit\` and \`withdraw\`. Internal transfers between Spot and perpetual balances, transfers to subaccounts and vault transactions remain separate events, so moving funds within an account does not increase those totals. Trading costs are grouped by the token in which each fill incurred them. Do not add ledger amounts across different currencies.
+
+The portfolio series has its own sampling and periods. The module keeps only the portfolio points whose timestamps fall within your date range, so a short range can contain few or no points.
+
+### Import the statement module {#account-statement-import}
+
+```typescript
+import { createHyperliquidStatements } from './hyperliquid-account-statement.mts';
+
+const api = createHyperliquidStatements();
+const end = Date.now();
+const statement = await api.getStatement(
+  '0x1111111111111111111111111111111111111111',
+  end - 7 * 24 * 60 * 60 * 1000,
+  end,
+);
+const transfers = statement.events.filter((event) => event.source === 'ledger');
+console.table(transfers.map(({ time, kind, amount, currency }) => ({
+  time: new Date(time).toISOString(), kind, amount, currency,
+})));
+```
+
+Keep exported account files private or publish only the fields your application needs. For a combined export from other exchanges, see the [crypto transaction history guide](/guides/crypto-transaction-history-api).
+
+### Hyperliquid account statement module {#account-statement-program}
+
+::: details Show hyperliquid-account-statement.mts
+
+<<< @/../examples/hyperliquid-account-statement.ts
+
+:::
+
 ## Handle Hyperliquid API errors and rate limits
 
 | Problem | What to check |
@@ -265,6 +330,10 @@ Call RestClient.getUserRole() with the API wallet address. For an approved API w
 ### How do I check a Hyperliquid order after a timeout?
 
 Call getOrderStatus() with the main account address and the exchange order ID or client order ID. Then read the account fills to see how much executed. Do not resend an order solely because the first request timed out.
+
+### How do I download Hyperliquid deposits, withdrawals and funding history?
+
+Use `getUserNonFundingLedgerUpdates()` for deposits, withdrawals and transfers, and `getUserFundingHistory()` for funding payments. Both take a public account address and a time range. Combine them with `getUserFillsByTime()` to export a single [account statement](#account-statement).
 
 ## Where to go next
 

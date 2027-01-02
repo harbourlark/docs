@@ -57,6 +57,8 @@ console.log({
 
 Run `node prices.mjs`. The example stops with an error if either side of the order book is empty. For TypeScript project setup, see the [Node.js quickstart](/getting-started). The [Binance API guide](/guides/binance-api-nodejs#binance-api-products) adds a reusable module and JSON server for Spot, USD-M Futures and COIN-M Futures.
 
+To save Binance historical candles alongside data from nine other exchanges, [synchronise closed candles to SQLite](/guides/crypto-exchange-api-typescript#historical-candles). Later runs download only the candles missing from the database.
+
 ## Choose a client
 
 <!--@include: ./clients.md#client-list-->
