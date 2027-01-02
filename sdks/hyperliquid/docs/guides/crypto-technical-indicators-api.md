@@ -132,3 +132,4 @@ Yes. Run `node crypto-technical-indicators-api.mts calculate --exchanges hyperli
 - [Calculate daily, weekly and anchored crypto VWAP](/guides/crypto-vwap-api)
 - [Detect regular and hidden crypto RSI divergence](/guides/crypto-rsi-divergence-api)
 - [Detect crypto golden crosses and death crosses](/guides/crypto-golden-cross-api)
+- [Calculate crypto MACD and detect MACD divergence](/guides/crypto-macd-api)

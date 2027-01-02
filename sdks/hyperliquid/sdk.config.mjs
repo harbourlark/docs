@@ -165,6 +165,7 @@ export default {
     { text: 'Crypto VWAP API', link: '/guides/crypto-vwap-api' },
     { text: 'Crypto RSI divergence API', link: '/guides/crypto-rsi-divergence-api' },
     { text: 'Crypto golden cross API', link: '/guides/crypto-golden-cross-api' },
+    { text: 'Crypto MACD API', link: '/guides/crypto-macd-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
     { text: 'Crypto OHLCV API', link: '/guides/crypto-ohlcv-api' },
     { text: 'Crypto futures API', link: '/guides/crypto-futures-api' },
