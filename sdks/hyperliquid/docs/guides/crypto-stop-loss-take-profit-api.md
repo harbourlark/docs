@@ -146,3 +146,4 @@ Yes. The program on this page prints the SDK requests without sending them. Only
 - [Read positions across exchanges](/guides/crypto-positions-api)
 - [Hyperliquid API in Node.js](/guides/hyperliquid-api-nodejs)
 - [Explore Siebly SDKs](https://siebly.com/)
+- [Calculate crypto position size](/guides/crypto-position-size-calculator)

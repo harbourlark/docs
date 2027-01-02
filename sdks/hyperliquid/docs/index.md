@@ -251,6 +251,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Build a crypto market heatmap](/guides/crypto-heatmap-api) | Market treemap sized by trading volume and coloured by price change across 10 exchanges |
 | [Measure crypto market sentiment](/guides/crypto-market-sentiment-api) | Sentiment scores across 10 exchanges and Hyperliquid funding |
 | [Build a crypto news API](/guides/crypto-news-api) | Collect exchange announcements, detect price and volume events on 10 exchanges and publish RSS |
+| [Crypto position size calculator](/guides/crypto-position-size-calculator) | Calculate long and short order quantities using live prices and market rules from 10 exchanges |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |
 | [Read and record crypto trades](/guides/crypto-trades-api) | Recent and live public trades, VWAP and buy and sell volume |
 | [Build live crypto candlestick charts](/guides/crypto-ohlcv-api) | OHLCV candles, resampling and chart data |
