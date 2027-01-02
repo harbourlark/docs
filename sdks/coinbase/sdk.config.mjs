@@ -260,6 +260,7 @@ export default {
   referenceExcludeProperties: ['affiliate_promotion_fee', 'referrer_id'],
   guides: [
     { text: 'Complete Coinbase API guide', link: '/guides/coinbase-api-nodejs' },
+    { text: 'Coinbase Advanced Trade API and Sandbox', link: '/guides/coinbase-advanced-trade-api' },
     { text: 'Coinbase Spot API', link: '/guides/coinbase-spot-api' },
     { text: 'Coinbase Price API', link: '/guides/coinbase-price-api' },
     { text: 'Coinbase Trading Pairs API', link: '/guides/coinbase-trading-pairs-api' },

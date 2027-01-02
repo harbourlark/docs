@@ -94,6 +94,7 @@ To read perpetual, Spot and HIP-3 data from Hyperliquid alongside Coinbase, use 
 ## Next steps
 
 - [Follow the complete Coinbase API guide in Node.js and TypeScript](/guides/coinbase-api-nodejs).
+- [Build with the Coinbase Advanced Trade API and sandbox](/guides/coinbase-advanced-trade-api).
 - [Read market data](/guides/market-data) or [subscribe to updates](/guides/websockets).
 - [Use the Coinbase Spot API for market data, balances and orders](/guides/coinbase-spot-api).
 - [Read Coinbase futures, compare the futures curve and manage futures orders](/guides/coinbase-futures-api).
