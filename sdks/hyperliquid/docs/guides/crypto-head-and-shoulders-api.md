@@ -182,3 +182,4 @@ Yes. This program uses public candle data and does not require exchange API keys
 - [Calculate crypto Fibonacci retracement levels](/guides/crypto-fibonacci-retracement-api)
 - [Calculate crypto technical indicators](/guides/crypto-technical-indicators-api)
 - [Hyperliquid API and SDK](https://siebly.com/)
+- [Draw crypto trend lines and detect breakouts](/guides/crypto-trend-lines-api)

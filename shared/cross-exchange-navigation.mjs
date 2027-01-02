@@ -19,6 +19,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'crypto-order-blocks-api', text: 'Crypto order blocks API', link: 'Detect crypto order blocks', detail: 'Bullish and bearish order blocks, retests and breaker blocks from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-fair-value-gaps-api', text: 'Crypto fair value gap API', link: 'Detect crypto fair value gaps', detail: 'Bullish and bearish fair value gaps, fills and inversions from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-head-and-shoulders-api', text: 'Crypto head and shoulders pattern API', link: 'Detect crypto head and shoulders patterns', detail: 'Head and shoulders and inverse patterns with necklines and breakouts from 10 exchanges' },
+      { sdk: 'hyperliquid', slug: 'crypto-trend-lines-api', text: 'Crypto trend lines API', link: 'Draw crypto trend lines', detail: 'Rising and falling trend lines, channels and breakouts from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-order-book-api', text: 'Crypto order book API', link: 'Read crypto order books and market depth', detail: 'bid-ask spreads, liquidity and estimated execution prices' },
       { sdk: 'hyperliquid', slug: 'crypto-trades-api', text: 'Crypto trades API', link: 'Read and record crypto trades', detail: 'recent and live public trades, VWAP and buy and sell volume' },
       { sdk: 'hyperliquid', slug: 'crypto-ohlcv-api', text: 'Crypto OHLCV API', link: 'Build live crypto candlestick charts', detail: 'OHLCV candles, resampling and chart data' },

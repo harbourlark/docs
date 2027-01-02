@@ -193,3 +193,4 @@ No. They mark prices derived from a past price move. The price can cross several
 - [Hyperliquid JavaScript SDK: build a live market dashboard](/guides/hyperliquid-javascript-sdk)
 - [Binance API: Spot and Futures market data, accounts and trading](https://docs.siebly.com/binance/guides/binance-api-nodejs.html)
 - [Create a crypto exchange API service for 10 exchanges](/guides/crypto-exchange-api)
+- [Draw crypto trend lines and detect breakouts](/guides/crypto-trend-lines-api)
