@@ -26,6 +26,7 @@ export default {
     { text: 'Stop-loss and take-profit API', link: '/guides/crypto-stop-loss-take-profit-api' },
     { text: 'Crypto Positions API', link: '/guides/crypto-positions-api' },
     { text: 'Crypto Trade History API', link: '/guides/crypto-trade-history-api' },
+    { text: 'Crypto Tax API', link: '/guides/crypto-tax-api' },
     { text: 'Crypto Deposits and Withdrawals API', link: '/guides/crypto-deposits-withdrawals-api' },
     { text: 'Crypto networks and deposit addresses API', link: '/guides/crypto-networks-api' },
     { text: 'Crypto Transaction History API', link: '/guides/crypto-transaction-history-api' },

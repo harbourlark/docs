@@ -193,3 +193,7 @@ No. All exchange requests read account history; the program writes only local fi
 | Coinbase | [Coinbase TypeScript SDK](https://docs.siebly.com/coinbase/) |
 | Kraken | [Kraken TypeScript SDK](https://docs.siebly.com/kraken/) |
 | HTX | [HTX TypeScript SDK](https://docs.siebly.com/htx/) |
+
+## Annual crypto tax records {#crypto-tax-api}
+
+The [crypto tax API](/guides/crypto-tax-api) creates annual trade reports for 10 exchanges, with FIFO or average cost basis and a list of missing download periods.

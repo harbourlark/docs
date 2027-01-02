@@ -349,6 +349,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 - [Place stop-loss and take-profit orders across 10 exchanges](/guides/crypto-stop-loss-take-profit-api).
 - [Get crypto futures positions across 10 exchanges](/guides/crypto-positions-api).
 - [Export crypto trade history and calculate average execution prices across 10 exchanges](/guides/crypto-trade-history-api).
+- [Prepare annual crypto tax records and calculate cost basis across 10 exchanges](/guides/crypto-tax-api).
 - [Export and match crypto deposits and withdrawals across 10 exchanges](/guides/crypto-deposits-withdrawals-api).
 - [Check crypto blockchain networks and deposit addresses across 10 exchanges](/guides/crypto-networks-api).
 - [Stream crypto account orders, fills and balances across 10 exchanges](/guides/crypto-account-updates-api).

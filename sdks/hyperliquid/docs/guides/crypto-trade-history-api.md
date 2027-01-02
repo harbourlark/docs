@@ -142,5 +142,6 @@ Yes. Every request in this program is read-only.
 - [Get started with the Hyperliquid API](/guides/hyperliquid-api-nodejs)
 - [Read Hyperliquid positions](/guides/hyperliquid-positions-api)
 - [Export balances across exchanges](/guides/crypto-portfolio-api)
+- [Prepare annual crypto tax records and calculate cost basis](/guides/crypto-tax-api)
 - [Export crypto deposits and withdrawals](/guides/crypto-deposits-withdrawals-api)
 - [Explore Siebly SDKs](https://siebly.com/)
