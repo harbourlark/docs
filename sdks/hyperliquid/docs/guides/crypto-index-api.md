@@ -108,6 +108,7 @@ Each exchange has its own trades and closing prices. The program also reads Spot
 - [Get crypto prices from 10 exchanges](/guides/crypto-price-api)
 - [Download historical crypto data](/guides/historical-crypto-data-api)
 - [Calculate crypto correlations](/guides/crypto-correlation-api)
+- [Calculate crypto market cap and Bitcoin dominance](/guides/crypto-market-cap-api)
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
 - [Hyperliquid documentation home](https://docs.siebly.com/hyperliquid/)
 - [Siebly SDKs](https://siebly.io/)

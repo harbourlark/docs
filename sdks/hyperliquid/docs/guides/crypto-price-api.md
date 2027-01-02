@@ -214,3 +214,7 @@ To save selected assets in named lists and track their prices across Hyperliquid
 ## Crypto tickers for 10 exchanges {#crypto-ticker-api}
 
 To get normalised prices, bid and ask spreads and 24-hour volume from Hyperliquid and nine other exchanges, see the [crypto ticker API guide](/guides/crypto-ticker-api).
+
+## Crypto market cap API {#crypto-market-cap-api}
+
+To multiply crypto prices by circulating supply, rank assets by market cap and calculate Bitcoin dominance, see the [crypto market cap API guide](/guides/crypto-market-cap-api).

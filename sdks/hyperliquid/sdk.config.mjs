@@ -122,6 +122,7 @@ export default {
     { text: 'Solana API for 10 Exchanges', link: '/guides/solana-api' },
     { text: 'XRP API for 10 Exchanges', link: '/guides/xrp-api' },
     { text: 'HYPE Price API for 10 Exchanges', link: '/guides/hype-api' },
+    { text: 'Crypto Market Cap API for 10 Exchanges', link: '/guides/crypto-market-cap-api' },
     { text: 'Crypto converter API', link: '/guides/crypto-converter-api' },
     { text: 'Stablecoin API', link: '/guides/stablecoin-api' },
     { text: 'Crypto price alerts API', link: '/guides/crypto-price-alerts-api' },

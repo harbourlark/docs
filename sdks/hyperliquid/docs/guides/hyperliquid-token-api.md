@@ -138,6 +138,7 @@ Circulating supply is the amount reported as circulating. Total supply is the am
 - [Read Hyperliquid Spot markets and place orders](/guides/hyperliquid-spot-api)
 - [Read Hyperliquid vault data](https://docs.siebly.com/hyperliquid/guides/hyperliquid-vaults-api.html)
 - [Track HYPE staking](/guides/hyperliquid-staking-api)
+- [Calculate crypto market cap from 10 exchanges](/guides/crypto-market-cap-api)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
 
 ## HyperEVM API guide {#hyperliquid-hyperevm-api}

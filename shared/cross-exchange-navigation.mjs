@@ -30,6 +30,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'solana-api', text: 'Solana API', link: 'Solana API for 10 exchanges', detail: 'SOL prices, ecosystem tokens, SOL/BTC and SOL/ETH ratios and lamports' },
       { sdk: 'hyperliquid', slug: 'xrp-api', text: 'XRP API', link: 'XRP API for 10 exchanges', detail: 'XRP prices, direct trading pairs, drop conversions and destination tags' },
       { sdk: 'hyperliquid', slug: 'hype-api', text: 'HYPE price API', link: 'HYPE price API for 10 exchanges', detail: 'HYPE prices, Spot and perpetual charts, market capitalisation and wallet valuations' },
+      { sdk: 'hyperliquid', slug: 'crypto-market-cap-api', text: 'Crypto market cap API', link: 'Crypto market cap API for 10 exchanges', detail: 'Crypto market caps, Bitcoin dominance, historical market caps and fully diluted valuations' },
       { sdk: 'hyperliquid', slug: 'crypto-algorithmic-trading', text: 'Crypto algorithmic trading', link: 'Build a crypto algorithmic trading program', detail: 'backtesting, paper trading and orders with position limits' },
     ],
   },

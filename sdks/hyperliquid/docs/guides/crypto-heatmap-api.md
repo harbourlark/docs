@@ -145,6 +145,7 @@ The Kraken Spot ticker reports the opening price at the start of the current UTC
 ## Related guides {#related}
 
 - [Crypto price API](/guides/crypto-price-api): get current prices from ten exchanges.
+- [Crypto market cap API](/guides/crypto-market-cap-api): rank cryptocurrencies by market capitalisation and track historical changes.
 - [Hyperliquid HIP-3 API](/guides/hyperliquid-hip3-api): list and read builder-deployed perpetual markets.
 - [Hyperliquid chart API](/guides/hyperliquid-chart-api): draw live candlestick charts.
 - [Crypto market screener API](/guides/crypto-market-screener-api): filter markets by volume, price and spread.
