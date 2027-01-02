@@ -183,6 +183,7 @@ A returned transaction ID means Kraken accepted the order. Follow private execut
 
 ## Where to go next
 
+- [Kraken xStocks API for tokenised stocks and ETFs](/guides/kraken-xstocks-api)
 - [Kraken API reference](/reference)
 - [Create, secure and check a Kraken API key](/guides/api-key)
 - [Kraken SDK overview on Siebly.com](https://siebly.com/sdk/kraken/)

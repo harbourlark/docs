@@ -120,6 +120,7 @@ Kraken Spot has no public testnet. Run order commands without `--send` for a loc
 
 ## Related Kraken Spot guides {#next-steps}
 
+- [Kraken xStocks API for tokenised stocks and ETFs](/guides/kraken-xstocks-api)
 - [Use the Kraken API in Node.js](/guides/kraken-api-nodejs)
 - [Subscribe to Kraken public WebSocket streams](/guides/websockets)
 - [Handle Kraken API errors](/guides/errors)

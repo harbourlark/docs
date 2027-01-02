@@ -57,6 +57,7 @@ To read perpetual, Spot and HIP-3 data from Hyperliquid alongside Kraken, use th
 | [Download historical crypto data](https://docs.siebly.com/hyperliquid/guides/historical-crypto-data-api.html) | Candles for a date range, exported to CSV, JSON or SQLite |
 | [Read crypto futures and open interest](https://docs.siebly.com/hyperliquid/guides/crypto-futures-api.html) | Perpetual contract specifications, mark prices and index prices |
 | [Kraken Price API](/guides/kraken-price-api) | Current and historical Spot prices, market movers, conversions and price alerts |
+| [Kraken xStocks API](/guides/kraken-xstocks-api) | Tokenised stock and ETF markets, prices, candles, live streams and holdings |
 | [Kraken Trading Pairs API](/guides/kraken-trading-pairs-api) | Spot symbols, price tick sizes, minimum orders, order rounding and listing changes |
 | [Kraken Volume API](/guides/kraken-volume-api) | 24-hour and historical Spot trading volume, volume profiles and volume spike detection |
 | [Kraken Trade History API](/guides/kraken-trade-history-api) | Export account fills to CSV and JSON, calculate average execution prices and maintain an archive |
