@@ -99,3 +99,5 @@ Pass order prices and sizes as strings in plain decimal notation, such as `"0.00
 - [Hyperliquid SDK overview on Siebly.com](https://siebly.com/sdk/hyperliquid/)
 - [Source code on GitHub](https://github.com/sieblyio/hyperliquid-api)
 - [More Hyperliquid SDK questions](/faq/)
+
+Run the [Hyperliquid TypeScript and JavaScript SDK examples](https://docs.siebly.com/hyperliquid/#hyperliquid-monitor) to load market data and stream order books with one module.

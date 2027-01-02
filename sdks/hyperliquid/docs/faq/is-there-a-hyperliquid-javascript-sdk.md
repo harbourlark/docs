@@ -56,3 +56,5 @@ See [WebSocket subscriptions](/guides/websockets) for order books, trades, candl
 - [Hyperliquid SDK overview on Siebly.com](https://siebly.com/sdk/hyperliquid/)
 - [Source code on GitHub](https://github.com/sieblyio/hyperliquid-api)
 - [More Hyperliquid SDK questions](/faq/)
+
+The [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/) includes both ES module and CommonJS examples, with TypeScript code for markets, accounts and streams.

@@ -40,6 +40,8 @@ Coinbase's API families have different accounts, credentials and protocols. The 
 
 The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads BTC prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX in one program. Each guide below works with the Coinbase SDK.
 
+To read perpetual, Spot and HIP-3 data from Hyperliquid alongside Coinbase, use the [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/). The [crypto exchange API service](https://docs.siebly.com/hyperliquid/guides/crypto-exchange-api.html) serves prices and order books from all 10 exchanges.
+
 ### Market data and streams
 
 | Guide | What the examples cover |

@@ -187,3 +187,5 @@ No. `HyperliquidSession` adds REST fallback for selected market data reads. Its 
 - [Siebly SDKs for other crypto exchanges](https://siebly.com/)
 
 For a mapping from Hyperliquid REST request types to SDK methods, see the [Hyperliquid REST API guide](/guides/hyperliquid-rest-api).
+
+The [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/#hyperliquid-monitor) shows these REST and WebSocket clients working together in one read-only module.

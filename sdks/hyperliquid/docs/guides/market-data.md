@@ -228,3 +228,5 @@ Run the export command in this guide to save market catalogues, candles and fund
 ## More Hyperliquid market data {#hyperliquid-chart-api}
 
 See the [Hyperliquid chart API guide](/guides/hyperliquid-chart-api).
+
+Start with the installation instructions and examples for the [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/).

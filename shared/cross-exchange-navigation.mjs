@@ -14,6 +14,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'crypto-funding-rate-api', text: 'Crypto funding rate API', link: 'Compare crypto funding rates', detail: 'current and historical perpetual funding rates' },
       { sdk: 'hyperliquid', slug: 'crypto-websocket-api', text: 'Crypto WebSocket API', link: 'Stream live crypto prices over WebSocket', detail: 'price updates from every exchange in one program' },
       { sdk: 'hyperliquid', slug: 'crypto-api-rate-limits', text: 'Crypto API rate limits', link: 'Handle crypto API rate limits', detail: 'request queues, caching and HTTP 429 retries across 10 exchanges' },
+      { sdk: 'hyperliquid', slug: 'crypto-exchange-api', text: 'Crypto exchange API service', link: 'Build a crypto exchange API service', detail: 'cached prices and order books from 10 exchanges' },
     ],
   },
   {

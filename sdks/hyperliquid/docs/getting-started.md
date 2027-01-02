@@ -90,3 +90,5 @@ For multi-exchange examples using Hyperliquid, browse the [Hyperliquid market da
 <!--@include: @/.vitepress/shared/getting-started/typescript.md-->
 
 See [Testnet](/guides/testing-environments#testnet) for setup, credentials and limitations.
+
+For a typed monitor that reads Hyperliquid perpetual, Spot and HIP-3 markets and streams their order books, see the [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/#hyperliquid-monitor).

@@ -38,6 +38,8 @@ Start with the [Node.js quickstart](/getting-started), which uses V3 to read a p
 
 The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) reads BTC prices from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX in one program. Each guide below works with the Bitget SDK.
 
+To read perpetual, Spot and HIP-3 data from Hyperliquid alongside Bitget, use the [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/). The [crypto exchange API service](https://docs.siebly.com/hyperliquid/guides/crypto-exchange-api.html) serves prices and order books from all 10 exchanges.
+
 ### Market data and streams
 
 | Guide | What the examples cover |

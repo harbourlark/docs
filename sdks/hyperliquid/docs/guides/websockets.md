@@ -260,3 +260,5 @@ The [crypto WebSocket API guide](/guides/crypto-websocket-api) streams live pric
 | Coinbase | [`coinbase-api`](https://docs.siebly.com/coinbase/guides/websockets.html) |
 | Kraken | [`@siebly/kraken-api`](https://docs.siebly.com/kraken/guides/websockets.html) |
 | HTX | [`@siebly/htx-api`](https://docs.siebly.com/htx/guides/websockets.html) |
+
+For REST and WebSocket code in both languages, see the [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/#hyperliquid-monitor-stream).

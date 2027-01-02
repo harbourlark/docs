@@ -156,3 +156,5 @@ Yes. `@siebly/hyperliquid-api` supports all three in JavaScript and TypeScript. 
 ## Hyperliquid Stocks API guide {#hyperliquid-stocks-api}
 
 To browse stock, commodity and index perpetuals by category, see the [Hyperliquid Stocks API guide](/guides/hyperliquid-stocks-api).
+
+The [Hyperliquid TypeScript SDK monitor](https://docs.siebly.com/hyperliquid/#hyperliquid-monitor) resolves HIP-3 market names and streams their order books alongside native perpetual and Spot markets.

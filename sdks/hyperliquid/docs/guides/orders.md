@@ -312,3 +312,5 @@ Yes. Account information on Hyperliquid is public. Set the account address to re
 ## Hyperliquid Trailing Stop API guide {#hyperliquid-trailing-stop-api}
 
 See the [Hyperliquid Trailing Stop API guide](/guides/hyperliquid-trailing-stop-api).
+
+Before placing live orders, follow the [Hyperliquid SDK Testnet order example](https://docs.siebly.com/hyperliquid/#hyperliquid-testnet-order).

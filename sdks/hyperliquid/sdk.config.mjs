@@ -156,6 +156,7 @@ export default {
     { text: 'WebSocket API requests', link: '/guides/websocket-api' },
     { text: 'Rate limits and heartbeats', link: '/guides/rate-limits' },
     { text: 'Crypto API rate limits', link: '/guides/crypto-api-rate-limits' },
+    { text: 'Crypto exchange API service', link: '/guides/crypto-exchange-api' },
     { text: 'AI crypto trading bot', link: '/guides/ai-crypto-trading-bot' },
     { text: 'MCP servers and AI agents', link: '/guides/mcp-server' },
     { text: 'Hyperliquid MCP server', link: '/guides/hyperliquid-mcp-server' },

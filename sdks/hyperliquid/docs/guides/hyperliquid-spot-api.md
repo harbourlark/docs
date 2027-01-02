@@ -175,3 +175,5 @@ Yes. `RestClient` and `WebsocketClient` support both. The SDK resolves readable 
 ## Cross-exchange crypto Spot API {#crypto-spot-api}
 
 To compare Hyperliquid Spot markets with Spot markets on nine other exchanges, see the [crypto Spot API guide](/guides/crypto-spot-api).
+
+To load Spot and perpetual markets through the same function, see the [Hyperliquid TypeScript SDK](https://docs.siebly.com/hyperliquid/#hyperliquid-monitor-markets).

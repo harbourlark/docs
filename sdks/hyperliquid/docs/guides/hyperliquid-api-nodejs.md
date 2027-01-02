@@ -189,3 +189,5 @@ Use WebsocketClient. It connects to public and private streams, reconnects after
 - [Use crypto exchange data in an MCP server](/guides/mcp-server)
 
 For take profit and stop loss, batch orders, modifications and position closing, see the [Hyperliquid order manager](/guides/orders#hyperliquid-order-manager).
+
+The [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/) includes a reusable module for market snapshots, account queries and live order books across perpetual, Spot and HIP-3 markets.

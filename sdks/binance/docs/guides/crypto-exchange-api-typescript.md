@@ -198,7 +198,7 @@ The same BTC market has a different name on each exchange, as the table above sh
 
 The [crypto trading pairs API guide](https://docs.siebly.com/hyperliquid/guides/crypto-trading-pairs-api.html) maps symbols between exchanges and lists the supported markets.
 
-[Build a reusable market data service for 10 crypto exchanges](https://docs.siebly.com/hyperliquid/#market-data-service) to serve prices and order books to your own web or mobile application, with caching, concurrency limits and exchange health checks.
+[Build a reusable market data service for 10 crypto exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-exchange-api.html) to serve prices and order books to your own web or mobile application, with caching, concurrency limits and exchange health checks.
 
 ## Live data over WebSocket
 

@@ -215,3 +215,5 @@ Yes. Use [React](/environments/react) or [Vite](/environments/vite) for public b
 
 Create a `RestClient` with the approved API wallet `privateKey` and the main `accountAddress`, then call `submitLimitOrder()` with the coin, side, price and size. Prices and sizes are decimal strings. Follow the [JavaScript Testnet order example](/getting-started#place-a-testnet-order) first. Use a dedicated API wallet with minimum permissions and strict IP whitelists on your server infrastructure wherever supported.
 See [Hyperliquid API in Next.js and React](/guides/hyperliquid-nextjs) to build a Next.js application with server routes and live React updates.
+
+To read Hyperliquid market data with checked TypeScript types, use the [Hyperliquid TypeScript SDK monitor](https://docs.siebly.com/hyperliquid/#hyperliquid-monitor).

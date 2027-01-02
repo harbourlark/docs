@@ -1,6 +1,6 @@
 ---
-title: "Hyperliquid TypeScript & JavaScript SDK for Node.js"
-description: "Open-source Hyperliquid TypeScript and JavaScript SDK for Node.js (@siebly/hyperliquid-api). Typed REST, WebSocket streams, WebSocket API, perpetuals, Spot, HIP-3, Testnet and API wallet signing."
+title: "Hyperliquid TypeScript & JavaScript SDK"
+description: "Install @siebly/hyperliquid-api, the open-source Hyperliquid TypeScript and JavaScript SDK. Run examples for market data, accounts, WebSocket streams and Testnet orders."
 faq:
   - q: "Can I use the Hyperliquid API without an account?"
     a: "Yes. Public Hyperliquid market data requires no account, registration or API key. Call getAllMids() for current perpetual and Spot mid prices. Requests are subject to Hyperliquid API rate limits: each IP address has a REST weight budget of 1200 per minute."
@@ -20,11 +20,9 @@ faq:
 import sdk from './.vitepress/generated.json';
 </script>
 
-# Hyperliquid TypeScript & JavaScript API SDK
+# Hyperliquid TypeScript & JavaScript SDK
 
-[`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) is a Hyperliquid TypeScript and JavaScript SDK for Node.js covering perpetuals, Spot, HIP-3, market data, account queries, signed trading actions and WebSocket subscriptions. Use a dedicated API wallet with minimum required permissions when enabling authenticated actions.
-
-Start with a public price request, then add account access, orders or streaming updates as needed.
+[`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) is an open-source Hyperliquid SDK for TypeScript and JavaScript. It connects to the Hyperliquid API to read perpetual, Spot and HIP-3 markets, query accounts, stream live data and sign trading orders. The [source code](https://github.com/sieblyio/hyperliquid-api) is on GitHub under the MIT licence.
 
 <p class="sdk-release">JavaScript &amp; TypeScript <span>·</span> v{{ sdk.version }} <template v-if="sdk.license"><span>·</span> {{ sdk.license }} license</template></p>
 
@@ -32,11 +30,125 @@ Start with a public price request, then add account access, orders or streaming 
 
 <!--@include: ./.vitepress/snippets/installation.md-->
 
-## First request {#usage}
+## Hyperliquid JavaScript SDK example {#usage}
 
-Follow the [Node.js quickstart](/getting-started) to read a public BTC price. It includes the complete JavaScript program, run command and expected output. No credentials are needed.
+Save this as `prices.mjs` after installing the package. It reads the BTC mid price from the public Hyperliquid API and runs without a compiler, wallet or private key.
 
-## Clients
+::: code-group
+<<< @/../examples/first-call.ts{js} [JavaScript ES module]
+
+```js [CommonJS]
+const { RestClient } = require('@siebly/hyperliquid-api');
+
+async function main() {
+  const client = new RestClient();
+  const mids = await client.getAllMids();
+  if (mids.BTC === undefined) {
+    throw new Error('BTC was not present in the mid-price response.');
+  }
+  console.log('BTC mid price:', mids.BTC);
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
+```
+:::
+
+Run `node prices.mjs`. For the CommonJS version, save the file as `prices.cjs` and run `node prices.cjs`. The output is `BTC mid price:` followed by the price returned by Hyperliquid as a string. See the [Node.js quickstart](/getting-started) for more setup details.
+
+## Read Hyperliquid prices with TypeScript {#typescript-example}
+
+This program uses `RestClient` to read BTC, ETH, SOL and HYPE perpetual prices, 24-hour changes and trading volume. It needs no API wallet or private key. Save it as `hyperliquid-prices.mts` and run `node hyperliquid-prices.mts` with Node.js 24 or later.
+
+<<< @/../examples/hyperliquid-prices.ts
+
+## Build a Hyperliquid market and account monitor {#hyperliquid-monitor}
+
+The TypeScript module below reads perpetual, Spot and HIP-3 markets, loads account positions and balances, and streams order book updates. It is read-only. Save the [complete module](#hyperliquid-monitor-program) as `hyperliquid-sdk-hub.mts` and run one of these commands:
+
+```sh
+node hyperliquid-sdk-hub.mts
+node hyperliquid-sdk-hub.mts BTC,HYPE/USDC,xyz:TSLA --stream
+node hyperliquid-sdk-hub.mts BTC --testnet --stream
+```
+
+Pass up to 10 comma-separated markets. With `--stream`, the program listens for 10 seconds after reading the initial data, then closes the connection. Press Ctrl+C to stop earlier. Optional: set `HYPERLIQUID_ACCOUNT_ADDRESS` to the main account's public address to print its positions and Spot balances too.
+
+| Market | Example | Hyperliquid identifier |
+| --- | --- | --- |
+| [Perpetuals](/guides/hyperliquid-perpetuals-api) | `BTC`, `HYPE` | The coin name, such as `BTC` |
+| [Spot](/guides/hyperliquid-spot-api) | `HYPE/USDC` | The pair identifier, such as `@107` |
+| [HIP-3](/guides/hyperliquid-hip3-api) | `xyz:TSLA` | The DEX name and coin, separated by a colon |
+
+The SDK resolves readable market names through `resolveAsset()`. HIP-3 markets differ between Mainnet and Testnet; call `getPerpDexs()` to list the DEXs on the network you are using.
+
+### Read perpetual, Spot and HIP-3 market data {#hyperliquid-monitor-markets}
+
+`getMarket()` loads the mid price, order book and latest hourly candle. For perpetual and HIP-3 markets, it also returns the mark price, funding rate and open interest. Prices and funding rates remain strings as returned by the API. An empty side of the order book returns a null bid or ask.
+
+The latest candle can still be open. Compare its end time, `T`, with the current time before storing it as a closed candle.
+
+<<< @/../examples/hyperliquid-sdk-hub.ts#snapshot
+
+### Read Hyperliquid positions and balances {#hyperliquid-monitor-account}
+
+`getAccount()` needs only the public address of the main account. Pass a HIP-3 DEX name as the second argument to read positions on that DEX. A negative `szi` value is a short position and a positive value is a long position. For unified accounts, read Spot balances as described in the [unified account guide](/guides/hyperliquid-unified-account-api).
+
+<<< @/../examples/hyperliquid-sdk-hub.ts#account
+
+### Stream Hyperliquid order books {#hyperliquid-monitor-stream}
+
+`watchMarkets()` subscribes to each market over one WebSocket connection. Hyperliquid sends a full snapshot in every `l2Book` message. The SDK reconnects and restores subscriptions after an unexpected disconnect. The promise resolves and the connection closes when the duration ends or the abort signal fires.
+
+<<< @/../examples/hyperliquid-sdk-hub.ts#stream
+
+### Import the monitor into your TypeScript application {#hyperliquid-monitor-import}
+
+Save this as `app.mts` beside `hyperliquid-sdk-hub.mts` and run `node app.mts`. Importing the module does not run its command-line program.
+
+```typescript
+import {
+  createHyperliquid,
+  type MarketSnapshot,
+} from './hyperliquid-sdk-hub.mts';
+
+const hyperliquid = createHyperliquid();
+const snapshot: MarketSnapshot = await hyperliquid.getMarket('HYPE/USDC');
+console.log(snapshot.coin, snapshot.bestBid, snapshot.bestAsk);
+
+const controller = new AbortController();
+await hyperliquid.watchMarkets(
+  ['BTC', 'HYPE/USDC'],
+  (book) => {
+    console.log(book.coin, book.levels[0][0]?.px, book.levels[1][0]?.px);
+    controller.abort();
+  },
+  { durationMs: 30_000, signal: controller.signal },
+);
+```
+
+Use `createHyperliquid({ testnet: true })` to query Testnet. For a compiler configuration, see [Hyperliquid TypeScript setup](/environments/typescript).
+
+### Complete Hyperliquid monitor program {#hyperliquid-monitor-program}
+
+<details>
+<summary>Show hyperliquid-sdk-hub.mts</summary>
+
+<<< @/../examples/hyperliquid-sdk-hub.ts
+
+</details>
+
+## Place and cancel Hyperliquid orders on Testnet {#hyperliquid-testnet-order}
+
+Create an API wallet on the [Hyperliquid Testnet API page](https://app.hyperliquid-testnet.xyz/API), approve it for your Testnet account and fund that account with test USDC. Use a dedicated API wallet with the minimum required permissions, keep its private key on your server, and apply strict IP whitelists on servers and infrastructure wherever supported. See [Hyperliquid API wallets](/guides/api-key).
+
+<<< @/../examples/testnet-order.ts
+
+Save the program as `testnet-order.mts`. Put `HYPERLIQUID_ACCOUNT_ADDRESS` and `HYPERLIQUID_API_WALLET_KEY` in a private `.env` file, add that file to `.gitignore`, and run `node --env-file=.env testnet-order.mts`. Check the returned status for `resting`, `filled` or `error`, then cancel any resting order with the [order management guide](/guides/orders). If a request times out, check open orders and fills before sending another order.
+
+## Hyperliquid REST and WebSocket clients {#clients}
 
 | Client                                                  | Purpose                                                                  |
 | ------------------------------------------------------- | ------------------------------------------------------------------------ |
@@ -46,7 +158,7 @@ Follow the [Node.js quickstart](/getting-started) to read a public BTC price. It
 
 See [Clients](/clients) for setup and cleanup, or the [API reference](/reference) for methods and types.
 
-## Common tasks
+## Common tasks {#common-tasks}
 
 | Task                                 | Guide                                         |
 | ------------------------------------ | --------------------------------------------- |
@@ -58,128 +170,6 @@ See [Clients](/clients) for setup and cleanup, or the [API reference](/reference
 | Trade perpetuals, Spot or HIP-3 | [Perpetuals](/guides/hyperliquid-perpetuals-api), [Spot](/guides/hyperliquid-spot-api) and [HIP-3](/guides/hyperliquid-hip3-api) |
 | Set up a TypeScript project | [Hyperliquid TypeScript SDK](/environments/typescript) |
 | Connect alerts from TradingView | [TradingView webhooks](/guides/tradingview-webhook) |
-
-## Read Hyperliquid prices with TypeScript {#typescript-example}
-
-This program uses `RestClient` to read BTC, ETH, SOL and HYPE perpetual prices, 24-hour changes and trading volume. It needs no API wallet or private key. Save it as `hyperliquid-prices.mts` and run `node hyperliquid-prices.mts`.
-
-<<< @/../examples/hyperliquid-prices.ts
-
-## Build a market data service with Hyperliquid and nine other exchanges {#market-data-service}
-
-This reusable TypeScript module uses the [Siebly SDKs](https://siebly.io/) to build a backend for a web or mobile application. It reads prices and order books from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX, and it can run as an HTTP server that serves a browser page.
-
-### Install the SDKs {#market-data-install}
-
-Use Node.js 24 or later.
-
-```sh
-mkdir exchange-market-data
-cd exchange-market-data
-npm init -y
-npm pkg set type=module
-npm install @siebly/hyperliquid-api binance bybit-api okx-api bitget-api kucoin-api gateio-api coinbase-api @siebly/kraken-api @siebly/htx-api
-```
-
-| Exchange | SDK calls |
-| --- | --- |
-| Hyperliquid | `getPerpAssetContexts()`, `getOrderBook()` |
-| Binance | `get24hrChangeStatistics()`, `getOrderBook()` |
-| Bybit | `getTickers()`, `getOrderbook()` |
-| OKX | `getTickers()`, `getOrderBook()` |
-| Bitget | `getSpotTicker()`, `getSpotOrderBookDepth()` |
-| KuCoin | `getTickers()`, `getOrderBookLevel100()` |
-| Gate.io | `getSpotTicker()`, `getSpotOrderBook()` |
-| Coinbase | `getPublicProducts()`, `getPublicProductBook()` |
-| Kraken | `getAssetPairs()`, `getTicker()`, `getOrderBook()` |
-| HTX | `getTickers()`, `get24hMarketSummary()`, `getMarketDepth()` |
-
-Hyperliquid data comes from perpetual markets quoted in USDC. The other exchanges use Spot markets, quoted in USD on Coinbase and Kraken and in USDT elsewhere. The service keeps these fields in each result. For different market names, use the [crypto trading pairs API guide](/guides/crypto-trading-pairs-api).
-
-### Run the service {#market-data-run}
-
-Save the complete program below as `crypto-exchange-service.mts`, then run one of these commands:
-
-```sh
-node crypto-exchange-service.mts BTC,ETH,SOL
-node crypto-exchange-service.mts BTC hyperliquid,binance,kraken
-node crypto-exchange-service.mts --serve
-```
-
-With `--serve`, open [http://127.0.0.1:8080](http://127.0.0.1:8080) to load prices and order books in the browser. Other clients can call the JSON endpoints:
-
-```sh
-curl 'http://127.0.0.1:8080/api/tickers?assets=BTC,ETH&exchanges=hyperliquid,binance'
-curl 'http://127.0.0.1:8080/api/orderbooks?asset=BTC'
-curl 'http://127.0.0.1:8080/api/health'
-```
-
-| Endpoint | Response |
-| --- | --- |
-| `/api/tickers?assets=BTC,ETH` | Price, 24-hour change and quote volume for up to 10 assets. Assets without a price are listed under `missing`. |
-| `/api/orderbooks?asset=BTC` | Up to 10 bid and ask levels and the bid-ask spread as a percentage. |
-| `/api/health` | Active and queued requests, cache size, and request, failure and latency information for each exchange. |
-
-The optional `exchanges` parameter accepts the names used in the command above. Invalid input returns HTTP 400. If some exchanges fail, the server still returns HTTP 200 with an individual status for every exchange. If every selected exchange is unavailable, it returns HTTP 503.
-
-### Import the service into your application {#market-data-import}
-
-Save this as `app.mts` beside the service file:
-
-```typescript
-import { createExchangeService } from './crypto-exchange-service.mts';
-
-const exchanges = createExchangeService({
-  cacheMs: 5_000,
-  timeoutMs: 4_000,
-  concurrency: 3,
-});
-
-const prices = await exchanges.getTickers('BTC,HYPE', ['hyperliquid', 'binance']);
-for (const result of prices) {
-  if (result.status === 'unavailable') {
-    console.error(result.exchange, result.error);
-    continue;
-  }
-  // Use stale data for display, but check the status before using it for trading.
-  console.log(result.exchange, result.status, result.data);
-}
-
-const books = await exchanges.getOrderBooks('BTC', ['hyperliquid']);
-console.log(books[0]?.data?.spreadPercent);
-```
-
-Run `node app.mts`. Create the service once when your application starts. Each service instance creates one REST client per exchange and reuses those clients.
-
-### Caching, concurrency and exchange failures {#market-data-failures}
-
-| Option | Default | Behaviour |
-| --- | --- | --- |
-| `cacheMs` | 10,000 | Return cached data for this many milliseconds. Results read from this cache have the status `cached`. |
-| `staleMs` | 60,000 | After the cache expires, return the previous data as `stale` for up to this many additional milliseconds if a new request fails. |
-| `timeoutMs` | 8,000 | Stop waiting for an exchange operation after this time. The underlying SDK request continues until it finishes or reaches the SDK's own timeout. |
-| `concurrency` | 5 | Maximum number of exchange operations running at once within the service. |
-| `maxCacheEntries` | 200 | Maximum number of cached ticker responses and, separately, cached order books. The least recently used entry is removed first. |
-
-Identical requests that arrive while a request is still running share its result. The service retries a read once after a delay of 250 to 499 milliseconds when the error is an HTTP 5xx response or a recognised network error. HTTP 429 and 418 pause that exchange for 30 seconds without an immediate retry. Three consecutive failures also pause it for 30 seconds. After the pause, the next request tests the exchange again.
-
-An invalid market on an exchange counts as a failed request for order books, so choose listed markets before polling. Each response includes `receivedAt`, which is the time the service received the data.
-
-### Deploy the market data service {#market-data-deploy}
-
-The server listens on `127.0.0.1`. Set `PORT` to change the port. To require a token for the JSON endpoints, set `EXCHANGE_SERVICE_TOKEN` on the server and send `Authorization: Bearer <token>` from your backend. The built-in browser page does not send a token, so use that page for local testing and keep the token out of public frontend code.
-
-Use a reverse proxy for HTTPS and connect your own frontend through an authenticated backend. The cache is held in memory, so each server process has its own copy. For continuous updates, use the [crypto WebSocket API guide](/guides/crypto-websocket-api). To add account balances or orders, follow the [crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html) and the [crypto trading API guide](/guides/crypto-trading-api). For those requests, use dedicated keys with strict IP whitelists wherever supported, grant only the minimum required permissions and disable withdrawals.
-
-
-### Complete market data service program {#market-data-program}
-
-<details>
-<summary>Show crypto-exchange-service.mts</summary>
-
-<<< @/../examples/crypto-exchange-service.ts
-
-</details>
 
 ## Why use JavaScript or TypeScript for the Hyperliquid API {#why-javascript}
 
@@ -203,7 +193,22 @@ Frequently raised questions:
 - **Lock-in:** MIT licensed and fully typed. Trading methods accept Hyperliquid's own coin names and asset IDs, so the official API docs still map directly to your code.
 - **Size of change:** you can adopt it for one part of your app, such as market data or account streams, without rewriting the rest.
 
-The [quickstart](/getting-started) is a public price request in plain JavaScript. No wallet or private key is required.
+
+## Market data service for 10 crypto exchanges {#market-data-service}
+
+The [crypto exchange API service](/guides/crypto-exchange-api) serves cached prices and order books from Hyperliquid and nine other exchanges through one HTTP server. You can also import it into your own TypeScript backend.
+
+## Run the Hyperliquid SDK in browsers and other runtimes {#hyperliquid-runtimes}
+
+| Runtime or framework | Setup |
+| --- | --- |
+| Node.js | [JavaScript](/environments/node) and [TypeScript](/environments/typescript) |
+| React and Vite | [Hyperliquid React dashboard](/guides/hyperliquid-react) and [Vite with JavaScript](/environments/vite) |
+| Next.js | [Hyperliquid API in Next.js](/guides/hyperliquid-nextjs) |
+| Bun and Deno | [Hyperliquid API with Bun and Deno](/guides/hyperliquid-bun-deno) |
+| Cloudflare Workers and React Native | [Cloudflare Workers](/environments/cloudflare-workers) and [React Native with Expo](/environments/expo) |
+
+Keep signing keys on a server. Browser applications can use the SDK for public market data, or request signatures from a connected wallet as shown in the [browser trading guide](/guides/hyperliquid-browser-trading).
 
 ## Hyperliquid guides for market data, trading and bots {#cross-exchange-guides}
 
@@ -266,6 +271,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Hyperliquid API Testing and Mocking](/guides/hyperliquid-api-testing) | Write offline unit tests for market data, errors, timeouts and orders, and run them in GitHub Actions |
 | [Check crypto exchange API status](/guides/crypto-exchange-status-api) | Availability, maintenance, latency and server time across 10 exchanges |
 | [Crypto API rate limits](/guides/crypto-api-rate-limits) | Queue, cache and retry public market data requests across 10 exchanges |
+| [Crypto exchange API service](/guides/crypto-exchange-api) | Serve cached prices and order books from 10 exchanges |
 | [Hyperliquid Trading Pairs API](/guides/hyperliquid-pairs-api) | Search trading pairs, resolve asset IDs, round prices and sizes, and detect listings and delistings |
 | [Hyperliquid Oracle API](/guides/hyperliquid-oracle-api) | Oracle, mark and mid prices, deviations, premium history and live WebSocket updates |
 | [Hyperliquid Volatility API](/guides/hyperliquid-volatility-api) | Historical volatility, ATR, drawdowns and price spikes |
@@ -311,7 +317,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Use crypto exchange data in an MCP server](/guides/mcp-server) | Read-only market data tools for AI agents |
 | [Connect AI agents with a Hyperliquid MCP server](/guides/hyperliquid-mcp-server) | Set up Claude, Cursor or Codex, or build a custom Hyperliquid MCP server |
 
-## Next steps
+## Next steps {#next-steps}
 
 - [Run your first request](/getting-started).
 - [Follow the complete Hyperliquid API guide in Node.js and TypeScript](/guides/hyperliquid-api-nodejs).
