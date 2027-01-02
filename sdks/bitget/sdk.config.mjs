@@ -111,6 +111,7 @@ export default {
   ],
   guides: [
     { text: 'Complete Bitget API guide', link: '/guides/bitget-api-nodejs' },
+    { text: 'Bitget Demo Trading API', link: '/guides/bitget-demo-trading-api' },
     { text: 'Bitget Spot API', link: '/guides/bitget-spot-api' },
     { text: 'Bitget Price API', link: '/guides/bitget-price-api' },
     { text: 'Bitget Trading Pairs API', link: '/guides/bitget-trading-pairs-api' },

@@ -88,6 +88,7 @@ To read perpetual, Spot and HIP-3 data from Hyperliquid alongside Bitget, use th
 ## Next steps
 
 - [Follow the complete Bitget API guide in Node.js and TypeScript](/guides/bitget-api-nodejs).
+- [Test Spot and Futures integrations with the Bitget demo trading API](/guides/bitget-demo-trading-api).
 - [Read public market data](/guides/market-data) or [subscribe to tickers](/guides/websockets).
 - [Use the Bitget Spot API for market data, balances and orders](/guides/bitget-spot-api).
 - [Read and trade Bitget futures, leverage tiers and funding](/guides/bitget-futures-api).

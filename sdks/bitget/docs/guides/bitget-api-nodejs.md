@@ -179,6 +179,7 @@ A returned order ID means Bitget accepted the order. Query getOrderInfo() or fol
 
 ## Where to go next
 
+- [Bitget Demo Trading API](/guides/bitget-demo-trading-api)
 - [Bitget API reference](/reference)
 - [Create, secure and check a Bitget API key](/guides/api-key)
 - [Bitget SDK overview on Siebly.com](https://siebly.com/sdk/bitget/)
