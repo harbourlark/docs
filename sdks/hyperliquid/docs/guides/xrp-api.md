@@ -229,6 +229,7 @@ One XRP equals 1,000,000 drops. Use `xrpUnits()` to convert between XRP and drop
 - [Bitcoin API](/guides/bitcoin-api): Bitcoin prices, satoshi conversions and live trades.
 - [Ethereum API](/guides/ethereum-api): ETH prices, funding and wei conversions.
 - [Solana API](/guides/solana-api): SOL prices, ecosystem tokens and lamports.
+- [Cardano API](/guides/cardano-api): ADA prices, historical volatility and lovelace.
 - [HYPE price API](/guides/hype-api): HYPE prices, charts, supply and wallet valuations.
 - [Crypto networks API](/guides/crypto-networks-api): blockchain networks and deposit addresses from 10 exchanges.
 - [Hyperliquid funding rate API](/guides/hyperliquid-funding-rate-api): current and historical perpetual funding.

@@ -214,6 +214,7 @@ One SOL equals 1,000,000,000 lamports. Use `solanaUnits()` to convert between th
 
 - [Bitcoin API](/guides/bitcoin-api): Bitcoin prices, satoshi conversions and live trades.
 - [XRP API](/guides/xrp-api): XRP prices, direct trading pairs, drop conversions and destination tags.
+- [Cardano API](/guides/cardano-api): ADA prices, historical volatility and lovelace.
 - [HYPE price API](/guides/hype-api): HYPE prices, charts, supply and wallet valuations.
 - [Ethereum API](/guides/ethereum-api): ETH prices, funding and wei conversions.
 - [Hyperliquid funding rate API](/guides/hyperliquid-funding-rate-api): current and historical perpetual funding.

@@ -312,6 +312,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Build an Ethereum API](/guides/ethereum-api) | Read ETH prices, funding and ETH/BTC ratios from 10 exchanges and convert wei |
 | [Build a Solana API](/guides/solana-api) | Read SOL prices from 10 exchanges and Solana ecosystem tokens, and convert SOL to lamports |
 | [Build an XRP API](/guides/xrp-api) | Read XRP prices from 10 exchanges and direct XRP trading pairs, convert XRP to drops and check destination tags |
+| [Build a Cardano API](/guides/cardano-api) | Read ADA prices from 10 exchanges, analyse historical volatility and correlation, and convert ADA to lovelace |
 | [Meme coin API](/guides/crypto-meme-coin-api) | Compare DOGE, PEPE, SHIB and other meme coin prices, funding and order books across 10 exchanges |
 | [Get the HYPE price](/guides/hype-api) | Read HYPE prices from 10 exchanges, chart Spot and perpetual prices, calculate market capitalisation and value wallet and staking balances |
 | [Calculate crypto market cap](/guides/crypto-market-cap-api) | Rank cryptocurrencies by market cap using 10 exchanges, calculate Bitcoin dominance and download historical market caps |

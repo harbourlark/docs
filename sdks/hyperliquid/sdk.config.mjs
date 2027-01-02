@@ -126,6 +126,7 @@ export default {
     { text: 'Ethereum API for 10 Exchanges', link: '/guides/ethereum-api' },
     { text: 'Solana API for 10 Exchanges', link: '/guides/solana-api' },
     { text: 'XRP API for 10 Exchanges', link: '/guides/xrp-api' },
+    { text: 'Cardano API for 10 Exchanges', link: '/guides/cardano-api' },
     { text: 'Meme coin API', link: '/guides/crypto-meme-coin-api' },
     { text: 'HYPE Price API for 10 Exchanges', link: '/guides/hype-api' },
     { text: 'Crypto Market Cap API for 10 Exchanges', link: '/guides/crypto-market-cap-api' },

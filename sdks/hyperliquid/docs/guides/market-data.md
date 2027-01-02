@@ -202,6 +202,7 @@ The resolver caches metadata. Call `refreshAssetMetadata` after a new listing or
 - [Ethereum API](/guides/ethereum-api)
 - [Solana API](/guides/solana-api)
 - [XRP API](/guides/xrp-api)
+- [Cardano API](/guides/cardano-api)
 - [HYPE price API](/guides/hype-api)
 - [Read crypto futures and open interest](/guides/crypto-futures-api)
 
