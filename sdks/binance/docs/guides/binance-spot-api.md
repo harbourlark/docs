@@ -134,3 +134,7 @@ For an automated Spot example, see [Build a Binance trading bot](/guides/binance
 ## Binance Price API guide {#binance-price-api}
 
 To read current and historical prices, convert assets and set price alerts, see the [Binance Price API guide](/guides/binance-price-api).
+
+## Test Binance Spot orders {#test-binance-spot-orders}
+
+To try Spot orders with virtual funds, follow the [Binance Spot Testnet order cycle](/guides/testing-environments#binance-test-orders).

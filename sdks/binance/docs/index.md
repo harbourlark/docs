@@ -156,7 +156,7 @@ To read perpetual, Spot and HIP-3 data from Hyperliquid alongside Binance, use t
 - [Read and stream Binance funding rates for USD-M and COIN-M futures](/guides/binance-funding-rate-api).
 - [Subscribe to WebSocket streams](/guides/websockets) or use the [WebSocket API](/guides/websocket-api).
 - [Create an API key](/guides/api-key) and [authenticate](/guides/authentication).
-- [Use Testnet or demo trading](/guides/testing-environments).
+- [Use Testnet or demo trading](/guides/testing-environments) to compare markets and run a complete Spot, USD-M or COIN-M test order cycle.
 - [Build with the Binance Futures API](/guides/futures-api): USD-M and COIN-M market data, live streams, positions and orders.
 - [Stay within rate limits](/guides/rate-limits).
 - [Prepare for production](/guides/production) or [troubleshoot a problem](/guides/troubleshooting).

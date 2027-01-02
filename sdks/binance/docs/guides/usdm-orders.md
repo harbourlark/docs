@@ -117,3 +117,5 @@ Use this for diagnosis or recovery, not after every order. If no ID is available
 See [the crypto trading API guide](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html) to place and manage orders on Binance and nine other exchanges.
 
 To close a USD-M position with a conditional stop-loss or take-profit order, see [stop-loss and take-profit orders](/guides/futures-api#conditional-orders).
+
+To place, modify and cancel a USD-M demo order in one run, see the [Binance Futures demo order cycle](/guides/testing-environments#binance-test-orders).
