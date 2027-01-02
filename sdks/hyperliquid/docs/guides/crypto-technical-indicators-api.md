@@ -128,3 +128,4 @@ Yes. Run `node crypto-technical-indicators-api.mts calculate --exchanges hyperli
 - [Build live candlestick charts](/guides/crypto-ohlcv-api)
 - [Download historical crypto data](/guides/historical-crypto-data-api)
 - [Calculate VWAP from crypto trades](/guides/crypto-trades-api)
+- [Calculate Fibonacci retracement and extension levels](/guides/crypto-fibonacci-retracement-api)
