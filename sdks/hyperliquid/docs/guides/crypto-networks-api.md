@@ -185,3 +185,7 @@ No. The `routes` command compares current exchange data. After making a transfer
 - [Stablecoin API](/guides/stablecoin-api): read stablecoin prices across exchanges.
 - [Siebly crypto exchange SDKs](https://siebly.com/): choose an SDK for each exchange.
 - [Siebly](https://siebly.io/): explore the TypeScript SDKs.
+
+## Crypto payment invoices {#crypto-payment-api}
+
+Use a deposit address and its network in the [crypto payment API](/guides/crypto-payment-api) to create invoices and track customer payments.

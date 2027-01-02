@@ -155,3 +155,7 @@ Download the history from both exchanges and match the transaction ID. The sendi
 | Coinbase | [Coinbase TypeScript SDK](https://docs.siebly.com/coinbase/) |
 | Kraken | [Kraken TypeScript SDK](https://docs.siebly.com/kraken/) |
 | HTX | [HTX TypeScript SDK](https://docs.siebly.com/htx/) |
+
+## Accept crypto payments {#crypto-payment-api}
+
+The [crypto payment API](/guides/crypto-payment-api) creates invoices for 10 exchanges and matches incoming deposits to those invoices.
