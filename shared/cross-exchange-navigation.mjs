@@ -22,6 +22,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'crypto-trend-lines-api', text: 'Crypto trend lines API', link: 'Draw crypto trend lines', detail: 'Rising and falling trend lines, channels and breakouts from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-order-book-api', text: 'Crypto order book API', link: 'Read crypto order books and market depth', detail: 'bid-ask spreads, liquidity and estimated execution prices' },
       { sdk: 'hyperliquid', slug: 'crypto-depth-chart-api', text: 'Crypto depth chart API', link: 'Draw crypto depth charts and liquidity heatmaps', detail: 'cumulative market depth charts and order book liquidity heatmaps from 10 exchanges' },
+      { sdk: 'hyperliquid', slug: 'crypto-liquidation-heatmap-api', text: 'Crypto liquidation heatmap API', link: 'Build a crypto liquidation heatmap', detail: 'recorded long and short liquidations by time and price from Hyperliquid and six centralised exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-trades-api', text: 'Crypto trades API', link: 'Read and record crypto trades', detail: 'recent and live public trades, VWAP and buy and sell volume' },
       { sdk: 'hyperliquid', slug: 'crypto-ohlcv-api', text: 'Crypto OHLCV API', link: 'Build live crypto candlestick charts', detail: 'OHLCV candles, resampling and chart data' },
       { sdk: 'hyperliquid', slug: 'historical-crypto-data-api', text: 'Historical crypto data API', link: 'Download historical crypto data', detail: 'candles for a date range, exported to CSV, JSON or SQLite' },

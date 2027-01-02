@@ -132,6 +132,7 @@ A long liquidation forcibly sells a position that benefited from rising prices. 
 
 ## Where to go next {#next-steps}
 
+- [Draw a crypto liquidation heatmap by time and price](/guides/crypto-liquidation-heatmap-api)
 - [Get started with the Hyperliquid API](/guides/hyperliquid-api-nodejs)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
 - [Use the Hyperliquid crypto futures API](/guides/crypto-futures-api)

@@ -101,6 +101,7 @@ The program prints the failed address to standard error and keeps the other wall
 ## Related liquidation and position guides {#next-steps}
 
 - [Read crypto liquidations across exchanges](/guides/crypto-liquidations-api)
+- [Draw a crypto liquidation heatmap by time and price](/guides/crypto-liquidation-heatmap-api)
 - [Read Hyperliquid positions](/guides/hyperliquid-positions-api)
 - [Read Hyperliquid open interest](/guides/hyperliquid-open-interest-api)
 - [Hyperliquid SDK overview](https://siebly.com/sdk/hyperliquid/)
