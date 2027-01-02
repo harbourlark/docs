@@ -141,3 +141,4 @@ Yes. Run `node crypto-technical-indicators-api.mts calculate --exchanges hyperli
 - [Calculate crypto ADX, +DI and -DI](/guides/crypto-adx-api)
 - [Detect crypto BOS, CHoCH and liquidity sweeps](/guides/crypto-market-structure-api)
 - [Calculate the crypto Ichimoku cloud](/guides/crypto-ichimoku-api)
+- [Calculate the crypto stochastic oscillator](/guides/crypto-stochastic-api)

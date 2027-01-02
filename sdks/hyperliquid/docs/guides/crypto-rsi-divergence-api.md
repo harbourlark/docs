@@ -168,3 +168,4 @@ The program supports 1-minute, 5-minute, 15-minute, 1-hour, 4-hour and daily can
 - [Hyperliquid JavaScript SDK: build a live market dashboard](/guides/hyperliquid-javascript-sdk)
 - [Binance API: Spot and Futures market data, accounts and trading](https://docs.siebly.com/binance/guides/binance-api-nodejs.html)
 - [Create a crypto exchange API service for 10 exchanges](/guides/crypto-exchange-api)
+- [Calculate the crypto stochastic oscillator](/guides/crypto-stochastic-api)
