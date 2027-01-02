@@ -254,6 +254,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Crypto position size calculator](/guides/crypto-position-size-calculator) | Calculate long and short order quantities using live prices and market rules from 10 exchanges |
 | [Crypto Fibonacci retracement API](/guides/crypto-fibonacci-retracement-api) | Calculate Fibonacci retracement and extension levels and draw charts for 10 exchanges |
 | [Crypto VWAP API](/guides/crypto-vwap-api) | Calculate daily, weekly, anchored and rolling VWAP with bands for 10 exchanges |
+| [Crypto RSI divergence API](/guides/crypto-rsi-divergence-api) | Detect regular and hidden RSI divergence and draw charts for 10 exchanges |
 | [Read crypto order books and market depth](/guides/crypto-order-book-api) | Bid-ask spreads, liquidity and estimated execution prices |
 | [Read and record crypto trades](/guides/crypto-trades-api) | Recent and live public trades, VWAP and buy and sell volume |
 | [Build live crypto candlestick charts](/guides/crypto-ohlcv-api) | OHLCV candles, resampling and chart data |
