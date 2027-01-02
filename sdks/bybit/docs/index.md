@@ -30,7 +30,32 @@ Start with a public price request, then add account access, orders or streaming 
 
 ## First request {#usage}
 
-Follow the [Node.js quickstart](/getting-started) to read a public BTC price. It includes the complete JavaScript program, run command and expected output. No credentials are needed.
+Save the following JavaScript as `prices.mjs` after installing the package. It reads the bid and ask for BTCUSDT and calculates the spread without an API key.
+
+```js
+import { RestClientV5 } from 'bybit-api';
+
+const client = new RestClientV5({ throwExceptions: true });
+const response = await client.getOrderbook({
+  category: 'spot',
+  symbol: 'BTCUSDT',
+  limit: 5,
+});
+const bid = response.result.b[0];
+const ask = response.result.a[0];
+
+if (!bid || !ask) {
+  throw new Error('The BTCUSDT order book has an empty side.');
+}
+
+console.log({
+  bid: bid[0],
+  ask: ask[0],
+  spread: (Number(ask[0]) - Number(bid[0])).toFixed(2),
+});
+```
+
+Run `node prices.mjs`. For TypeScript project setup, see the [Node.js quickstart](/getting-started). The [Bybit API guide](/guides/bybit-api-nodejs) covers market data, WebSocket prices, account balances and orders.
 
 ## Choose a client
 
@@ -77,6 +102,7 @@ To read perpetual, Spot and HIP-3 data from Hyperliquid alongside Bybit, use the
 
 | Guide | What the examples cover |
 | --- | --- |
+| [Bybit Testnet and Demo Trading API](/guides/testing-environments) | Compare test environments, check balances, stream updates and test Spot and perpetual orders |
 | [Read crypto portfolio balances](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html) | Account balances and portfolio value |
 | [Place, check and cancel crypto orders](https://docs.siebly.com/hyperliquid/guides/crypto-trading-api.html) | Limit, post-only and market orders with exchange-specific rounding |
 

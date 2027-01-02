@@ -99,7 +99,7 @@ The SDK signs the request. The example reads a Unified Trading Account and print
 
 ## Place and cancel a Bybit limit order on Testnet {#place-order}
 
-[Testnet](/guides/testing-environments#testnet) is a separate environment with its own account and API keys. Create a Testnet key with Spot trading permission and only the other minimum permissions required, restrict it with a strict IP whitelist, and keep withdrawals disabled.
+[Testnet](/guides/testing-environments#testnet) is a separate environment with its own account and API keys. The [Bybit Testnet and Demo Trading API guide](/guides/testing-environments#bybit-test-orders) runs a complete test that places, amends and cancels Spot or linear orders. Create a Testnet key with Spot trading permission and only the other minimum permissions required, restrict it with a strict IP whitelist, and keep withdrawals disabled.
 
 Save this program as `bybit-order.ts`.
 
