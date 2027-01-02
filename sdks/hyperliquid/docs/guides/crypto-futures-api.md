@@ -209,3 +209,7 @@ Browse [all cross-exchange guides by task](https://docs.siebly.com/binance/guide
 ## Crypto basis for 10 exchanges {#crypto-basis-api}
 
 To compare Spot and perpetual futures prices on Hyperliquid and nine other exchanges, see the [crypto basis API guide](/guides/crypto-basis-api).
+
+## Crypto options on multiple exchanges {#crypto-options-api}
+
+Compare call and put options across OKX, Bybit, Gate.io and Coinbase with the [crypto options API](/guides/crypto-options-api).

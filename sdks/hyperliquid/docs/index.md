@@ -255,6 +255,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Build live crypto candlestick charts](/guides/crypto-ohlcv-api) | OHLCV candles, resampling and chart data |
 | [Download historical crypto data](/guides/historical-crypto-data-api) | Candles for a date range, exported to CSV, JSON or SQLite |
 | [Read crypto futures and open interest](/guides/crypto-futures-api) | Perpetual contract specifications, mark prices and index prices |
+| [Read crypto options chains](/guides/crypto-options-api) | Call and put options, implied volatility and prices across exchanges |
 | [Hyperliquid chart API](/guides/hyperliquid-chart-api) | Live candlestick charts with volume and technical indicators |
 | [Hyperliquid React API](/guides/hyperliquid-react) | Build a React and Vite dashboard with candlestick charts and a saved watchlist |
 | [Hyperliquid API with Bun and Deno](/guides/hyperliquid-bun-deno) | Serve Hyperliquid markets, candles and live WebSocket data from Bun or Deno |

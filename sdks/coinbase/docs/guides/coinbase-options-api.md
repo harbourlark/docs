@@ -187,3 +187,4 @@ The inverse BTC and ETH options returned for those currencies are priced in BTC 
 - [Bybit Options API](https://docs.siebly.com/bybit/guides/bybit-options-api.html)
 - [Hyperliquid API Testing](https://docs.siebly.com/hyperliquid/guides/hyperliquid-api-testing.html)
 - [Siebly crypto exchange SDKs](https://siebly.com/)
+- [Compare crypto options across exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-options-api.html)

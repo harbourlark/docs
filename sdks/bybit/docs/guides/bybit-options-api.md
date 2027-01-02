@@ -155,3 +155,4 @@ Use `--format json`, `jsonl`, `csv` or `table`. When you save a file with `--out
 - [Stream Bybit market data over WebSocket](https://docs.siebly.com/bybit/guides/websockets.html)
 - [Configure Bybit API authentication](/guides/authentication)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
+- [Compare crypto options across exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-options-api.html)

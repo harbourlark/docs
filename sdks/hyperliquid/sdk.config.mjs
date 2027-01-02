@@ -157,6 +157,7 @@ export default {
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
     { text: 'Crypto OHLCV API', link: '/guides/crypto-ohlcv-api' },
     { text: 'Crypto futures API', link: '/guides/crypto-futures-api' },
+    { text: 'Crypto options API', link: '/guides/crypto-options-api' },
     { text: 'Crypto trades API', link: '/guides/crypto-trades-api' },
     { text: 'Crypto trading API', link: '/guides/crypto-trading-api' },
     { text: 'Crypto trading pairs API', link: '/guides/crypto-trading-pairs-api' },

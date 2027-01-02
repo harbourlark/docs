@@ -142,3 +142,4 @@ Add `--demo` to any command. Demo market data is separate from production.
 - [Place and manage OKX orders](/guides/orders)
 - [Read the Bybit options chain](https://docs.siebly.com/bybit/guides/bybit-options-api.html)
 - [Explore Siebly SDKs for other exchanges](https://siebly.com/)
+- [Compare crypto options across exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-options-api.html)
