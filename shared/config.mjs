@@ -78,7 +78,7 @@ export default function siteConfig(data, docs) {
     description: `JavaScript and TypeScript documentation for the Siebly ${sdk.name} SDK.`,
     lang: 'en-GB', base: site.pathname,
     // GitHub Pages serves actual .html files. Do not rely on a fallback rewrite.
-    cleanUrls: false, lastUpdated: false, srcExclude: ['**/typedoc-sidebar.json'],
+    cleanUrls: false, lastUpdated: false, buildConcurrency: 16, srcExclude: ['**/typedoc-sidebar.json'],
     markdown: { config: sourceCommentMarkup },
     vite: { plugins: [relativePageImports] },
     transformHtml: docsStartupHtml,
