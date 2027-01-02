@@ -170,3 +170,7 @@ node hyperliquid-webhooks.mts demo --testnet --coins BTC --min-notional 0 --seco
 ## Crypto n8n integration for 10 exchanges {#crypto-n8n}
 
 To connect n8n workflows to market data and price alerts on Hyperliquid and nine other exchanges, see the [crypto n8n integration guide](/guides/crypto-n8n).
+
+## Crypto webhooks from 10 exchanges {#crypto-webhooks-api}
+
+The [crypto webhooks guide](/guides/crypto-webhooks-api) sends signed market, availability and Hyperliquid account events to multiple subscribers across 10 exchanges.

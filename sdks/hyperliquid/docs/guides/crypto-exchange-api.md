@@ -148,3 +148,7 @@ To estimate buy and sell execution from order books, or fall back to another exc
 ## Use Hyperliquid or a single exchange {#related-sdks}
 
 For a single exchange, start with the [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/). The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) compares SDK calls across all 10 exchanges, and [Siebly.io](https://siebly.io/) and [Siebly.com](https://siebly.com/) list the available SDKs.
+
+## Crypto exchange webhooks {#crypto-webhooks-api}
+
+The [crypto webhooks guide](/guides/crypto-webhooks-api) sends signed HTTP requests when prices or exchange availability change on 10 exchanges.

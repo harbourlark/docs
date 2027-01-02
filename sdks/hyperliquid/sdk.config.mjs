@@ -29,6 +29,7 @@ export default {
     { text: 'Crypto Tax API', link: '/guides/crypto-tax-api' },
     { text: 'Crypto Deposits and Withdrawals API', link: '/guides/crypto-deposits-withdrawals-api' },
     { text: 'Crypto Payment API', link: '/guides/crypto-payment-api' },
+    { text: 'Crypto Webhooks API', link: '/guides/crypto-webhooks-api' },
     { text: 'Crypto networks and deposit addresses API', link: '/guides/crypto-networks-api' },
     { text: 'Crypto Transaction History API', link: '/guides/crypto-transaction-history-api' },
     { text: 'Hyperliquid Subaccounts API', link: '/guides/hyperliquid-subaccounts-api' },

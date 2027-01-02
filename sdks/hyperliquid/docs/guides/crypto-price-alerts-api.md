@@ -170,3 +170,7 @@ Set ALERT_WEBHOOK_URL to send each alert as a JSON HTTP POST request. Add ALERT_
 ## Crypto n8n integration for 10 exchanges {#crypto-n8n}
 
 To connect n8n workflows to market data and price alerts on Hyperliquid and nine other exchanges, see the [crypto n8n integration guide](/guides/crypto-n8n).
+
+## Crypto webhooks for multiple subscribers {#crypto-webhooks-api}
+
+Use the [crypto webhooks guide](/guides/crypto-webhooks-api) to deliver different event types to several applications, with persistent retries and duplicate detection.
