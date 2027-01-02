@@ -19,6 +19,8 @@ faq:
 
 To record the value of a Bitcoin payment or display a BTC price in an app, you need the market, quote currency and time of the price as well as the number itself. This program reads those details from Hyperliquid and nine other exchanges using the [Siebly SDKs](https://siebly.io/). You can run it from the terminal or start its local REST server. All requests are public and read-only.
 
+To connect to the same exchanges for other assets, see the [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html).
+
 ## Install the Bitcoin API SDKs {#install}
 
 Use Node.js 22.18 or newer, or Node.js 24 or newer, to run the TypeScript file directly.

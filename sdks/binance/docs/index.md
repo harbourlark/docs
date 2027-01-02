@@ -34,7 +34,28 @@ Start with a public price request, subscribe to market updates, or connect an ac
 
 ## First request {#usage}
 
-Follow the [Node.js quickstart](/getting-started) to read a public BTC price. It includes the complete JavaScript program, run command and expected output. No credentials are needed.
+Save the following JavaScript as `prices.mjs` after installing the package. It reads the bid and ask for BTCUSDT and calculates the spread without an API key.
+
+```js
+import { MainClient } from 'binance';
+
+const client = new MainClient();
+const book = await client.getOrderBook({ symbol: 'BTCUSDT', limit: 5 });
+const bid = book.bids[0];
+const ask = book.asks[0];
+
+if (!bid || !ask) {
+  throw new Error('The BTCUSDT order book has an empty side.');
+}
+
+console.log({
+  bid: bid[0],
+  ask: ask[0],
+  spread: (Number(ask[0]) - Number(bid[0])).toFixed(2),
+});
+```
+
+Run `node prices.mjs`. The example stops with an error if either side of the order book is empty. For TypeScript project setup, see the [Node.js quickstart](/getting-started). The [Binance API guide](/guides/binance-api-nodejs#binance-api-products) adds a reusable module and JSON server for Spot, USD-M Futures and COIN-M Futures.
 
 ## Choose a client
 

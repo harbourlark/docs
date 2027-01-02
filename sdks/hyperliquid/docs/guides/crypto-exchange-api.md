@@ -1,12 +1,19 @@
 ---
-title: "Crypto exchange API in TypeScript: prices and order books from 10 exchanges"
+title: "Self-hosted crypto exchange API service for 10 exchanges"
 titleTemplate: ":title | Siebly Docs"
 description: "Build a self-hosted crypto exchange API service in TypeScript with Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. Serve cached prices and order books as JSON."
+faq:
+  - q: "What does the crypto exchange API service return?"
+    a: "The service returns prices, 24-hour changes, quote volume and order books from Hyperliquid and nine other exchanges as JSON. Every exchange result has a status of fresh, cached, stale or unavailable."
+  - q: "Does the crypto exchange API service need API keys?"
+    a: "No. The service reads public market data only and cannot place orders or read private account balances."
+  - q: "What happens when one crypto exchange is unavailable?"
+    a: "The service returns a previous result marked as stale if that result is within the configured stale period. Otherwise it marks that exchange as unavailable. Other exchanges continue to return data, and HTTP 503 is returned only when every selected exchange is unavailable."
 ---
 
-# Crypto exchange API service for 10 exchanges {#market-data-service}
+# Self-hosted crypto exchange API service for 10 exchanges {#market-data-service}
 
-This reusable TypeScript module uses the [Siebly SDKs](https://siebly.io/) to build a backend for a web or mobile application. It reads prices and order books from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX, and it can run as an HTTP server that serves a browser page.
+This reusable TypeScript module uses the [Siebly SDKs](https://siebly.io/) to build a self-hosted crypto exchange API for a web or mobile application. It reads prices and order books from Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX, and it can run as an HTTP server that serves a browser page.
 
 ## Install the SDKs {#market-data-install}
 
@@ -110,6 +117,24 @@ The server listens on `127.0.0.1`. Set `PORT` to change the port. To require a t
 
 Use a reverse proxy for HTTPS and connect your own frontend through an authenticated backend. The cache is held in memory, so each server process has its own copy. For continuous updates, use the [crypto WebSocket API guide](/guides/crypto-websocket-api). To add account balances or orders, follow the [crypto portfolio API guide](https://docs.siebly.com/hyperliquid/guides/crypto-portfolio-api.html) and the [crypto trading API guide](/guides/crypto-trading-api). For those requests, use dedicated keys with strict IP whitelists wherever supported, grant only the minimum required permissions and disable withdrawals.
 
+
+
+
+## Crypto exchange API service questions {#faq}
+
+### What does the crypto exchange API service return?
+
+The service returns prices, 24-hour changes, quote volume and order books from Hyperliquid and nine other exchanges as JSON. Every exchange result has a status of fresh, cached, stale or unavailable.
+
+### Does the crypto exchange API service need API keys?
+
+No. The service reads public market data only and cannot place orders or read private account balances.
+
+### What happens when one crypto exchange is unavailable?
+
+The service returns a previous result marked as stale if that result is within the configured stale period. Otherwise it marks that exchange as unavailable. Other exchanges continue to return data, and HTTP 503 is returned only when every selected exchange is unavailable.
+
+To estimate buy and sell execution from order books, or fall back to another exchange when one has insufficient liquidity, see [order estimates across 10 crypto exchange APIs](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html#estimate-orders).
 
 ## Complete market data service program {#market-data-program}
 

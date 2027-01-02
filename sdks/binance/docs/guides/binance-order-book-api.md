@@ -17,6 +17,8 @@ faq:
 
 Use the [Binance TypeScript SDK](https://www.npmjs.com/package/binance) from [Siebly](https://siebly.com/) to read order books for Binance Spot, USD-M Futures and COIN-M Futures. The program calculates the bid-ask spread and market depth, estimates the average price of an order, and records snapshots for later analysis.
 
+The [crypto exchange API guide](/guides/crypto-exchange-api-typescript#estimate-orders) compares order book execution estimates across Binance and nine other exchanges.
+
 ## Install the Binance SDK and get an order book {#install}
 
 Use Node.js 24 or later.

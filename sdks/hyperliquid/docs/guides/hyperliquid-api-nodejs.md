@@ -1,7 +1,7 @@
 ---
-title: "Hyperliquid API in Node.js and TypeScript: complete getting started guide"
+title: "Hyperliquid API: market data, accounts and trading in TypeScript"
 titleTemplate: ":title | Siebly Docs"
-description: "Get started with the Hyperliquid API in Node.js and TypeScript using @siebly/hyperliquid-api. Read perpetual and Spot market data, stream live prices, check positions and balances, and place and cancel a Testnet limit order."
+description: "The Hyperliquid API provides market data, public account information, WebSocket streams and signed trading. Use @siebly/hyperliquid-api to find markets, inspect API wallets and check orders."
 faq:
   - q: "How do I use the Hyperliquid API in Node.js?"
     a: "Install @siebly/hyperliquid-api and create a RestClient. Use it to read market data and account state, and WebsocketClient to stream live updates."
@@ -13,13 +13,36 @@ faq:
     a: "Set testnet: true and use a Testnet account with test USDC and an API wallet approved on Testnet. Mainnet and Testnet accounts, balances and approvals are separate."
   - q: "Which Hyperliquid client do I use for live prices?"
     a: "Use WebsocketClient. It connects to public and private streams, reconnects after unexpected disconnects and restores subscriptions automatically."
+  - q: "What is the Hyperliquid API?"
+    a: "The Hyperliquid API is an HTTP and WebSocket interface to Hyperliquid perpetual, Spot and HIP-3 markets. The /info endpoint reads market and account data, /exchange accepts signed trading actions, and WebSocket subscriptions send live updates."
+  - q: "How do I find the main account for a Hyperliquid API wallet?"
+    a: "Call RestClient.getUserRole() with the API wallet address. For an approved API wallet, the response has role agent and the main account address in data.user. Use that main account address for positions, balances and order queries."
+  - q: "How do I check a Hyperliquid order after a timeout?"
+    a: "Call getOrderStatus() with the main account address and the exchange order ID or client order ID. Then read the account fills to see how much executed. Do not resend an order solely because the first request timed out."
 ---
 
-# Hyperliquid API in Node.js and TypeScript
+# Hyperliquid API: market data, accounts and trading {#hyperliquid-api-in-node-js-and-typescript}
 
-To use the Hyperliquid API in Node.js, install the open-source [`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) SDK from Siebly and create a `RestClient`. The SDK gives you typed methods for Hyperliquid market data and accounts, signs trading actions, and manages WebSocket connections. TypeScript definitions are included.
+The Hyperliquid API lets applications read perpetual, Spot and HIP-3 markets, query public account data, receive live updates and submit signed orders. Market and account queries do not require a key. To use it from Node.js, install the open-source [`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) SDK from Siebly and create a `RestClient`. The SDK gives you typed methods for Hyperliquid market data and accounts, signs trading actions, and manages WebSocket connections. TypeScript definitions are included.
 
 This guide walks through a complete integration: read perpetual and Spot market data, stream live prices and order book updates, check an account's positions and balances, and then place and cancel a limit order on Testnet. If you only want a single request, see the shorter [Node.js quickstart](/getting-started).
+
+## How the Hyperliquid API works {#hyperliquid-api-structure}
+
+Hyperliquid sends read requests and signed actions to two HTTP endpoints. Both accept POST requests containing JSON. A WebSocket connection delivers updates between requests and also supports request-response calls.
+
+| Hyperliquid interface | What it does | SDK client |
+| --- | --- | --- |
+| `POST /info` | Reads prices, order books, candles, funding, positions, balances and order history. | `RestClient` |
+| `POST /exchange` | Accepts signed actions to place, modify or cancel orders and change leverage. | `RestClient` configured with a signer |
+| WebSocket subscriptions | Pushes market and account updates to subscribed applications. | `WebsocketClient` |
+| WebSocket requests | Sends info requests or signed actions over a persistent connection and returns one response per request. | `WebsocketAPIClient` |
+
+The `type` field of an info request selects the data to return. For example, `{"type":"allMids"}` returns mid prices, and `{"type":"l2Book","coin":"BTC"}` returns the BTC order book. The SDK converts method arguments into these request bodies. See the [Hyperliquid REST API guide](/guides/hyperliquid-rest-api) for a mapping from request bodies to SDK methods.
+
+Account queries take the public address of the main account, subaccount or vault. An API wallet can sign trading actions, but querying the API wallet's own address does not return its main account's positions. If you only know the API wallet address, [resolve it to its main account](#inspect-account).
+
+Mainnet and Testnet hold separate markets, balances and API wallet approvals. Create both REST and WebSocket clients with the same `testnet` setting.
 
 ## What you need for each task {#api-overview}
 
@@ -132,6 +155,69 @@ The order is a post-only limit buy. Hyperliquid rejects it if it would execute i
 
 If a request times out, check open orders and fills before sending another order, because the original request may have reached Hyperliquid. For continuous tracking, start [account updates](/guides/private-streams) before placing orders. This order program always uses Testnet. When moving your own integration to Mainnet, use a separate Mainnet API wallet with an expiry and the minimum permissions needed, and restrict access to the server with strict IP whitelists wherever supported.
 
+## Find Hyperliquid markets and inspect accounts {#hyperliquid-api-discovery}
+
+The [Hyperliquid TypeScript and JavaScript SDK](https://docs.siebly.com/hyperliquid/) includes the methods used by the reusable module below. Save the [complete module](#hyperliquid-api-discovery-program) as `hyperliquid-api-discover.mts` in the project you installed earlier.
+
+### Find market identifiers {#find-markets}
+
+```sh
+node hyperliquid-api-discover.mts markets BTC
+node hyperliquid-api-discover.mts markets HYPE --testnet
+```
+
+`listMarkets()` returns the main perpetual markets, markets on each HIP-3 DEX and Spot pairs, excluding delisted perpetuals. Each result includes the readable name, the `coin` identifier used in market requests, the numeric `assetId`, size precision and current mid price. Use `coin` for order books and WebSocket subscriptions; the SDK resolves coin names to asset IDs when it signs orders.
+
+| Market type | Numeric asset ID |
+| --- | --- |
+| Main perpetuals | Index of the asset in the default perpetual metadata |
+| Spot | 10,000 plus the Spot pair index |
+| HIP-3 perpetuals | 100,000 plus 10,000 times the DEX index, plus the asset index |
+
+Listing every market makes two requests per HIP-3 DEX. Cache the result in your application and refresh it when you need to pick up new listings. To resolve one market, call `RestClient.resolveAsset()` instead.
+
+<<< @/../examples/hyperliquid-api-discover.ts#markets
+
+### Check an API wallet and its account {#inspect-account}
+
+```sh
+node hyperliquid-api-discover.mts account 0x1111111111111111111111111111111111111111
+```
+
+Replace the address with a main account, subaccount, vault or API wallet address. For an API wallet, `inspectAccount()` follows the owner address returned by `getUserRole()`. A subaccount keeps its own address, and the result also names its master account. The output lists approved API wallets with their expiry times, the account's request limits and open orders on the main DEX and every HIP-3 DEX.
+
+These requests use public addresses only. If your application also signs orders, use a dedicated API wallet with the minimum permissions required, and apply strict IP whitelists on your servers wherever supported. See [API wallet setup](/guides/api-key).
+
+<<< @/../examples/hyperliquid-api-discover.ts#address
+
+### Check an order after a timeout {#check-order}
+
+```sh
+node hyperliquid-api-discover.mts order 0x1111111111111111111111111111111111111111 123456789
+```
+
+Pass an exchange order ID or a client order ID (`0x` followed by 32 hexadecimal characters). `checkOrder()` reads the order status, then collects the account's fills for that order and calculates the filled size and average fill price. It starts at the order's creation time and reads up to five pages, removing duplicate fills where pages overlap.
+
+Hyperliquid keeps only the latest 10,000 fills available through the API, so the returned fills may not cover an older order. If `paginationComplete` is false, use the [trade history guide](/guides/hyperliquid-trade-history-api) to investigate further. An `unknown` status means the exchange has no matching order to return; check open orders and fills before sending a replacement.
+
+### Use the module in your application {#import-discovery}
+
+```typescript
+import { createHyperliquidInspector } from './hyperliquid-api-discover.mts';
+
+const hyperliquid = createHyperliquidInspector({ testnet: true });
+const markets = await hyperliquid.listMarkets('ETH');
+console.log(markets.map(({ name, coin, assetId }) => ({ name, coin, assetId })));
+```
+
+## Hyperliquid API discovery and order lookup module {#hyperliquid-api-discovery-program}
+
+::: details Show hyperliquid-api-discover.mts
+
+<<< @/../examples/hyperliquid-api-discover.ts
+
+:::
+
 ## Handle Hyperliquid API errors and rate limits
 
 | Problem | What to check |
@@ -166,8 +252,21 @@ Set testnet: true and use a Testnet account with test USDC and an API wallet app
 
 Use WebsocketClient. It connects to public and private streams, reconnects after unexpected disconnects and restores subscriptions automatically.
 
+### What is the Hyperliquid API?
+
+The Hyperliquid API is an HTTP and WebSocket interface to Hyperliquid perpetual, Spot and HIP-3 markets. The /info endpoint reads market and account data, /exchange accepts signed trading actions, and WebSocket subscriptions send live updates.
+
+### How do I find the main account for a Hyperliquid API wallet?
+
+Call RestClient.getUserRole() with the API wallet address. For an approved API wallet, the response has role agent and the main account address in data.user. Use that main account address for positions, balances and order queries.
+
+### How do I check a Hyperliquid order after a timeout?
+
+Call getOrderStatus() with the main account address and the exchange order ID or client order ID. Then read the account fills to see how much executed. Do not resend an order solely because the first request timed out.
+
 ## Where to go next
 
+- [Hyperliquid API over WebSocket requests](/guides/websocket-api)
 - [Build a live dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk)
 - [Migrate Hyperliquid API code from another npm package](/guides/hyperliquid-sdk-migration)
 - [Hyperliquid API reference](/reference)

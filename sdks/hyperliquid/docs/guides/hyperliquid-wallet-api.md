@@ -8,6 +8,8 @@ description: "Read any Hyperliquid wallet in TypeScript with @siebly/hyperliquid
 
 Use the [@siebly/hyperliquid-api](https://www.npmjs.com/package/@siebly/hyperliquid-api) SDK to look up a Hyperliquid wallet from its public address. The [complete program](#complete-program) identifies the type of address and collects the account's Spot balances, perpetual positions, HYPE staking, vault deposits and open orders into one snapshot.
 
+To match an order to its fills after a timeout, use the [Hyperliquid API order lookup module](/guides/hyperliquid-api-nodejs#check-order).
+
 ## Install and identify a Hyperliquid address {#install}
 
 Use Node.js 24 or later.

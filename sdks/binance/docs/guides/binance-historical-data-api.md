@@ -15,6 +15,8 @@ faq:
 
 Download Binance Spot, USD-M Futures and COIN-M Futures candles, mark and index price candles, and historical funding rates into a local SQLite database with [binance](https://www.npmjs.com/package/binance), the [Siebly](https://siebly.io/) Binance TypeScript SDK. Update the database later and export the saved records for charts or backtesting.
 
+For current prices and live updates, start with the [Binance API guide](/guides/binance-api-nodejs).
+
 ## Install the Binance SDK and download historical candles {#install}
 
 Use Node.js 24 or later. The program uses the built-in `node:sqlite` module.

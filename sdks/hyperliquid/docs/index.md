@@ -148,6 +148,8 @@ Create an API wallet on the [Hyperliquid Testnet API page](https://app.hyperliqu
 
 Save the program as `testnet-order.mts`. Put `HYPERLIQUID_ACCOUNT_ADDRESS` and `HYPERLIQUID_API_WALLET_KEY` in a private `.env` file, add that file to `.gitignore`, and run `node --env-file=.env testnet-order.mts`. Check the returned status for `resting`, `filled` or `error`, then cancel any resting order with the [order management guide](/guides/orders). If a request times out, check open orders and fills before sending another order.
 
+To list market identifiers across all Hyperliquid DEXs, resolve an API wallet to its main account, or check an order and its fills after a timeout, import [`createHyperliquidInspector()`](/guides/hyperliquid-api-nodejs#hyperliquid-api-discovery) from the module in the Hyperliquid API guide.
+
 ## Hyperliquid REST and WebSocket clients {#clients}
 
 | Client                                                  | Purpose                                                                  |
@@ -321,7 +323,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 ## Next steps {#next-steps}
 
 - [Run your first request](/getting-started).
-- [Follow the complete Hyperliquid API guide in Node.js and TypeScript](/guides/hyperliquid-api-nodejs).
+- [Use the Hyperliquid API](/guides/hyperliquid-api-nodejs) to read markets and accounts, check orders and send Testnet trades.
 - [Send Hyperliquid REST API requests and run a local JSON API](/guides/hyperliquid-rest-api).
 - [Build a live dashboard with the Hyperliquid JavaScript SDK](/guides/hyperliquid-javascript-sdk).
 - [Build a Hyperliquid browser trading app with a connected wallet](/guides/hyperliquid-browser-trading).

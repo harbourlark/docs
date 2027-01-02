@@ -10,6 +10,8 @@ Hyperliquid HIP-3 lets builders deploy their own perpetual futures markets. Thes
 
 This guide builds a Node.js application that lists every HIP-3 DEX, searches markets by category, compares the same ticker across DEXs, reads order books and funding, streams live data and manages limit orders.
 
+For the other parts of a Hyperliquid integration, including market requests and Testnet orders, see the [Hyperliquid API guide](/guides/hyperliquid-api-nodejs).
+
 ## Install and list Hyperliquid HIP-3 DEXs {#install}
 
 Use Node.js 24 or later.

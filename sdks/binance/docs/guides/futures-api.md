@@ -21,6 +21,8 @@ The Binance Futures API gives applications access to perpetual and delivery cont
 
 This guide builds a complete futures integration: discover contracts, read and export market data, serve live WebSocket updates, inspect an account, and manage orders. Start with the public requests, which need no API key.
 
+The [Binance API guide](/guides/binance-api-nodejs#binance-api-products) includes a module that reads Spot, USD-M and COIN-M markets and converts COIN-M contract quantities into the underlying asset.
+
 ## Choose between USD-M and COIN-M futures {#products}
 
 | Feature | USD-M futures | COIN-M futures |

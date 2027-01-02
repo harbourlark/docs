@@ -7,6 +7,8 @@ description: "Use the Binance WebSocket API in TypeScript and JavaScript to stre
 
 Use the [binance SDK](https://www.npmjs.com/package/binance) from [Siebly](https://siebly.com/) to stream Binance market data. Start with BTCUSDT Spot ticker updates. This public stream requires no API key. For request-response calls over a socket, such as placing an order, use the [WebSocket API](/guides/websocket-api) instead.
 
+Use the [Binance API guide](/guides/binance-api-nodejs#binance-api-structure) to choose between REST, WebSocket streams and the WebSocket API.
+
 ## Subscribe to a ticker
 
 Save this as `stream.ts` in a TypeScript project. It prints updates for 30 seconds and closes on completion, Ctrl+C or `SIGTERM`.

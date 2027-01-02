@@ -28,6 +28,8 @@ Run your own **crypto market data API** to get current prices, order book depth 
 | `/v1/markets/BTC/orderbooks` | Bids, asks and bid-ask spreads |
 | `/v1/stream?assets=BTC` | Price updates sent as server-sent events |
 
+The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html) introduces the SDKs and shows how to fall back to another exchange when reading market data.
+
 ## Supported crypto market data sources {#exchanges}
 
 | Exchange | SDK package | `exchanges` value | Tickers and order books | Candles |

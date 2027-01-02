@@ -21,6 +21,8 @@ faq:
 
 Hyperliquid lists Ether as the `ETH` perpetual and as Unit Ethereum (`UETH`) on Spot. The program below reads both markets, including ETH funding and open interest, and gets ETH prices from nine other exchanges with the [Siebly SDKs](https://siebly.io/). You can also calculate ETH/BTC ratios, estimate an order from order book levels and forward live Hyperliquid updates to a browser.
 
+The [crypto exchange API guide](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html#estimate-orders) lists the clients and market naming conventions for all 10 exchanges and estimates execution across their order books.
+
 ## Install the Ethereum API SDKs {#install}
 
 Use Node.js 22.18 or newer, or Node.js 24 or newer, to run TypeScript files directly.

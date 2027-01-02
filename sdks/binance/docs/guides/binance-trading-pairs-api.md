@@ -17,6 +17,8 @@ faq:
 
 Use the Binance trading pairs API to find which cryptocurrencies you can trade and which price and size rules apply to each market. This program uses [`binance`](https://www.npmjs.com/package/binance), the Binance TypeScript SDK from [Siebly](https://siebly.io/), to read public Spot market specifications without an API key.
 
+To check the same rules on USD-M and COIN-M Futures, see the [Binance API order checks](/guides/binance-api-nodejs#check-binance-order).
+
 ## Install the Binance TypeScript SDK {#install}
 
 Use Node.js 24 or later.

@@ -8,6 +8,8 @@ description: "Read Hyperliquid trades in TypeScript with @siebly/hyperliquid-api
 
 Hyperliquid publishes each trade with the addresses of the buyer and seller. The [`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) SDK reads these trades without an API key. Use the [complete program](#complete-program) to record live time and sales, find the most active wallets in a market, and download the fills of a particular wallet.
 
+See the [Hyperliquid API guide](/guides/hyperliquid-api-nodejs#hyperliquid-api-structure) for how trade streams relate to REST requests and signed actions.
+
 ## Install and get recent Hyperliquid trades {#install}
 
 Use Node.js 24 or later.

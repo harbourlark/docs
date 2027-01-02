@@ -17,6 +17,8 @@ faq:
 
 Use the Hyperliquid trading pairs API to discover markets and learn the price and size rules for each one. This program uses [`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api) from [Siebly](https://siebly.com/) and covers main perpetual markets, Spot pairs and HIP-3 perpetuals.
 
+The [Hyperliquid API guide](/guides/hyperliquid-api-nodejs#find-markets) also shows how to collect market identifiers and use them to check account orders.
+
 ## Install and list Hyperliquid trading pairs {#install}
 
 Use Node.js 24 or later.

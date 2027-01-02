@@ -23,6 +23,8 @@ Public prices and order books do not require API keys. These examples use BTCUSD
 
 These REST requests return a snapshot. Use [WebSocket subscriptions](/guides/websockets) for ongoing price and order-book updates instead of polling REST.
 
+The [Binance API guide](/guides/binance-api-nodejs) covers streaming, account balances and Testnet orders. For other exchanges, the [crypto exchange API guide](/guides/crypto-exchange-api-typescript) reads prices and order books from 10 exchanges.
+
 ## Read a ticker
 
 <<< @/../examples/first-call.ts

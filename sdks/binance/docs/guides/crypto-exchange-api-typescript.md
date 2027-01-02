@@ -1,7 +1,7 @@
 ---
-title: "Crypto exchange API in TypeScript: REST and WebSocket SDKs for 10 exchanges"
+title: "Crypto exchange API: REST and WebSocket for 10 exchanges"
 titleTemplate: ":title | Siebly Docs"
-description: "Use a crypto exchange API in TypeScript or JavaScript with the open-source Siebly SDKs for Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX. Read BTC prices from all 10 exchanges in one Node.js program."
+description: "A crypto exchange API lets your application read prices and order books, stream live data, check balances and place orders. Use Siebly SDKs to connect to 10 crypto exchanges in TypeScript or JavaScript."
 faq:
   - q: "What is a crypto exchange API?"
     a: "A crypto exchange API is the interface an exchange offers to programs. REST endpoints return market data, balances and order results on request, and WebSocket streams push live prices, order books and account updates. Most exchanges offer public market data without credentials and require signed requests for account and trading calls."
@@ -21,9 +21,13 @@ faq:
     a: "TradingView can send alert webhooks to a public HTTPS endpoint that your application hosts. The receiver authenticates each alert, validates its contents and uses the selected exchange SDK to place an order. The TradingView webhook guide provides a complete receiver."
   - q: "What should I do if an order request times out?"
     a: "Check the order status and open orders before sending another order. The exchange may have accepted the original request even though your application did not receive the response. See Binance production guidance for recovering orders after a timeout."
+  - q: "What is the difference between a crypto exchange REST API and WebSocket API?"
+    a: "A REST API returns data when your application sends a request. A WebSocket API keeps a connection open and sends updates as prices, order books or account activity change. Use REST for initial data and WebSocket for continuous updates."
+  - q: "How can an application handle a crypto exchange API outage?"
+    a: "Set a timeout for each request and collect results separately for each exchange. For public market data, read another exchange that quotes the same currency, or display recently cached data marked as stale. Check the status of any order before retrying a timed-out trading request."
 ---
 
-# Crypto exchange API in TypeScript: REST and WebSocket SDKs for 10 exchanges
+# Crypto exchange API: REST and WebSocket SDKs for 10 exchanges {#crypto-exchange-api-in-typescript-rest-and-websocket-sdks-for-10-exchanges}
 
 A crypto exchange API lets a program read market data, check balances and place orders. Exchanges expose it as REST endpoints for requests and WebSocket connections for live updates. To use a crypto exchange API in TypeScript, install the Siebly SDK for that exchange and call its typed client methods. Siebly maintains open-source TypeScript and JavaScript SDKs for 10 crypto exchange APIs, and each SDK handles request signing, WebSocket reconnects and response types for its exchange.
 
@@ -192,6 +196,65 @@ Coinbase and Kraken quote BTC in US dollars, while the other markets on this pag
 - **Independent failures.** `Promise.allSettled` waits for every request. A failed exchange is logged and the other rows still print.
 - **Exchange differences.** Binance returns an array when no symbol is given, so the example checks for a single ticker. Kraken keys its result by its own pair name, so the example reads the first value. Hyperliquid returns mid prices keyed by coin.
 
+## Choose between REST, WebSocket and signed requests {#crypto-api-interfaces}
+
+| Request type | Use it for | Credentials |
+| --- | --- | --- |
+| Public REST | Loading current prices, an order book snapshot or historical candles | None |
+| Public WebSocket | Keeping a chart, ticker or order book up to date | None |
+| Private REST or signed actions | Reading balances and placing, checking or cancelling orders | API key, or an approved API wallet on Hyperliquid |
+| Private WebSocket | Receiving order updates, fills and balance changes | Account credentials; Hyperliquid account updates use the public account address |
+
+Load an initial snapshot over REST, then subscribe to live updates. After a WebSocket interruption, read a fresh REST snapshot if your application needs to recover missed data. The SDK restores subscriptions after reconnecting, but it cannot recreate messages sent while the connection was unavailable.
+
+Centralised exchanges such as Binance, Coinbase and Kraken issue API keys for private requests. Hyperliquid signs trading actions with a wallet, and its account state is public. Both kinds of exchange can be queried from the same application through their Siebly SDKs.
+
+## Estimate orders across 10 crypto exchange APIs {#estimate-orders}
+
+The last traded price does not tell you what a larger order will cost. Save the [order book module](#crypto-orderbook-program) as `crypto-exchange-orderbooks.mts` after installing all 10 SDKs, then run:
+
+```sh
+node crypto-exchange-orderbooks.mts BTC buy 0.01
+node crypto-exchange-orderbooks.mts ETH sell 1 binance,okx,kraken
+node crypto-exchange-orderbooks.mts BTC sell 0.1 --csv > estimates.csv
+```
+
+The size is a quantity of the base asset. A buy uses ask levels from the lowest price upwards, and a sell uses bid levels from the highest price downwards. The program uses up to ten levels per side from each exchange and queries no more than five exchanges at a time. It waits up to eight seconds for each exchange.
+
+Results are grouped by quote currency and market type. Within each group, complete estimates appear first, followed by partial ones. Complete buys are sorted by lowest average price and complete sells by highest average price. `slippagePercent` compares the average execution price with the best price on the same side of the book. The estimates exclude trading charges and do not place orders.
+
+### Fall back to another exchange {#exchange-fallback}
+
+```sh
+node crypto-exchange-orderbooks.mts BTC buy 0.01 coinbase,binance,kraken,hyperliquid --fallback
+```
+
+The fallback mode tries exchanges in the order you give and returns the first order book that can fill the entire size. It moves to the next exchange if a request fails, times out or returns insufficient liquidity. Use fallback only for reading data. For an order request that times out, check the original order before submitting another.
+
+In your application, restrict fallback to one quote currency when the rest of your code expects that currency:
+
+```typescript
+import { findFirstAvailableBook } from './crypto-exchange-orderbooks.mts';
+
+const result = await findFirstAvailableBook(
+  'BTC',
+  'buy',
+  0.01,
+  ['kraken', 'binance', 'okx', 'coinbase'],
+  { quote: 'USDT' },
+);
+if (result.estimate) console.log(result.estimate.exchange, result.estimate.averagePrice);
+else console.error(result.skipped);
+```
+
+### Crypto exchange API order book program {#crypto-orderbook-program}
+
+::: details Show crypto-exchange-orderbooks.mts
+
+<<< @/../examples/crypto-exchange-orderbooks.ts
+
+:::
+
 ## Market names differ by exchange
 
 The same BTC market has a different name on each exchange, as the table above shows. Keep the exchange's own name in requests, and translate to your own naming only in your application code. Some exchanges also use different names for derivatives. For example, OKX perpetual swaps use names such as `BTC-USDT-SWAP`, and Bybit selects the product with a `category` parameter such as `spot` or `linear`.
@@ -338,8 +401,18 @@ TradingView can send alert webhooks to a public HTTPS endpoint that your applica
 
 Check the order status and open orders before sending another order. The exchange may have accepted the original request even though your application did not receive the response. See [Binance production guidance](/guides/production) for recovering orders after a timeout.
 
+### What is the difference between a crypto exchange REST API and WebSocket API?
+
+A REST API returns data when your application sends a request. A WebSocket API keeps a connection open and sends updates as prices, order books or account activity change. Use REST for initial data and WebSocket for continuous updates.
+
+### How can an application handle a crypto exchange API outage?
+
+Set a timeout for each request and collect results separately for each exchange. For public market data, read another exchange that quotes the same currency, or display recently cached data marked as stale. Check the status of any order before retrying a timed-out trading request.
+
 ## Where to go next
 
+- [Hyperliquid API guide](https://docs.siebly.com/hyperliquid/guides/hyperliquid-api-nodejs.html)
+- [Binance API guide](/guides/binance-api-nodejs)
 - [Binance API SDK quickstart](/getting-started)
 - [Bybit API SDK quickstart](https://docs.siebly.com/bybit/getting-started.html)
 - [OKX API SDK quickstart](https://docs.siebly.com/okx/getting-started.html)
