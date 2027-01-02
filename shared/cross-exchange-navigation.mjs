@@ -16,6 +16,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'crypto-golden-cross-api', text: 'Crypto golden cross API', link: 'Detect crypto golden crosses and death crosses', detail: '50-day and 200-day moving average crossovers from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-macd-api', text: 'Crypto MACD API', link: 'Calculate crypto MACD', detail: 'MACD crossovers, histograms and divergence from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-support-resistance-api', text: 'Crypto Support and Resistance API', link: 'Find crypto support and resistance', detail: 'Support and resistance zones, breakouts and pivot points from 10 exchanges' },
+      { sdk: 'hyperliquid', slug: 'crypto-order-blocks-api', text: 'Crypto order blocks API', link: 'Detect crypto order blocks', detail: 'Bullish and bearish order blocks, retests and breaker blocks from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-order-book-api', text: 'Crypto order book API', link: 'Read crypto order books and market depth', detail: 'bid-ask spreads, liquidity and estimated execution prices' },
       { sdk: 'hyperliquid', slug: 'crypto-trades-api', text: 'Crypto trades API', link: 'Read and record crypto trades', detail: 'recent and live public trades, VWAP and buy and sell volume' },
       { sdk: 'hyperliquid', slug: 'crypto-ohlcv-api', text: 'Crypto OHLCV API', link: 'Build live crypto candlestick charts', detail: 'OHLCV candles, resampling and chart data' },

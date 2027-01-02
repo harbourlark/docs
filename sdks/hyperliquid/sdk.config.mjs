@@ -167,6 +167,7 @@ export default {
     { text: 'Crypto golden cross API', link: '/guides/crypto-golden-cross-api' },
     { text: 'Crypto MACD API', link: '/guides/crypto-macd-api' },
     { text: 'Crypto Support and Resistance API', link: '/guides/crypto-support-resistance-api' },
+    { text: 'Crypto order blocks API', link: '/guides/crypto-order-blocks-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
     { text: 'Crypto OHLCV API', link: '/guides/crypto-ohlcv-api' },
     { text: 'Crypto futures API', link: '/guides/crypto-futures-api' },

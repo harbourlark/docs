@@ -134,3 +134,4 @@ Yes. Run `node crypto-technical-indicators-api.mts calculate --exchanges hyperli
 - [Detect crypto golden crosses and death crosses](/guides/crypto-golden-cross-api)
 - [Calculate crypto MACD and detect MACD divergence](/guides/crypto-macd-api)
 - [Find crypto support and resistance and pivot points](/guides/crypto-support-resistance-api)
+- [Detect crypto order blocks and breaker blocks](/guides/crypto-order-blocks-api)
