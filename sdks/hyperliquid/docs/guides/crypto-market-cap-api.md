@@ -221,3 +221,4 @@ Sources can use different prices, currencies and circulating supply figures. Wra
 - [Hyperliquid Token API](/guides/hyperliquid-token-api): token metadata, supply and genesis distributions.
 - [HYPE price API](/guides/hype-api): HYPE prices, market cap and wallet valuations.
 - [Siebly crypto exchange SDKs](https://siebly.com/): download the SDK for each exchange.
+- [Meme coin API](/guides/crypto-meme-coin-api): meme coin prices and Hyperliquid funding across 10 exchanges.

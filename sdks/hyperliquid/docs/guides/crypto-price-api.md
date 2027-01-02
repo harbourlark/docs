@@ -218,3 +218,7 @@ To get normalised prices, bid and ask spreads and 24-hour volume from Hyperliqui
 ## Crypto market cap API {#crypto-market-cap-api}
 
 To multiply crypto prices by circulating supply, rank assets by market cap and calculate Bitcoin dominance, see the [crypto market cap API guide](/guides/crypto-market-cap-api).
+
+## Meme coin prices {#crypto-meme-coin-api}
+
+See the [meme coin API](/guides/crypto-meme-coin-api) for DOGE, PEPE, SHIB and BONK prices, with Hyperliquid contracts quoted per 1,000 tokens converted to a price per token.

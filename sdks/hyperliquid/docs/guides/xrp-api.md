@@ -234,3 +234,4 @@ One XRP equals 1,000,000 drops. Use `xrpUnits()` to convert between XRP and drop
 - [Hyperliquid funding rate API](/guides/hyperliquid-funding-rate-api): current and historical perpetual funding.
 - [Crypto WebSocket API](/guides/crypto-websocket-api): stream live prices from 10 exchanges.
 - [Siebly crypto exchange SDKs](https://siebly.com/): download the SDK for each exchange.
+- [Meme coin API](/guides/crypto-meme-coin-api): DOGE, PEPE, SHIB and other meme coin prices from 10 exchanges.
