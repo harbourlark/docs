@@ -255,6 +255,7 @@ Yes. Once Hyperliquid has accepted a stop-loss or take-profit order, the exchang
 
 - [Route TradingView webhooks to 10 crypto exchanges](/guides/tradingview-webhook)
 - [Build a TradingView datafeed from Hyperliquid and other exchanges](https://docs.siebly.com/hyperliquid/guides/tradingview-crypto-datafeed.html)
+- [Analyse TradingView alerts with a crypto MCP server](/guides/tradingview-api)
 - [Send Hyperliquid account events to webhooks](/guides/hyperliquid-webhooks)
 - [Run Hyperliquid applications in Docker](/guides/hyperliquid-docker)
 - [Explore Hyperliquid and other exchange SDKs from Siebly](https://siebly.com/)

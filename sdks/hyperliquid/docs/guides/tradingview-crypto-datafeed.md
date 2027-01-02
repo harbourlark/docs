@@ -134,6 +134,7 @@ Available history depends on the exchange. Hyperliquid returns only its most rec
 ## Related TradingView and crypto chart guides {#next-steps}
 
 - [Get and stream crypto OHLCV data](/guides/crypto-ohlcv-api)
+- [TradingView API and MCP server](/guides/tradingview-api): read exchange candles and saved TradingView alerts from an AI assistant.
 - [Receive TradingView webhook alerts](https://docs.siebly.com/hyperliquid/guides/tradingview-webhook.html)
 - [Download historical crypto data](/guides/historical-crypto-data-api)
 - [Explore Hyperliquid APIs](https://siebly.io/)

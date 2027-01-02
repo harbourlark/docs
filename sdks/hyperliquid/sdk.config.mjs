@@ -14,6 +14,7 @@ export default {
     { text: 'Hyperliquid Order History API', link: '/guides/hyperliquid-order-history-api' },
     { text: 'Crypto Paper Trading API', link: '/guides/crypto-paper-trading-api' },
     { text: 'TradingView Crypto Datafeed', link: '/guides/tradingview-crypto-datafeed' },
+    { text: 'TradingView API and MCP Server', link: '/guides/tradingview-api' },
     { text: 'Crypto Volatility API', link: '/guides/crypto-volatility-api' },
     { text: 'Crypto Volume API', link: '/guides/crypto-volume-api' },
     { text: 'Hyperliquid Token API', link: '/guides/hyperliquid-token-api' },
