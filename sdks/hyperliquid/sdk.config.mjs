@@ -143,6 +143,7 @@ export default {
     { text: 'Crypto Chart API', link: '/guides/crypto-chart-api' },
     { text: 'Crypto Whale Tracker API', link: '/guides/crypto-whale-tracker-api' },
     { text: 'Crypto Database API', link: '/guides/crypto-database-api' },
+    { text: 'Financial data API for 10 exchanges', link: '/guides/financial-data-api' },
     { text: 'Crypto dashboard for 10 exchanges', link: '/guides/crypto-dashboard' },
     { text: 'Crypto Watchlist API', link: '/guides/crypto-watchlist-api' },
     { text: 'Crypto Ticker API', link: '/guides/crypto-ticker-api' },

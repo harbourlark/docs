@@ -220,6 +220,7 @@ No. Every endpoint is read-only and accepts GET requests.
 
 ## Related crypto market data guides {#related}
 
+- [Financial data API for 10 exchanges](/guides/financial-data-api): read crypto, stock, commodity and forex prices through one TypeScript program.
 - [Crypto GraphQL API](/guides/crypto-graphql-api): let clients select the fields they need.
 - [Crypto order book API](/guides/crypto-order-book-api): estimate execution prices from market depth.
 - [Historical crypto data API](/guides/historical-crypto-data-api): download longer ranges of candles.

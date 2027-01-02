@@ -136,6 +136,7 @@ Different HIP-3 DEXs can list perpetuals for the same underlying asset. Each mar
 
 ## More Hyperliquid API guides {#related}
 
+- [Financial data API for 10 exchanges](/guides/financial-data-api): read crypto, stock, commodity and forex prices through one TypeScript program.
 - [Hyperliquid HIP-3 API](/guides/hyperliquid-hip3-api)
 - [Hyperliquid historical data API](/guides/hyperliquid-historical-data-api)
 - [Hyperliquid Whale Tracker API](/guides/hyperliquid-whale-tracker-api)

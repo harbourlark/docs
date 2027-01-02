@@ -281,6 +281,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Hyperliquid Volume API](/guides/hyperliquid-volume-api) | Trading volume across perpetual, Spot and HIP-3 markets, volume profiles and spikes |
 | [Hyperliquid Order Flow API](/guides/hyperliquid-order-flow-api) | Cumulative volume delta, footprint charts, VWAP and live trade analysis |
 | [Hyperliquid Stocks API](/guides/hyperliquid-stocks-api) | Stock, commodity, index and forex perpetuals across HIP-3 DEXs |
+| [Financial data API](/guides/financial-data-api) | Crypto, stock, gold, oil and forex prices from Hyperliquid and nine other exchanges |
 | [Hyperliquid Whale Tracker API](/guides/hyperliquid-whale-tracker-api) | Large trades, active wallets, whale positions and live trade recordings |
 | [Compare crypto funding rates](/guides/crypto-funding-rate-api) | Current and historical perpetual funding rates |
 | [Stream Hyperliquid markets and accounts over WebSocket](/guides/websockets#multi-market-service) | Live Hyperliquid prices, order books, trades, candles and account updates |
