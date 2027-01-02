@@ -131,3 +131,4 @@ Yes. Run `node crypto-technical-indicators-api.mts calculate --exchanges hyperli
 - [Calculate Fibonacci retracement and extension levels](/guides/crypto-fibonacci-retracement-api)
 - [Calculate daily, weekly and anchored crypto VWAP](/guides/crypto-vwap-api)
 - [Detect regular and hidden crypto RSI divergence](/guides/crypto-rsi-divergence-api)
+- [Detect crypto golden crosses and death crosses](/guides/crypto-golden-cross-api)

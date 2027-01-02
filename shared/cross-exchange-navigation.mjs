@@ -13,6 +13,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'crypto-fibonacci-retracement-api', text: 'Crypto Fibonacci retracement API', link: 'Calculate crypto Fibonacci retracements', detail: 'swing highs and lows, retracement and extension levels, and charts from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-vwap-api', text: 'Crypto VWAP API', link: 'Calculate crypto VWAP', detail: 'daily, weekly, anchored and rolling VWAP with bands from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-rsi-divergence-api', text: 'Crypto RSI divergence API', link: 'Detect crypto RSI divergence', detail: 'regular and hidden bullish and bearish RSI divergence from 10 exchanges' },
+      { sdk: 'hyperliquid', slug: 'crypto-golden-cross-api', text: 'Crypto golden cross API', link: 'Detect crypto golden crosses and death crosses', detail: '50-day and 200-day moving average crossovers from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-order-book-api', text: 'Crypto order book API', link: 'Read crypto order books and market depth', detail: 'bid-ask spreads, liquidity and estimated execution prices' },
       { sdk: 'hyperliquid', slug: 'crypto-trades-api', text: 'Crypto trades API', link: 'Read and record crypto trades', detail: 'recent and live public trades, VWAP and buy and sell volume' },
       { sdk: 'hyperliquid', slug: 'crypto-ohlcv-api', text: 'Crypto OHLCV API', link: 'Build live crypto candlestick charts', detail: 'OHLCV candles, resampling and chart data' },
