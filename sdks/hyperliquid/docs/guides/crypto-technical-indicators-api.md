@@ -138,3 +138,4 @@ Yes. Run `node crypto-technical-indicators-api.mts calculate --exchanges hyperli
 - [Detect crypto fair value gaps and inverse fair value gaps](/guides/crypto-fair-value-gaps-api)
 - [Detect crypto head and shoulders and inverse patterns](/guides/crypto-head-and-shoulders-api)
 - [Draw crypto trend lines and detect breakouts](/guides/crypto-trend-lines-api)
+- [Calculate crypto ADX, +DI and -DI](/guides/crypto-adx-api)

@@ -101,6 +101,7 @@ Recursive indicators such as EMA, RSI and ATR depend on the starting data. Chart
 ## Related Hyperliquid market data guides {#related}
 
 - [Hyperliquid chart API](/guides/hyperliquid-chart-api)
+- [Calculate ADX, +DI and -DI](/guides/crypto-adx-api)
 - [Hyperliquid historical data API](/guides/hyperliquid-historical-data-api)
 - [Hyperliquid backtesting API](/guides/hyperliquid-backtesting-api)
 - [Hyperliquid HIP-3 API](/guides/hyperliquid-hip3-api)
