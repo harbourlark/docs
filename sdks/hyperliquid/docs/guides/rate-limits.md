@@ -187,6 +187,7 @@ Yes. Every command reads public data. The account command needs only the public 
 ## Further reading
 
 - [Production usage](/guides/production)
+- [Crypto API rate limits for 10 exchanges](/guides/crypto-api-rate-limits)
 - [Public streams (WebSocket)](/guides/websockets)
 - [Troubleshooting](/guides/troubleshooting)
 - [Hyperliquid integration tutorial on Siebly.io](https://siebly.io/sdk/hyperliquid/javascript/tutorial)

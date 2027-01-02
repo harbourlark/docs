@@ -265,6 +265,7 @@ The [crypto exchange API guide in TypeScript](https://docs.siebly.com/binance/gu
 | [Hyperliquid API with Docker](/guides/hyperliquid-docker) | Run a persistent market data collector with Docker and Docker Compose, query stored prices and candles, and back up SQLite |
 | [Hyperliquid API Testing and Mocking](/guides/hyperliquid-api-testing) | Write offline unit tests for market data, errors, timeouts and orders, and run them in GitHub Actions |
 | [Check crypto exchange API status](/guides/crypto-exchange-status-api) | Availability, maintenance, latency and server time across 10 exchanges |
+| [Crypto API rate limits](/guides/crypto-api-rate-limits) | Queue, cache and retry public market data requests across 10 exchanges |
 | [Hyperliquid Trading Pairs API](/guides/hyperliquid-pairs-api) | Search trading pairs, resolve asset IDs, round prices and sizes, and detect listings and delistings |
 | [Hyperliquid Oracle API](/guides/hyperliquid-oracle-api) | Oracle, mark and mid prices, deviations, premium history and live WebSocket updates |
 | [Hyperliquid Volatility API](/guides/hyperliquid-volatility-api) | Historical volatility, ATR, drawdowns and price spikes |
