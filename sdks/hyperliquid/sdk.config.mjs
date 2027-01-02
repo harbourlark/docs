@@ -174,6 +174,7 @@ export default {
     { text: 'Crypto trend lines API', link: '/guides/crypto-trend-lines-api' },
     { text: 'Crypto ADX API', link: '/guides/crypto-adx-api' },
     { text: 'Crypto Market Structure API', link: '/guides/crypto-market-structure-api' },
+    { text: 'Crypto Chart Patterns API', link: '/guides/crypto-chart-patterns-api' },
     { text: 'Crypto depth chart API', link: '/guides/crypto-depth-chart-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
     { text: 'Crypto OHLCV API', link: '/guides/crypto-ohlcv-api' },

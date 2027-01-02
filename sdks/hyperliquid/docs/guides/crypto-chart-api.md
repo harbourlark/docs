@@ -154,5 +154,6 @@ No. It only displays completed candles. The local dashboard reloads every 60 sec
 - [Crypto OHLCV API](/guides/crypto-ohlcv-api): retrieve and aggregate candlestick data.
 - [Crypto heatmap API](/guides/crypto-heatmap-api): visualise volume and price changes across markets.
 - [TradingView crypto datafeed](/guides/tradingview-crypto-datafeed): supply market data to TradingView charts.
+- [Crypto chart patterns API](/guides/crypto-chart-patterns-api): detect and draw triangles, wedges, flags and double tops.
 - [Siebly crypto exchange SDKs](https://siebly.com/): find the SDK for each exchange.
 - [Crypto exchange API in TypeScript](https://docs.siebly.com/binance/guides/crypto-exchange-api-typescript.html): browse guides for all supported exchanges.

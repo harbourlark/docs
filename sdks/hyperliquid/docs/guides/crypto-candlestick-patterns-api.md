@@ -206,3 +206,4 @@ No. The rules describe historical candle shapes and price levels. A pattern can 
 - [Historical crypto data API](/guides/historical-crypto-data-api): download and store historical candles.
 - [Siebly crypto exchange SDKs](https://siebly.com/): find the SDK for each exchange.
 - [Siebly Hyperliquid SDK](https://siebly.io/sdk/hyperliquid/javascript): get started with the Hyperliquid JavaScript SDK.
+- [Detect crypto chart patterns across 10 exchanges](/guides/crypto-chart-patterns-api)

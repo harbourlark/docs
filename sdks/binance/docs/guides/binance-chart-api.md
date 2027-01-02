@@ -132,6 +132,7 @@ Yes. Start the server and read `/api/library`. It returns chronological candles 
 - [Binance technical indicators API](/guides/binance-technical-indicators-api): calculate and monitor more indicators.
 - [Crypto OHLCV API for 10 exchanges](https://docs.siebly.com/hyperliquid/guides/crypto-ohlcv-api.html): read and stream candles across exchanges.
 - [Hyperliquid chart API](https://docs.siebly.com/hyperliquid/guides/hyperliquid-chart-api.html): build live Hyperliquid charts.
+- [Crypto chart patterns API](https://docs.siebly.com/hyperliquid/guides/crypto-chart-patterns-api.html): detect triangles, wedges, flags and double tops across 10 exchanges.
 
 ## Binance React dashboard {#binance-react}
 
