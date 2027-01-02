@@ -192,3 +192,4 @@ Yes. The program reads public candles and requires no exchange API key or wallet
 - [Calculate crypto MACD](/guides/crypto-macd-api)
 - [Measure crypto volatility](/guides/crypto-volatility-api)
 - [Hyperliquid API and SDK](https://siebly.com/)
+- [Calculate the crypto Ichimoku cloud](/guides/crypto-ichimoku-api)
