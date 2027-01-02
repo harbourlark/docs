@@ -173,3 +173,7 @@ Charting tools can initialise their exponential moving averages differently or d
 - [Detect crypto RSI divergence](/guides/crypto-rsi-divergence-api)
 - [Detect crypto golden crosses and death crosses](/guides/crypto-golden-cross-api)
 - [Hyperliquid API and SDK](https://siebly.com/)
+- [Hyperliquid API: market data, accounts and trading in TypeScript](/guides/hyperliquid-api-nodejs)
+- [Hyperliquid JavaScript SDK: build a live market dashboard](/guides/hyperliquid-javascript-sdk)
+- [Binance API: Spot and Futures market data, accounts and trading](https://docs.siebly.com/binance/guides/binance-api-nodejs.html)
+- [Create a crypto exchange API service for 10 exchanges](/guides/crypto-exchange-api)

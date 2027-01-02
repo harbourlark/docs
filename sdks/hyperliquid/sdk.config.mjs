@@ -169,6 +169,7 @@ export default {
     { text: 'Crypto Support and Resistance API', link: '/guides/crypto-support-resistance-api' },
     { text: 'Crypto order blocks API', link: '/guides/crypto-order-blocks-api' },
     { text: 'Crypto fair value gap API', link: '/guides/crypto-fair-value-gaps-api' },
+    { text: 'Crypto head and shoulders pattern API', link: '/guides/crypto-head-and-shoulders-api' },
     { text: 'Crypto funding rate API', link: '/guides/crypto-funding-rate-api' },
     { text: 'Crypto OHLCV API', link: '/guides/crypto-ohlcv-api' },
     { text: 'Crypto futures API', link: '/guides/crypto-futures-api' },

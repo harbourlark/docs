@@ -188,3 +188,8 @@ No. They mark prices derived from a past price move. The price can cross several
 - [Find candlestick patterns and support and resistance](/guides/crypto-candlestick-patterns-api)
 - [Download historical crypto data](/guides/historical-crypto-data-api)
 - [Explore Hyperliquid APIs](https://siebly.com/)
+- [Detect crypto head and shoulders and inverse patterns](/guides/crypto-head-and-shoulders-api)
+- [Hyperliquid API: market data, accounts and trading in TypeScript](/guides/hyperliquid-api-nodejs)
+- [Hyperliquid JavaScript SDK: build a live market dashboard](/guides/hyperliquid-javascript-sdk)
+- [Binance API: Spot and Futures market data, accounts and trading](https://docs.siebly.com/binance/guides/binance-api-nodejs.html)
+- [Create a crypto exchange API service for 10 exchanges](/guides/crypto-exchange-api)
