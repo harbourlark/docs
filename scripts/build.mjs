@@ -60,10 +60,30 @@ try {
           await run([path.join(root, 'scripts/vitepress-build.mjs'), ctx.docs], {
             SDK_ID: id, DOCS_VITEPRESS_STAGE: stage, DOCS_VITEPRESS_STATE: state,
           });
+          if (stage === 'server') {
+            const plan = JSON.parse(await readFile(path.join(state, 'server.json'), 'utf8'));
+            for (let batch = 1; batch < plan.directories.length; batch++) {
+              await run([path.join(root, 'scripts/vitepress-build.mjs'), ctx.docs], {
+                SDK_ID: id, DOCS_VITEPRESS_STAGE: stage, DOCS_VITEPRESS_STATE: state,
+                DOCS_VITEPRESS_SERVER_BATCH: String(batch),
+              });
+            }
+          }
         }
       } finally {
-        await rm(state, { recursive: true, force: true });
-        if (!process.env.DEBUG) await rm(path.join(ctx.docs, '.vitepress/.temp'), { recursive: true, force: true });
+        let additionalDirectories = [];
+        try {
+          const plan = JSON.parse(await readFile(path.join(state, 'server.json'), 'utf8'));
+          additionalDirectories = plan.directories.slice(1);
+        } catch (error) {
+          if (error.code !== 'ENOENT') throw error;
+        } finally {
+          await rm(state, { recursive: true, force: true });
+        }
+        if (!process.env.DEBUG) {
+          await rm(path.join(ctx.docs, '.vitepress/.temp'), { recursive: true, force: true });
+          for (const directory of additionalDirectories) await rm(directory, { recursive: true, force: true });
+        }
       }
     } else {
       await run(['node_modules/vitepress/bin/vitepress.js', 'build', ctx.docs], { SDK_ID: id });

@@ -69,6 +69,18 @@ export async function load(url, context, nextLoad) {
     'if (!process.env.DEBUG && globalThis.sieblyDocsBuild.stage === "render") await rimraf(siteConfig.tempDir);',
   );
 
+  source = replaceOnce(
+    source,
+    "serverResult = await build$1(await resolveViteConfig(true));",
+    "serverResult = await build$1(stages.serverOptions(config, await resolveViteConfig(true), sanitizeFileName));",
+  );
+
+  source = replaceOnce(
+    source,
+    "  const context = await render(routePath);",
+    "    const batchFile = sanitizeFileName(page.replace(/\\//g, \"_\")) + \".js\";\n  ({ render, config } = await globalThis.sieblyDocsBuild.rendererFor(batchFile, render, config));\n  const context = await render(routePath);",
+  );
+
   writeFileSync(process.env.DOCS_VITEPRESS_STATE + '/patched-' + process.env.DOCS_VITEPRESS_STAGE, '1');
   return { ...result, source };
 }
