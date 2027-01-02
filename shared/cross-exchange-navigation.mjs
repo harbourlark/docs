@@ -11,6 +11,7 @@ export const crossExchangeGroups = [
       { sdk: 'hyperliquid', slug: 'crypto-news-api', text: 'Crypto news API', link: 'Build a crypto news API', detail: 'exchange announcements, price and volume events and RSS feeds from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-position-size-calculator', text: 'Crypto position size calculator', link: 'Calculate crypto position size', detail: 'long and short order quantities with live prices and market rules from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-fibonacci-retracement-api', text: 'Crypto Fibonacci retracement API', link: 'Calculate crypto Fibonacci retracements', detail: 'swing highs and lows, retracement and extension levels, and charts from 10 exchanges' },
+      { sdk: 'hyperliquid', slug: 'crypto-vwap-api', text: 'Crypto VWAP API', link: 'Calculate crypto VWAP', detail: 'daily, weekly, anchored and rolling VWAP with bands from 10 exchanges' },
       { sdk: 'hyperliquid', slug: 'crypto-order-book-api', text: 'Crypto order book API', link: 'Read crypto order books and market depth', detail: 'bid-ask spreads, liquidity and estimated execution prices' },
       { sdk: 'hyperliquid', slug: 'crypto-trades-api', text: 'Crypto trades API', link: 'Read and record crypto trades', detail: 'recent and live public trades, VWAP and buy and sell volume' },
       { sdk: 'hyperliquid', slug: 'crypto-ohlcv-api', text: 'Crypto OHLCV API', link: 'Build live crypto candlestick charts', detail: 'OHLCV candles, resampling and chart data' },
