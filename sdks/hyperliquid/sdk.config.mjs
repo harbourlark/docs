@@ -17,6 +17,7 @@ export default {
     { text: 'Crypto Volatility API', link: '/guides/crypto-volatility-api' },
     { text: 'Crypto Volume API', link: '/guides/crypto-volume-api' },
     { text: 'Hyperliquid Token API', link: '/guides/hyperliquid-token-api' },
+    { text: 'Hyperliquid HyperCore API', link: '/guides/hyperliquid-hypercore-api' },
     { text: 'Hyperliquid HyperEVM API', link: '/guides/hyperliquid-hyperevm-api' },
     { text: 'Crypto Technical Indicators API', link: '/guides/crypto-technical-indicators-api' },
     { text: 'Crypto Order History API', link: '/guides/crypto-order-history-api' },

@@ -203,6 +203,7 @@ Yes. Save the complete program with the `.mts` extension and run it directly on 
 ## Related Hyperliquid API guides {#next-steps}
 
 - [Hyperliquid API in Node.js and TypeScript](/guides/hyperliquid-api-nodejs)
+- [Hyperliquid HyperCore API](/guides/hyperliquid-hypercore-api)
 - [Hyperliquid WebSocket API requests](https://docs.siebly.com/hyperliquid/guides/websocket-api.html)
 - [Hyperliquid Testnet API](/guides/testing-environments)
 - [Hyperliquid API errors](/guides/errors)

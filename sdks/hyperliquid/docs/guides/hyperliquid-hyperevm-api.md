@@ -17,7 +17,7 @@ faq:
 
 Connect the Hyperliquid API to HyperEVM in TypeScript with [`@siebly/hyperliquid-api`](https://www.npmjs.com/package/@siebly/hyperliquid-api), the Hyperliquid TypeScript SDK from [Siebly](https://siebly.io/). The [complete program](#complete-program) discovers linked tokens, combines wallet balances across HyperCore and HyperEVM, reads oracle prices through HyperEVM precompiles, tracks transfers in both directions and prepares transfers between the two environments.
 
-HyperCore is where Hyperliquid trading takes place. HyperEVM is the Ethereum-compatible execution environment built on the same network. A wallet has the same address in both, but a HyperCore API request does not return the wallet's HyperEVM balances.
+HyperCore is where Hyperliquid trading takes place. HyperEVM is the Ethereum-compatible execution environment built on the same network. A wallet has the same address in both, but a HyperCore API request does not return the wallet's HyperEVM balances. The [Hyperliquid HyperCore API guide](/guides/hyperliquid-hypercore-api) reads HyperCore markets, accounts and validators across perpetual DEXs and Spot.
 
 | Task | Interface |
 | --- | --- |

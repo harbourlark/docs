@@ -56,6 +56,8 @@ Mainnet and Testnet hold separate markets, balances and API wallet approvals. Cr
 | Positions and balances | `RestClient.getPerpAccountSummary()`, `RestClient.getSpotBalances()` | Account address only |
 | Place and cancel orders | `RestClient.submitLimitOrder()`, `RestClient.cancelOrders()` | Approved API wallet |
 
+For a single snapshot of HyperCore across perpetual DEXs and Spot, see the [Hyperliquid HyperCore API guide](/guides/hyperliquid-hypercore-api).
+
 ## Install the Hyperliquid SDK {#install}
 
 Use Node.js 24, which can run TypeScript files directly.
